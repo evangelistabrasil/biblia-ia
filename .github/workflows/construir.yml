@@ -66,6 +66,9 @@ jobs:
       - name: Versículo do dia (lista do app e do widget)
         run: python preparar_vdia.py
 
+      - name: Passagens conhecidas (parábolas, histórias e temas da busca)
+        run: python preparar_temas.py
+
       - name: Índice da busca (31.102 versículos)
         run: python biblia_busca.py indexar biblia_almeida.json --se-necessario
 
@@ -298,4 +301,4 @@ jobs:
             **Atualizações:** no Windows e no AppImage o app se atualiza sozinho. No Android e no `.deb` o app avisa na aba Mais e baixa a versão nova com um toque.
 
             Tudo funciona sem internet: texto, versões, áudio e busca com IA vêm dentro do app.
-            Criado por Evangelista P. Silva.
+            Made by Evangelista P. Silva.

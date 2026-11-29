@@ -1,0 +1,169 @@
+# Passagens conhecidas (histórias, parábolas, milagres, ensinos).
+# Formato:  Nome | outros nomes separados por ; | referências separadas por ;
+# Quando a busca cita uma delas pelo nome, a passagem vem em primeiro lugar.
+Parábola das dez virgens | dez virgens; virgens prudentes; virgens loucas; virgens néscias | Mateus 25:1-13
+Parábola dos talentos | talentos; servo inútil enterrou o talento | Mateus 25:14-30
+Parábola das minas | minas; dez minas | Lucas 19:11-27
+Parábola do filho pródigo | filho pródigo; filho perdido; pai misericordioso; filho que voltou para casa; filho que voltou | Lucas 15:11-32
+Parábola da ovelha perdida | ovelha perdida; noventa e nove ovelhas; cem ovelhas | Lucas 15:3-7; Mateus 18:12-14
+Parábola da moeda perdida | moeda perdida; dracma perdida | Lucas 15:8-10
+Parábola do bom samaritano | bom samaritano; samaritano; quem é o meu próximo | Lucas 10:25-37
+Parábola do semeador | semeador; semente que caiu; terra boa | Mateus 13:1-23; Marcos 4:1-20; Lucas 8:4-15
+Parábola do joio e do trigo | joio; joio e trigo | Mateus 13:24-30; Mateus 13:36-43
+Parábola do grão de mostarda | grão de mostarda; semente de mostarda | Mateus 13:31-32; Marcos 4:30-32; Lucas 13:18-19
+Parábola do fermento | fermento na massa | Mateus 13:33; Lucas 13:20-21
+Parábola do tesouro escondido | tesouro escondido; tesouro no campo | Mateus 13:44
+Parábola da pérola de grande valor | pérola; pérola de grande valor | Mateus 13:45-46
+Parábola da rede | rede lançada ao mar | Mateus 13:47-50
+Parábola do rico insensato | rico insensato; rico louco; celeiros maiores | Lucas 12:13-21
+Parábola do rico e Lázaro | rico e lázaro; lázaro e o rico; seio de abraão | Lucas 16:19-31
+Parábola do fariseu e do publicano | fariseu e publicano; fariseu e o cobrador de impostos | Lucas 18:9-14
+Parábola do juiz iníquo | juiz iníquo; viúva persistente; juiz injusto | Lucas 18:1-8
+Parábola do amigo importuno | amigo à meia noite; amigo importuno | Lucas 11:5-8
+Parábola do servo que não perdoou | servo impiedoso; credor incompassivo; servo que não perdoou | Mateus 18:21-35
+Parábola dos trabalhadores da vinha | trabalhadores da vinha; trabalhadores na vinha; últimos serão primeiros | Mateus 20:1-16
+Parábola dos dois filhos | dois filhos | Mateus 21:28-32
+Parábola dos lavradores maus | lavradores maus; vinhateiros maus; lavradores homicidas | Mateus 21:33-46; Marcos 12:1-12; Lucas 20:9-19
+Parábola das bodas | bodas; festa de casamento; grande ceia; banquete | Mateus 22:1-14; Lucas 14:15-24
+Parábola da figueira estéril | figueira estéril; figueira sem fruto | Lucas 13:6-9
+Parábola do administrador infiel | administrador infiel; mordomo infiel; administrador desonesto | Lucas 16:1-13
+Parábola da casa na rocha | casa na rocha; casa sobre a rocha; casa na areia; prudente e insensato | Mateus 7:24-27; Lucas 6:46-49
+Parábola do bom pastor | bom pastor; eu sou o bom pastor | João 10:1-18
+Parábola da videira | videira verdadeira; eu sou a videira | João 15:1-17
+Parábola do servo vigilante | servo fiel e prudente; servo vigilante | Mateus 24:45-51; Lucas 12:35-48
+Criação do mundo | criação; criação do mundo; no princípio; seis dias | Gênesis 1; Gênesis 2:1-3
+Adão e Eva | adão e eva; jardim do éden; criação do homem | Gênesis 2:4-25
+A queda | queda do homem; pecado original; fruto proibido; serpente enganou eva | Gênesis 3
+Caim e Abel | caim e abel; caim matou abel | Gênesis 4:1-16
+Arca de Noé | arca de noé; noé e o dilúvio; dilúvio; noé | Gênesis 6:9-22; Gênesis 7; Gênesis 8; Gênesis 9:1-17
+Torre de Babel | torre de babel; babel | Gênesis 11:1-9
+Chamado de Abraão | chamado de abraão; abrão sai de ur | Gênesis 12:1-9
+Sodoma e Gomorra | sodoma e gomorra; mulher de ló; sodoma | Gênesis 19:1-29
+Abraão oferece Isaque | sacrifício de isaque; abraão oferece isaque; abraão e isaque | Gênesis 22:1-19
+Jacó e Esaú | jacó e esaú; direito de primogenitura; prato de lentilhas | Gênesis 25:19-34; Gênesis 27
+Escada de Jacó | escada de jacó; sonho de jacó | Gênesis 28:10-22
+Jacó luta com o anjo | jacó luta com o anjo; jacó lutou com deus; peniel | Gênesis 32:22-32
+José do Egito | josé do egito; josé vendido pelos irmãos; túnica de josé; josé e seus irmãos | Gênesis 37; Gênesis 39; Gênesis 41; Gênesis 45
+Moisés no rio Nilo | moisés no cesto; moisés no rio; nascimento de moisés | Êxodo 2:1-10
+Sarça ardente | sarça ardente; moisés e a sarça | Êxodo 3:1-15
+As dez pragas | dez pragas; pragas do egito | Êxodo 7; Êxodo 8; Êxodo 9; Êxodo 10; Êxodo 11; Êxodo 12:29-32
+Páscoa no Egito | primeira páscoa; sangue do cordeiro nas portas | Êxodo 12:1-28
+Travessia do Mar Vermelho | mar vermelho; abertura do mar; travessia do mar vermelho | Êxodo 14
+Maná no deserto | maná; pão do céu no deserto; codornizes | Êxodo 16
+Dez mandamentos | dez mandamentos; tábuas da lei; decálogo; mandamentos | Êxodo 20:1-17; Deuteronômio 5:6-21
+Bezerro de ouro | bezerro de ouro | Êxodo 32
+Serpente de bronze | serpente de bronze; serpente de metal | Números 21:4-9
+Jumenta de Balaão | balaão; jumenta de balaão; jumenta falou | Números 22:21-35
+Muralhas de Jericó | muralhas de jericó; queda de jericó; jericó | Josué 6
+Raabe | raabe; raabe e os espias | Josué 2
+Gideão | gideão; trezentos homens de gideão; velo de gideão | Juízes 6; Juízes 7
+Sansão e Dalila | sansão; sansão e dalila; força de sansão | Juízes 13; Juízes 14; Juízes 15; Juízes 16
+Rute e Noemi | rute; rute e noemi; rute e boaz | Rute 1; Rute 2; Rute 3; Rute 4
+Ana e Samuel | oração de ana; ana pede um filho; nascimento de samuel | 1 Samuel 1
+Chamado de Samuel | chamado de samuel; samuel ouve a voz de deus; fala senhor que o teu servo ouve | 1 Samuel 3
+Davi ungido rei | davi ungido; unção de davi | 1 Samuel 16:1-13
+Davi e Golias | davi e golias; golias | 1 Samuel 17
+Davi e Jônatas | davi e jônatas; amizade de davi e jônatas | 1 Samuel 18:1-4; 1 Samuel 20
+Davi e Bate-Seba | davi e bate seba; bate seba; pecado de davi | 2 Samuel 11; 2 Samuel 12:1-15
+Sabedoria de Salomão | salomão pede sabedoria; julgamento de salomão; duas mulheres e o bebê | 1 Reis 3
+Elias e os profetas de Baal | elias e os profetas de baal; monte carmelo; fogo do céu no carmelo | 1 Reis 18:16-40
+Elias e a viúva de Sarepta | viúva de sarepta; elias e a viúva | 1 Reis 17:8-24
+Elias e os corvos | elias e os corvos; corvos alimentaram elias | 1 Reis 17:1-7
+Elias no monte Horebe | cicio tranquilo; elias na caverna; voz mansa e delicada | 1 Reis 19:1-18
+Elias sobe ao céu | carro de fogo; elias arrebatado; elias sobe ao céu | 2 Reis 2:1-14
+Naamã curado da lepra | naamã; naamã o leproso; sete vezes no jordão | 2 Reis 5
+Ester | ester; rainha ester; para um tempo como este | Ester 4; Ester 5; Ester 7
+Jó | sofrimento de jó; paciência de jó; história de jó | Jó 1; Jó 2; Jó 42
+Salmo do bom pastor | o senhor é meu pastor; salmo 23; bom pastor salmo | Salmos 23
+Salmo 91 | salmo 91; aquele que habita no esconderijo; salmo da proteção | Salmos 91
+Isaías é chamado | eis-me aqui envia-me a mim; chamado de isaías; visão de isaías | Isaías 6:1-8
+Servo sofredor | servo sofredor; ferido pelas nossas transgressões; profecia da cruz | Isaías 53
+Vale dos ossos secos | ossos secos; vale de ossos secos | Ezequiel 37:1-14
+Fornalha ardente | fornalha ardente; sadraque mesaque e abede-nego; três jovens na fornalha | Daniel 3
+Daniel na cova dos leões | daniel na cova dos leões; cova dos leões | Daniel 6
+Escrita na parede | escrita na parede; mene mene tequel; festa de belsazar | Daniel 5
+Jonas e o grande peixe | jonas; jonas e a baleia; jonas e o grande peixe | Jonas 1; Jonas 2; Jonas 3; Jonas 4
+Anunciação | anunciação; anjo gabriel e maria; anúncio a maria | Lucas 1:26-38
+Nascimento de Jesus | nascimento de jesus; natal; manjedoura; jesus nasceu em belém | Lucas 2:1-20; Mateus 1:18-25
+Visita dos magos | magos do oriente; três reis magos; estrela de belém; reis magos | Mateus 2:1-12
+Jesus no templo aos doze anos | jesus aos doze anos; menino jesus no templo | Lucas 2:41-52
+Batismo de Jesus | batismo de jesus; jesus batizado; este é o meu filho amado | Mateus 3:13-17; Marcos 1:9-11; Lucas 3:21-22
+Tentação de Jesus | tentação de jesus; jesus tentado no deserto; quarenta dias no deserto | Mateus 4:1-11; Lucas 4:1-13
+Casamento em Caná | bodas de caná; casamento em caná; água em vinho; primeiro milagre | João 2:1-11
+Nicodemos | nicodemos; nascer de novo | João 3:1-21
+Mulher samaritana | mulher samaritana; samaritana no poço; água viva | João 4:1-42
+Sermão do Monte | sermão do monte; sermão da montanha | Mateus 5; Mateus 6; Mateus 7
+Bem-aventuranças | bem aventuranças; bem-aventuranças; bem aventurados | Mateus 5:3-12; Lucas 6:20-23
+Sal da terra e luz do mundo | sal da terra; luz do mundo | Mateus 5:13-16
+Pai Nosso | pai nosso; oração do pai nosso; como orar ensinou jesus | Mateus 6:9-13; Lucas 11:1-4
+Regra de ouro | regra de ouro; fazei aos outros | Mateus 7:12; Lucas 6:31
+Jesus acalma a tempestade | jesus acalma a tempestade; tempestade no mar; vento e o mar lhe obedecem | Mateus 8:23-27; Marcos 4:35-41; Lucas 8:22-25
+Multiplicação dos pães | multiplicação dos pães; cinco pães e dois peixes; alimentação dos cinco mil | Mateus 14:13-21; Marcos 6:30-44; Lucas 9:10-17; João 6:1-14
+Jesus anda sobre as águas | jesus anda sobre as águas; pedro anda sobre as águas; andar sobre o mar | Mateus 14:22-33; Marcos 6:45-52; João 6:16-21
+Pesca maravilhosa | pesca maravilhosa; rede cheia de peixes; pescadores de homens | Lucas 5:1-11; João 21:1-14
+Cura do paralítico | paralítico descido pelo telhado; cura do paralítico | Marcos 2:1-12; Lucas 5:17-26
+Filha de Jairo | filha de jairo; jairo; talita cumi | Marcos 5:21-43; Lucas 8:40-56
+Mulher do fluxo de sangue | fluxo de sangue; hemorragia; mulher que tocou na veste de jesus | Marcos 5:25-34; Lucas 8:43-48
+Cego Bartimeu | bartimeu; cego bartimeu; cego de jericó | Marcos 10:46-52
+Cego de nascença | cego de nascença; lodo nos olhos; tanque de siloé | João 9
+Dez leprosos | dez leprosos; leproso agradecido | Lucas 17:11-19
+Ressurreição de Lázaro | ressurreição de lázaro; lázaro; eu sou a ressurreição e a vida | João 11
+Zaqueu | zaqueu; zaqueu na árvore | Lucas 19:1-10
+Mulher adúltera | mulher adúltera; atire a primeira pedra; quem não tiver pecado | João 8:1-11
+Marta e Maria | marta e maria | Lucas 10:38-42
+Transfiguração | transfiguração; monte da transfiguração | Mateus 17:1-13; Marcos 9:2-13; Lucas 9:28-36
+Jesus abençoa as crianças | deixai vir a mim as crianças; jesus e as crianças | Mateus 19:13-15; Marcos 10:13-16
+Jovem rico | jovem rico; camelo pelo fundo de uma agulha | Mateus 19:16-30; Marcos 10:17-31
+Oferta da viúva pobre | oferta da viúva; duas moedas da viúva; viúva pobre | Marcos 12:41-44; Lucas 21:1-4
+Grande mandamento | grande mandamento; maior mandamento; amarás o senhor teu deus | Mateus 22:34-40; Marcos 12:28-34
+Entrada triunfal em Jerusalém | entrada triunfal; domingo de ramos; hosana | Mateus 21:1-11; João 12:12-19
+Purificação do templo | jesus expulsa os vendilhões; vendilhões do templo; purificação do templo | Mateus 21:12-17; João 2:13-22
+Jesus lava os pés dos discípulos | lava pés; jesus lava os pés | João 13:1-17
+Santa Ceia | santa ceia; última ceia; ceia do senhor; isto é o meu corpo | Mateus 26:26-30; Marcos 14:22-26; Lucas 22:14-20; 1 Coríntios 11:23-26
+Jesus no Getsêmani | getsêmani; jesus ora no getsêmani; afasta de mim este cálice | Mateus 26:36-46; Marcos 14:32-42; Lucas 22:39-46
+Prisão de Jesus | prisão de jesus; beijo de judas; traição de judas | Mateus 26:47-56; João 18:1-11
+Negação de Pedro | negação de pedro; pedro negou jesus; galo cantou | Mateus 26:69-75; Lucas 22:54-62
+Crucificação | crucificação; crucificação de jesus; morte de jesus; jesus na cruz; calvário | Mateus 27:32-56; Marcos 15:21-41; Lucas 23:26-49; João 19:16-37
+Ressurreição de Jesus | ressurreição de jesus; túmulo vazio; ele ressuscitou | Mateus 28:1-10; Marcos 16:1-8; Lucas 24:1-12; João 20:1-18
+Caminho de Emaús | emaús; caminho de emaús; discípulos de emaús | Lucas 24:13-35
+Tomé duvida | tomé; dúvida de tomé; tomé incrédulo | João 20:24-29
+Grande Comissão | grande comissão; ide e fazei discípulos; ide por todo o mundo | Mateus 28:16-20; Marcos 16:15-16
+Ascensão de Jesus | ascensão; jesus sobe ao céu | Atos 1:6-11; Lucas 24:50-53
+Pentecostes | pentecostes; descida do espírito santo; línguas de fogo | Atos 2:1-41
+Estêvão | estêvão; martírio de estêvão; apedrejamento de estêvão | Atos 7:54-60
+Filipe e o eunuco | eunuco etíope; filipe e o eunuco | Atos 8:26-40
+Conversão de Paulo | conversão de paulo; conversão de saulo; caminho de damasco | Atos 9:1-22
+Pedro e Cornélio | cornélio; visão de pedro do lençol | Atos 10
+Paulo e Silas na prisão | paulo e silas; terremoto na prisão; carcereiro de filipos | Atos 16:16-34
+Amor 1 Coríntios 13 | o amor é paciente; capítulo do amor; o amor é sofredor | 1 Coríntios 13
+Fruto do Espírito | fruto do espírito | Gálatas 5:22-23
+Armadura de Deus | armadura de deus; escudo da fé; capacete da salvação | Efésios 6:10-18
+Heróis da fé | heróis da fé; galeria da fé; capítulo da fé | Hebreus 11
+Fé sem obras | fé sem obras | Tiago 2:14-26
+Nova Jerusalém | nova jerusalém; novo céu e nova terra | Apocalipse 21
+Cavaleiros do Apocalipse | quatro cavaleiros; cavaleiros do apocalipse | Apocalipse 6:1-8
+
+# Temas da vida: quando a pessoa pergunta por um sentimento ou situação, os versículos mais
+# conhecidos sobre o assunto vêm primeiro (depois a IA completa com o resto).
+Ansiedade | ansiedade; ansioso; ansiosa; preocupação; preocupado; preocupada; aflição; aflito | Filipenses 4:6-7; 1 Pedro 5:7; Mateus 6:25-34; Salmos 94:19; Salmos 55:22; Provérbios 12:25
+Medo | medo; temor; com medo; assustado; pavor; coragem | Isaías 41:10; Josué 1:9; Salmos 23:4; Salmos 27:1; 2 Timóteo 1:7; Salmos 56:3-4; Deuteronômio 31:6; João 14:27; Isaías 43:1-2
+Tristeza e depressão | tristeza; triste; depressão; deprimido; desânimo; desanimado; abatido; angústia | Salmos 34:18; Salmos 42:11; Mateus 11:28-30; Salmos 147:3; Isaías 41:10; 2 Coríntios 1:3-4; Salmos 30:5
+Solidão | solidão; sozinho; sozinha; abandonado; abandonada | Deuteronômio 31:6; Hebreus 13:5; Salmos 27:10; Isaías 41:10; Mateus 28:20; Salmos 68:6
+Luto | luto; perda de alguém; morte de um ente querido; consolo; consolação; saudade de quem morreu | Mateus 5:4; Salmos 34:18; João 11:25-26; 1 Tessalonicenses 4:13-14; Apocalipse 21:4; 2 Coríntios 1:3-4
+Plano de Deus | plano de deus; propósito de deus; vontade de deus; futuro; planos para mim | Jeremias 29:11; Romanos 8:28; Provérbios 16:9; Provérbios 19:21; Salmos 138:8; Efésios 2:10
+Paz | paz; paz interior; tranquilidade | João 14:27; Filipenses 4:7; Isaías 26:3; João 16:33; Salmos 4:8; Colossenses 3:15
+Esperança | esperança; desesperança; sem esperança | Romanos 15:13; Jeremias 29:11; Romanos 5:5; Salmos 39:7; Lamentações 3:21-24; Hebreus 6:19
+Perdão | perdão; perdoar; perdoar alguém; perdoar os outros | Mateus 6:14-15; Colossenses 3:13; Efésios 4:32; Mateus 18:21-22; Lucas 6:37; 1 João 1:9
+Amar os inimigos | amar os inimigos; amai os vossos inimigos; inimigos | Mateus 5:43-48; Lucas 6:27-36; Romanos 12:14-21; Provérbios 25:21-22
+Raiva | raiva; ira; irritação; nervoso; nervosa; responder com calma; discussão | Efésios 4:26; Tiago 1:19-20; Provérbios 15:1; Provérbios 29:11; Colossenses 3:8; Provérbios 14:29
+Cura e doença | cura; doença; doente; enfermidade; enfermo | Tiago 5:14-15; Jeremias 17:14; Isaías 53:5; Salmos 103:2-3; Êxodo 15:26; 3 João 1:2
+Casamento | casamento; marido e mulher; esposa; esposo; matrimônio | Gênesis 2:24; Efésios 5:22-33; 1 Coríntios 13:4-7; Eclesiastes 4:9-12; Hebreus 13:4; Colossenses 3:18-19
+Filhos e família | filhos; família; criar os filhos; educar filhos; pais e filhos | Provérbios 22:6; Efésios 6:1-4; Salmos 127:3; Deuteronômio 6:6-7; Josué 24:15; Colossenses 3:20-21
+Dinheiro e dívidas | dinheiro; dívida; dívidas; finanças; riqueza; pobreza; provisão | Filipenses 4:19; Mateus 6:24; 1 Timóteo 6:10; Hebreus 13:5; Provérbios 22:7; Malaquias 3:10; Mateus 6:33
+Trabalho | trabalho; emprego; desemprego; trabalhar | Colossenses 3:23-24; Provérbios 16:3; 2 Tessalonicenses 3:10; Provérbios 14:23; Eclesiastes 9:10
+Sabedoria | sabedoria; pedir sabedoria; decisão difícil; tomar uma decisão; discernimento | Tiago 1:5; Provérbios 3:5-6; Provérbios 2:6; Salmos 32:8; Provérbios 9:10; Provérbios 16:3
+Força e cansaço | cansaço; cansado; cansada; força; forças; fraqueza; esgotado | Isaías 40:29-31; Mateus 11:28-30; Filipenses 4:13; 2 Coríntios 12:9-10; Salmos 73:26; Neemias 8:10
+Gratidão | gratidão; agradecer; agradecimento; ação de graças | 1 Tessalonicenses 5:18; Salmos 100:4; Salmos 107:1; Colossenses 3:17; Filipenses 4:6; Salmos 136:1
+Tentação | tentação; vício; resistir ao pecado | 1 Coríntios 10:13; Tiago 1:12-15; Tiago 4:7; Mateus 26:41; Hebreus 4:15-16
+Salvação | salvação; como ser salvo; vida eterna; nascer de novo | João 3:16; Romanos 10:9-10; Efésios 2:8-9; Atos 4:12; Romanos 6:23; João 14:6; Atos 16:31
+Arrependimento | arrependimento; arrepender; arrependido | Atos 3:19; 1 João 1:9; 2 Crônicas 7:14; Lucas 15:7; Salmos 51:1-12; 2 Coríntios 7:10

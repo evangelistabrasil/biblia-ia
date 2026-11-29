@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#4a1520">
 <title>Bíblia IA</title>
+<meta name="description" content="Bíblia completa, gratuita e sem anúncios, que funciona sem internet. Busca com inteligência artificial, versículo do dia, planos de leitura e leitura em voz alta.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bíblia IA">
+<meta property="og:title" content="Bíblia IA: a Bíblia com busca inteligente, grátis e sem internet">
+<meta property="og:description" content="Leia, ouça e encontre qualquer passagem perguntando com suas palavras. Grátis, sem anúncios, para Android, Windows e Linux.">
+<meta property="og:image" content="https://evangelistabrasil.github.io/biblia-ia/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://evangelistabrasil.github.io/biblia-ia/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icone-maskable-512.png">
@@ -63,6 +73,8 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px so
 .vdia-pe{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
 .vdia-pe strong{color:var(--ouro2);font-weight:600}
 .vdia-pe button{background:rgba(255,255,255,.12);color:#f4ece6;border-radius:999px;padding:0 14px;font-size:13px;min-height:36px;white-space:nowrap}
+.vdia-bts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#vdiaMais .bts2{display:flex;gap:8px;flex-wrap:wrap}#vdiaMais .bts2 .btn{flex:1;min-width:140px}
 #vdiaMais .vt{font:17px/1.5 var(--serif);margin:6px 0 2px}#vdiaMais .vr{color:var(--titulo);font-weight:600;font-size:14px;margin:0 0 12px}
 .navcap{display:flex;gap:10px;margin:28px 0 20px}
 .navcap button{flex:1;background:var(--chip);font-size:15px}
@@ -203,7 +215,7 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
     <aside id="vdia" class="vdia" hidden aria-label="Versículo do dia">
       <div class="vdia-top"><span>Versículo do dia</span><button type="button" id="vdiaFechar" aria-label="Fechar o versículo do dia">×</button></div>
       <p id="vdiaTxt"></p>
-      <div class="vdia-pe"><strong id="vdiaRef"></strong><button type="button" id="vdiaLer">Ler o capítulo ›</button></div>
+      <div class="vdia-pe"><strong id="vdiaRef"></strong><span class="vdia-bts"><button type="button" id="vdiaCompartilhar" aria-label="Compartilhar o versículo do dia">Compartilhar</button><button type="button" id="vdiaLer">Ler o capítulo ›</button></span></div>
     </aside>
     <article id="capitulo"></article>
     <nav class="navcap"><button id="ant" type="button">‹ Anterior</button><button id="prox" type="button" class="prin">Próximo ›</button></nav>
@@ -304,6 +316,7 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
   <strong id="folhaRef"></strong><p id="folhaTxt"></p>
   <div class="bts">
     <button id="folhaOuvir" type="button" class="btn">▶ Ouvir a partir daqui</button>
+    <button id="folhaCompartilhar" type="button" class="btn sec">Compartilhar (imagem e link)</button>
     <button id="folhaSem" type="button" class="btn sec">Passagens semelhantes</button>
     <button id="folhaComparar" type="button" class="btn sec">Comparar versões</button>
     <button id="folhaCopiar" type="button" class="btn sec">Copiar versículo</button>

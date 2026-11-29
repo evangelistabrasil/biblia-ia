@@ -286,6 +286,48 @@ function fundir(listas, pesos, k) {
   return [...fus.values()].sort((a, b) => b.score - a.score).slice(0, k);
 }
 
+// ============================================================ passagens conhecidas (temas.json)
+// "a Parábola das Dez Virgens", "Davi e Golias", "santa ceia": quando a pergunta cita uma passagem
+// conhecida pelo nome, ela vem primeiro (lista em temas_lista.txt, gerada pelo preparar_temas.py).
+let TEMAS = null, temasCarregando = null;
+const PARADA_TEMA = new Set(("a o as os um uma uns umas de da do das dos e em no na nos nas ao aos que sobre para com por pelo pela " +
+  "quando onde qual quem como historia parabola passagem texto relato versiculo versiculos capitulo biblia conta fala diz mostra " +
+  "explique explica explicar significado me mim quero ver ler leia nao tenha tenho ter estou estar sinto sentir muito muita " +
+  "meu minha preciso ajuda versiculo versiculos fale falando palavra").split(" "));
+function tokensTema(s) {
+  return tokens(semAcento(String(s).toLowerCase())).filter((t) => !PARADA_TEMA.has(t))
+    .map((t) => (t.length > 3 ? t.replace(/s$/, "") : t)).filter((t) => t && !PARADA_TEMA.has(t));
+}
+const mesmaPalavra = (a, b) => a === b || (Math.min(a.length, b.length) >= 5 && Math.abs(a.length - b.length) <= 2 && (a.startsWith(b) || b.startsWith(a)));
+function carregarTemas() {
+  if (TEMAS) return Promise.resolve(TEMAS);
+  return (temasCarregando ||= (async () => {
+    try { TEMAS = (await (await fetch("temas.json")).json()).map((x) => ({ ...x, al: x.a.map(tokensTema).filter((v) => v.length) })); }
+    catch (e) { console.error(e); TEMAS = []; }
+    return TEMAS;
+  })());
+}
+function acharTema(q) {
+  if (!TEMAS || !TEMAS.length) return null;
+  const Q = tokensTema(q);
+  if (!Q.length || Q.length > 8) return null;
+  let melhor = null;
+  for (const tema of TEMAS) for (const A of tema.al) {
+    if (!A.every((a) => Q.some((x) => mesmaPalavra(a, x)))) continue;       // todas as palavras do nome estão na pergunta
+    const cobre = Q.filter((x) => A.some((a) => mesmaPalavra(a, x))).length / Q.length;
+    if (cobre < 0.5) continue;                                                // e o nome é a maior parte da pergunta
+    const s = A.length + cobre;
+    // nome de uma palavra só ("paz") no meio de outra pergunta ("príncipe da paz"): só ajuda, não manda
+    if (!melhor || s > melhor.s) melhor = { tema, s, forte: A.length >= 2 || cobre === 1 };
+  }
+  return melhor ? { ...melhor.tema, forte: melhor.forte } : null;
+}
+function versosDoTema(tema) { // a passagem principal inteira (até 15) e o começo das paralelas
+  const out = [];
+  tema.r.forEach(([a, b], k) => { const lim = k === 0 ? 15 : 4; for (let i = a; i <= b && i < a + lim; i++) out.push(i); });
+  return out;
+}
+
 async function buscar(q, k = 20) {
   prepararIndice();
   const outra = versaoAtual().id !== "almeida";
@@ -294,6 +336,9 @@ async function buscar(q, k = 20) {
   const { termos, corr, grupos } = analisar(q);
   const qSem = q + (Object.keys(corr).length ? " " + Object.values(corr).flat().join(" ") : "");
   const n = Math.max(k * 3, 50), listas = {}, pesos = { ...B.pesos };
+  await carregarTemas();
+  const tema = window.__semTema ? null : acharTema(q);
+  if (tema) { listas.tema = versosDoTema(tema); pesos.tema = tema.forte ? 4 : 1.2; }
   const usaSem = estado.modo !== "bm25" && estado.embed && EMB;
   if (estado.modo !== "sem" || !usaSem) {
     const r = bm25(termos, grupos, q, n);
@@ -305,8 +350,10 @@ async function buscar(q, k = 20) {
       for (const [w, c] of Object.entries(a.corr)) corr[w] = corr[w] || c;
     }
   }
-  if (usaSem) listas.sem = topN(produto(await estado.embed(qSem)), n);
-  return { res: fundir(listas, pesos, k), corr, semIA: !usaSem && estado.modo !== "bm25" };
+  if (usaSem) {
+    listas.sem = topN(produto(await estado.embed(qSem)), n);
+  }
+  return { res: fundir(listas, pesos, k), corr, tema, semIA: !usaSem && estado.modo !== "bm25" };
 }
 
 // Passagens semelhantes: usa o embedding já guardado do versículo (não precisa do modelo).
@@ -457,7 +504,7 @@ async function copiar(texto) {
 }
 
 // ============================================================ BUSCA (interface)
-function renderResultados({ res, corr, semIA }, ms) {
+function renderResultados({ res, corr, semIA, tema }, ms) {
   const info = [];
   if (corr && Object.keys(corr).length)
     info.push("expandido: " + Object.entries(corr).map(([a, b]) => `<b>${esc(a)}</b> → ${esc(b.join(", "))}`).join("; "));
@@ -469,9 +516,13 @@ function renderResultados({ res, corr, semIA }, ms) {
     const alvo = res.length === CAPS[id].fim - CAPS[id].ini ? nomeCap(id) : (res.length === 1 ? refDe(i) : `${refDe(i)}-${VS[res[res.length - 1].i]}`);
     $("#origem").innerHTML = `<button type="button" class="abrir" data-abrir="${i}">📖 Abrir ${esc(alvo)} no leitor</button>`;
   }
+  if (tema && tema.forte) { // passagem conhecida pelo nome: atalho para ler o trecho inteiro
+    $("#origem").innerHTML = `<button type="button" class="abrir" data-abrir="${tema.r[0][0]}">📖 ${esc(tema.n)} · ${esc(refDe(tema.r[0][0]))}${tema.r[0][1] > tema.r[0][0] && CP[tema.r[0][1]] === CP[tema.r[0][0]] ? "-" + VS[tema.r[0][1]] : ""} · ler a passagem</button>`;
+  }
   $("#lista").innerHTML = res.length ? res.map(({ i, fontes }) => {
     const tags = [];
     if (fontes.ref) tags.push(`<span class="tag">referência</span>`);
+    if (fontes.tema) tags.push(`<span class="tag">passagem</span>`);
     if (fontes.bm25) tags.push(`<span class="tag p">palavra #${fontes.bm25}</span>`);
     if (fontes.sem) tags.push(`<span class="tag s">sentido #${fontes.sem}</span>`);
     return `<li class="res" data-i="${i}" tabindex="0"><div class="ref"><strong>${esc(refDe(i))}</strong>${tags.join("")}</div>
@@ -1055,6 +1106,108 @@ function renderMais() {
   $("#vozIdioma").textContent = `Versão atual: ${versaoAtual().nome}. A voz segue o idioma da versão.`;
 }
 
+// ============================================================ COMPARTILHAR VERSÍCULO
+// Gera um cartão (imagem 1080×1350, vinho e dourado) com o versículo e manda junto o texto e o link
+// do site. No Android abre o "compartilhar" do sistema (WhatsApp, status, Instagram...); no navegador
+// usa o compartilhar do celular ou, no computador, baixa a imagem e copia o texto.
+const SITE = CFG.site || (() => {
+  const m = /github\.com\/([^/]+)\/([^/]+)/.exec(CFG.releases || "");
+  return m ? `https://${m[1]}.github.io/${m[2]}/` : "https://evangelistabrasil.github.io/biblia-ia/";
+})();
+const linkDoVerso = (i) => `${SITE}#v=${encodeURIComponent(refDe(i))}`;
+const textoLimpo = (i) => limpar(txtOu(i)).replace(/\s+([,;:.!?])/g, "$1").replace(/\s{2,}/g, " ").trim();
+
+let iconeCartao = null;
+function carregarIconeCartao() {
+  return iconeCartao ||= new Promise((ok) => { const im = new Image(); im.onload = () => ok(im); im.onerror = () => ok(null); im.src = "icone-192.png"; });
+}
+function quebrarLinhas(ctx, texto, largura) {
+  const linhas = []; let atual = "";
+  for (const p of texto.split(/\s+/)) {
+    const teste = atual ? atual + " " + p : p;
+    if (ctx.measureText(teste).width > largura && atual) { linhas.push(atual); atual = p; } else atual = teste;
+  }
+  if (atual) linhas.push(atual);
+  return linhas;
+}
+async function cartaoDoVerso(i) {
+  const W = 1080, H = 1350, c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  const g = c.getContext("2d"), serif = getComputedStyle(document.documentElement).getPropertyValue("--serif") || "serif";
+  const fundo = g.createLinearGradient(0, 0, W, H);
+  fundo.addColorStop(0, "#6b2230"); fundo.addColorStop(0.55, "#4a1520"); fundo.addColorStop(1, "#24090f");
+  g.fillStyle = fundo; g.fillRect(0, 0, W, H);
+  const luz = g.createRadialGradient(W / 2, 260, 10, W / 2, 260, 620);
+  luz.addColorStop(0, "rgba(255,231,168,.22)"); luz.addColorStop(1, "rgba(255,231,168,0)");
+  g.fillStyle = luz; g.fillRect(0, 0, W, H);
+  g.strokeStyle = "rgba(217,180,106,.55)"; g.lineWidth = 3; g.strokeRect(40, 40, W - 80, H - 80);
+  const icone = await carregarIconeCartao();
+  if (icone) { g.save(); g.beginPath(); g.roundRect?.(W / 2 - 60, 90, 120, 120, 28); g.clip(); g.drawImage(icone, W / 2 - 60, 90, 120, 120); g.restore(); }
+  // texto do versículo: diminui a letra até caber
+  const texto = `“${textoLimpo(i)}”`, larg = 860, topo = 270, base = 1000;
+  let tam = 66, linhas, alt;
+  do {
+    g.font = `${tam}px ${serif}`;
+    linhas = quebrarLinhas(g, texto, larg); alt = linhas.length * tam * 1.38;
+    tam -= 2;
+  } while (alt > base - topo && tam > 26);
+  tam += 2;
+  g.fillStyle = "#f7ecdf"; g.textAlign = "center"; g.textBaseline = "middle";
+  let y = topo + (base - topo - alt) / 2 + tam * 0.69;
+  for (const l of linhas) { g.fillText(l, W / 2, y); y += tam * 1.38; }
+  g.font = `700 46px ${serif}`; g.fillStyle = "#e7c47a";
+  g.fillText(`${refDe(i)}`, W / 2, Math.min(y + 40, 1090));
+  g.font = `500 26px system-ui, sans-serif`; g.fillStyle = "rgba(247,236,223,.7)";
+  g.fillText(versaoAtual().nome || versaoAtual().sigla, W / 2, Math.min(y + 92, 1140));
+  // rodapé: nome do app e onde baixar
+  g.fillStyle = "rgba(217,180,106,.6)"; g.fillRect(W / 2 - 60, 1170, 120, 3);
+  g.font = `700 38px ${serif}`; g.fillStyle = "#f7ecdf"; g.fillText("Bíblia IA", W / 2, 1218);
+  g.font = `400 25px system-ui, sans-serif`; g.fillStyle = "#e7c47a";
+  g.fillText(SITE.replace(/^https?:\/\//, "").replace(/\/$/, ""), W / 2, 1262);
+  return c;
+}
+function textoParaCompartilhar(i) {
+  return `“${textoLimpo(i)}”\n— ${refDe(i)} (${versaoAtual().sigla})\n\n📖 Bíblia IA: grátis, sem anúncios e funciona sem internet.\n${linkDoVerso(i)}`;
+}
+
+async function compartilharVerso(i) {
+  const texto = textoParaCompartilhar(i), nome = `versiculo-${refDe(i).replace(/[^\p{L}\p{N}]+/gu, "-")}.png`;
+  try {
+    const canvas = await cartaoDoVerso(i);
+    const P = window.Capacitor?.Plugins;
+    if (NATIVO && P?.Share && P?.Filesystem) { // Android: grava a imagem no cache e abre o compartilhar
+      const base64 = canvas.toDataURL("image/png").split(",")[1];
+      const { uri } = await P.Filesystem.writeFile({ path: "versiculo.png", data: base64, directory: "CACHE" });
+      await P.Share.share({ title: refDe(i), text: texto, files: [uri], dialogTitle: "Compartilhar versículo" });
+      return;
+    }
+    const blob = await new Promise((ok) => canvas.toBlob(ok, "image/png"));
+    const arq = new File([blob], nome, { type: "image/png" });
+    if (navigator.canShare?.({ files: [arq] })) { await navigator.share({ files: [arq], text: texto, title: refDe(i) }); return; }
+    // computador: baixa a imagem e copia o texto com o link
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    toast((await copiar(texto)) ? "Imagem baixada e texto copiado com o link" : "Imagem baixada");
+  } catch (e) {
+    if (e?.name === "AbortError" || /cancel/i.test(String(e?.message || e))) return; // a pessoa desistiu
+    console.error(e);
+    toast((await copiar(texto)) ? "Não deu para gerar a imagem; o texto foi copiado" : "Não foi possível compartilhar");
+  }
+}
+
+// Link do site com versículo (#v=João%203%3A16): abre direto no capítulo, com o versículo destacado.
+function abrirLinkDeVersiculo() {
+  const m = /[#&]v=([^&]+)/.exec(location.hash || "");
+  if (!m) return false;
+  let ref = ""; try { ref = decodeURIComponent(m[1].replace(/\+/g, " ")); } catch { return false; }
+  const r = referencia(ref);
+  if (!r || !r.length) return false;
+  history.replaceState(null, "", location.pathname + location.search);
+  fecharOverlays(); estado.plano = null; ir("ler");
+  abrirCapitulo(capDe(r[0]), r[0]);
+  return true;
+}
+
 // ============================================================ BUSCA POR VOZ
 // Android: abre a janelinha de voz do próprio celular (VozPlugin.java). O app não pede permissão de
 // microfone: quem escuta é o serviço de voz do sistema e o app recebe só o texto.
@@ -1225,7 +1378,8 @@ function renderVdiaMais() {
   const x = estado.vdia, el = $("#vdiaMais");
   if (!x) return;
   el.innerHTML = `<p class="vt">${esc(x.t)}</p><p class="vr">${esc(x.ref)}</p>
-    <button type="button" class="btn" id="vdiaLerMais">Ler o capítulo</button>
+    <div class="bts2"><button type="button" class="btn" id="vdiaLerMais">Ler o capítulo</button>
+    <button type="button" class="btn sec" id="vdiaCompMais">Compartilhar</button></div>
     <p class="mut" style="margin-top:12px">A IA escolhe o versículo de cada dia pensando no que você tem lido, aqui mesmo no aparelho.</p>` +
     (ANDROID ? `<p class="mut"><strong>Na tela inicial do celular:</strong> toque e segure num espaço vazio da tela inicial › <em>Widgets</em> › <em>Bíblia IA</em> › arraste o <em>Versículo do dia</em>. Ele troca sozinho todo dia, mesmo sem abrir o app.</p>` : "");
 }
@@ -1274,9 +1428,15 @@ function ligarEventos() {
   $("#ant").addEventListener("click", () => navegar(-1));
   $("#prox").addEventListener("click", () => navegar(1));
   $("#mic").addEventListener("click", falarBusca);
+  $("#folhaCompartilhar").addEventListener("click", () => { if (folhaI != null) compartilharVerso(folhaI); });
+  $("#vdiaCompartilhar").addEventListener("click", () => { if (estado.vdia) compartilharVerso(estado.vdia.i); });
+  window.addEventListener("hashchange", abrirLinkDeVersiculo);
   $("#vdiaLer").addEventListener("click", lerVdia);
   $("#vdiaFechar").addEventListener("click", () => { if (estado.vdia) { S.vdiaVisto = estado.vdia.d; salvar(); } vdiaVisivel(); });
-  $("#vdiaMais").addEventListener("click", (e) => { if (e.target.id === "vdiaLerMais") lerVdia(); });
+  $("#vdiaMais").addEventListener("click", (e) => {
+    if (e.target.id === "vdiaLerMais") lerVdia();
+    else if (e.target.id === "vdiaCompMais" && estado.vdia) compartilharVerso(estado.vdia.i);
+  });
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") { abrirPeloWidget(); if (estado.vdia && estado.vdia.d !== dataLocal()) atualizarVdia(); }
     else atualizarVdia(); // ao sair do app: o widget já recebe os próximos dias com o que foi lido agora
@@ -1401,11 +1561,12 @@ async function iniciar() {
   $("#lista").innerHTML = `<li class="vazio">Digite uma palavra, um tema ou uma referência.</li>`;
   setTimeout(() => { prepararIndice(); if (!window.__semIA) carregarIA(); else carregarEmbeddings(); }, 50);
   abrirPeloWidget();
+  abrirLinkDeVersiculo();
   prepararMic();
   setTimeout(async () => { if (!window.__semIA) await carregarEmbeddings(); atualizarVdia(); }, 200);
   setTimeout(() => { autoAtualizarGuardado(); verificarNovaVersao(); }, 4000); // depois que tudo abriu
   setTimeout(oferecerApp, 1500);
-  window.__app = { textoFalado, planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
+  window.__app = { cartaoDoVerso, textoParaCompartilhar, compartilharVerso, acharTema, textoFalado, planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
   if (!INSTALADO && "serviceWorker" in navigator && self.isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 

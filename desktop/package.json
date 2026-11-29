@@ -18,7 +18,7 @@
   "build": {
     "appId": "com.evangelistapsilva.bibliaia",
     "productName": "Bíblia IA",
-    "copyright": "Criado por Evangelista P. Silva",
+    "copyright": "Made by Evangelista P. Silva",
     "files": [
       "main.js",
       "build/icon.png",
