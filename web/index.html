@@ -7,6 +7,7 @@
 <title>Bíblia IA</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-maskable-512.png">
 <style>
 /*
 VOICE: calma, reverente, direta; um livro para ler todo dia, com uma busca que entende o que você quis dizer.
@@ -65,6 +66,11 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px so
 form{display:flex;gap:8px;max-width:760px;margin:0 auto}
 input[type=search]{flex:1;font:16px var(--sans);padding:11px 14px;border-radius:12px;border:0;background:#fffaf5;color:#1d1416;min-height:46px}
 #ir{background:var(--ouro);color:#24140a;padding:0 16px}
+#mic{background:var(--capa2);color:#f7ecdf;width:46px;min-height:46px;padding:0;display:grid;place-items:center;flex:none}
+#mic svg{width:22px;height:22px}
+#mic.ouvindo{background:var(--ouro);color:#24140a;animation:pulso 1.2s ease-in-out infinite}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 0 rgba(217,180,106,.7)}50%{box-shadow:0 0 0 9px rgba(217,180,106,0)}}
+@media (prefers-reduced-motion:reduce){#mic.ouvindo{animation:none}}
 .modos{display:flex;gap:4px;max-width:760px;margin:8px auto 0;background:var(--capa2);padding:4px;border-radius:12px}
 .modos button{flex:1;color:#d9c3b4;min-height:34px;font-size:14px;border-radius:9px}
 .modos button[aria-pressed=true]{background:#f7ecdf;color:var(--capa)}
@@ -205,6 +211,7 @@ body.tocando{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
     <div class="linha1" style="margin-bottom:8px"><h1>Buscar</h1></div>
     <form id="f" autocomplete="off">
       <input id="q" type="search" placeholder="Tema, frase ou referência: Salmos 91" aria-label="Buscar" enterkeyhint="search">
+      <button id="mic" type="button" aria-label="Buscar falando" title="Buscar falando" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3.5"/></svg></button>
       <button id="ir" type="submit">Buscar</button>
     </form>
     <div class="modos" role="group" aria-label="Modo de busca">

@@ -11,6 +11,7 @@ public class MainActivity extends BridgeActivity {
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
+        registerPlugin(VozPlugin.class); // busca por voz (android-extra/java/VozPlugin.java)
         guardarToqueDoWidget(getIntent());
         super.onCreate(savedInstanceState);
     }

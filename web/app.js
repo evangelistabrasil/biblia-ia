@@ -1055,6 +1055,74 @@ function renderMais() {
   $("#vozIdioma").textContent = `Versão atual: ${versaoAtual().nome}. A voz segue o idioma da versão.`;
 }
 
+// ============================================================ BUSCA POR VOZ
+// Android: abre a janelinha de voz do próprio celular (VozPlugin.java). O app não pede permissão de
+// microfone: quem escuta é o serviço de voz do sistema e o app recebe só o texto.
+// Site no Chrome: reconhecimento de voz do navegador. Windows/Linux: o botão não aparece.
+const VOZ_NATIVA = NATIVO ? window.Capacitor?.Plugins?.Voz : null;
+const VozWeb = !NATIVO && !DESKTOP ? (window.SpeechRecognition || window.webkitSpeechRecognition || null) : null;
+const idiomaBusca = () => ({ en: "en-US", es: "es-ES", fr: "fr-FR" }[versaoAtual().idioma] || "pt-BR");
+let reconhecendo = null;
+
+async function prepararMic() {
+  let ok = false;
+  if (VOZ_NATIVA) { try { ok = !!(await VOZ_NATIVA.disponivel()).ok; } catch { ok = false; } }
+  else ok = !!VozWeb;
+  $("#mic").hidden = !ok;
+}
+
+// "Primeira Coríntios capítulo treze" vira "1 Coríntios 13"; tira o ponto final que o ditado põe.
+const NUM_FALADO = { um: 1, uma: 1, dois: 2, duas: 2, "três": 3, tres: 3, quatro: 4, cinco: 5, seis: 6, sete: 7, oito: 8, nove: 9, dez: 10,
+  onze: 11, doze: 12, treze: 13, quatorze: 14, catorze: 14, quinze: 15, dezesseis: 16, dezessete: 17, dezoito: 18, dezenove: 19, vinte: 20 };
+function textoFalado(t) {
+  t = t.trim().replace(/[.!?]+$/, "");
+  t = t.replace(/^(primeir[oa]|1[ºª])\s+/i, "1 ").replace(/^(segund[oa]|2[ºª])\s+/i, "2 ").replace(/^(terceir[oa]|3[ºª])\s+/i, "3 ");
+  const numeros = t.replace(/\b(cap[ií]tulo|vers[ií]culo)s?\b/gi, " ")
+    .replace(/\b([a-zêé]+)\b/gi, (w) => NUM_FALADO[w.toLowerCase()] ?? w).replace(/\s{2,}/g, " ").trim();
+  // só troca palavras por números quando vira uma referência ("João três dezesseis" -> "João 3 16")
+  if (/\b(cap[ií]tulo|vers[ií]culo)\b/i.test(t) || referencia(numeros)?.length) return numeros;
+  return t.replace(/\s{2,}/g, " ").trim();
+}
+function buscarFalado(t) {
+  t = textoFalado(t);
+  if (!t) return;
+  $("#q").value = t;
+  ir("buscar");
+  executarBusca();
+}
+
+async function falarBusca() {
+  const bt = $("#mic");
+  if (VOZ_NATIVA) {
+    if (bt.classList.contains("ouvindo")) return;
+    bt.classList.add("ouvindo");
+    try {
+      const { texto } = await VOZ_NATIVA.ouvir({ idioma: idiomaBusca(), aviso: "Fale o que você quer encontrar na Bíblia" });
+      if (texto) buscarFalado(texto);
+    } catch (e) { console.error(e); toast("A busca por voz não está disponível neste celular"); }
+    finally { bt.classList.remove("ouvindo"); }
+    return;
+  }
+  if (!VozWeb) return;
+  if (reconhecendo) { reconhecendo.stop(); return; } // tocar de novo para de ouvir
+  const r = new VozWeb();
+  reconhecendo = r;
+  r.lang = idiomaBusca(); r.interimResults = true; r.maxAlternatives = 1;
+  let final = "";
+  r.onresult = (e) => {
+    let t = ""; for (const res of e.results) t += res[0].transcript;
+    $("#q").value = t;
+    if (e.results[e.results.length - 1].isFinal) final = t;
+  };
+  r.onerror = (e) => {
+    if (e.error === "not-allowed" || e.error === "service-not-allowed") toast("Permita o microfone no navegador para buscar falando");
+    else if (e.error !== "no-speech" && e.error !== "aborted") toast("Não entendi. Toque no microfone e tente de novo");
+  };
+  r.onend = () => { reconhecendo = null; bt.classList.remove("ouvindo"); if (final.trim()) buscarFalado(final); };
+  bt.classList.add("ouvindo"); toast("Pode falar…");
+  try { r.start(); } catch { reconhecendo = null; bt.classList.remove("ouvindo"); }
+}
+
 // ============================================================ VERSÍCULO DO DIA
 // Todo dia um versículo da lista de web/vdia.json (feita pelo preparar_vdia.py). A IA escolhe, dentro
 // da lista, os que mais combinam com o que a pessoa leu e abriu nos últimos dias (embeddings guardados,
@@ -1205,6 +1273,7 @@ function ligarEventos() {
   });
   $("#ant").addEventListener("click", () => navegar(-1));
   $("#prox").addEventListener("click", () => navegar(1));
+  $("#mic").addEventListener("click", falarBusca);
   $("#vdiaLer").addEventListener("click", lerVdia);
   $("#vdiaFechar").addEventListener("click", () => { if (estado.vdia) { S.vdiaVisto = estado.vdia.d; salvar(); } vdiaVisivel(); });
   $("#vdiaMais").addEventListener("click", (e) => { if (e.target.id === "vdiaLerMais") lerVdia(); });
@@ -1332,10 +1401,11 @@ async function iniciar() {
   $("#lista").innerHTML = `<li class="vazio">Digite uma palavra, um tema ou uma referência.</li>`;
   setTimeout(() => { prepararIndice(); if (!window.__semIA) carregarIA(); else carregarEmbeddings(); }, 50);
   abrirPeloWidget();
+  prepararMic();
   setTimeout(async () => { if (!window.__semIA) await carregarEmbeddings(); atualizarVdia(); }, 200);
   setTimeout(() => { autoAtualizarGuardado(); verificarNovaVersao(); }, 4000); // depois que tudo abriu
   setTimeout(oferecerApp, 1500);
-  window.__app = { planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
+  window.__app = { textoFalado, planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
   if (!INSTALADO && "serviceWorker" in navigator && self.isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 

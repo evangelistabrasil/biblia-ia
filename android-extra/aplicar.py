@@ -7,10 +7,10 @@ script roda depois do `npx cap sync android`:
 
   python3 android-extra/aplicar.py
 
-- copia VersiculoWidget.java e MainActivity.java (com o pacote do appId)
+- copia VersiculoWidget.java, VozPlugin.java e MainActivity.java (com o pacote do appId)
 - copia layout, fundo, textos e a configuração do widget
 - copia web/vdia.json como lista padrão do widget (res/raw/vdia_padrao.json)
-- registra o widget no AndroidManifest.xml (sem nenhuma permissão nova)
+- registra o widget e a consulta ao serviço de voz no AndroidManifest.xml (sem nenhuma permissão nova)
 """
 import json
 import re
@@ -21,6 +21,15 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 EXTRA = RAIZ / "android-extra"
 MAIN = RAIZ / "android" / "app" / "src" / "main"
+
+CONSULTA_VOZ = """
+    <!-- Busca por voz: consulta a janelinha de voz do sistema (android-extra/aplicar.py) -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+    </queries>
+"""
 
 RECEIVER = """
         <!-- Widget "Versículo do dia" (android-extra/aplicar.py) -->
@@ -61,6 +70,10 @@ def main():
 
     manifesto = MAIN / "AndroidManifest.xml"
     xml = manifesto.read_text(encoding="utf-8")
+    if "android.speech.action.RECOGNIZE_SPEECH" not in xml:
+        # Android 11+: deixa o app saber se existe o serviço de voz (não é permissão)
+        xml = xml.replace("</manifest>", CONSULTA_VOZ + "</manifest>", 1)
+        manifesto.write_text(xml, encoding="utf-8")
     if ".VersiculoWidget" not in xml:
         if "</application>" not in xml:
             sys.exit("✘ AndroidManifest.xml sem </application>")
