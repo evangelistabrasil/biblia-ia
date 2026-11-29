@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#4a1520">
 <title>Bíblia IA</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -22,26 +22,32 @@ LAYOUT: barra de topo por área, conteúdo numa coluna de leitura, abas fixas em
   --linha:light-dark(#eadfdc,#2e2426);--chip:light-dark(#f6efed,#2a2022);--ok:light-dark(#2f6b3a,#8fd19e);
   --realce:light-dark(#fff1cc,#4a3a12);--titulo:light-dark(#4a1520,#e7b9a8);
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--fs:19px}
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--fs:19px;
+  /* áreas da câmera (recorte), barra de status e barra de navegação, em qualquer posição da tela.
+     env() vem do navegador; --safe-area-inset-* vem do Capacitor no Android (WebView antigo) */
+  --sat:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px));
+  --sar:max(env(safe-area-inset-right,0px),var(--safe-area-inset-right,0px));
+  --sab:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px));
+  --sal:max(env(safe-area-inset-left,0px),var(--safe-area-inset-left,0px))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:130px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;
-  padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  padding-bottom:calc(68px + var(--sab))}
 [hidden]{display:none!important}
 button{font:600 15px var(--sans);min-height:44px;border-radius:12px;border:0;cursor:pointer;color:inherit;background:none}
 button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--ouro);outline-offset:2px}
 .topo{position:sticky;top:0;z-index:5;background:var(--capa);color:#f7ecdf;
-  padding:max(10px,env(safe-area-inset-top)) 12px 10px;box-shadow:0 2px 0 var(--ouro)}
+  padding:max(10px,var(--sat)) max(12px,var(--sar)) 10px max(12px,var(--sal));box-shadow:0 2px 0 var(--ouro)}
 .topo .linha1{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:760px;margin:0 auto}
 .topo h1{margin:0;font:700 21px/1.1 var(--serif)}
 .topo .claro{background:var(--capa2);color:#f3e3d3;padding:0 12px}
 #btnRef{font:700 19px var(--serif);background:var(--capa2);padding:0 14px;display:flex;align-items:center;gap:8px;flex:1;justify-content:flex-start;max-width:340px}
 #btnRef::after{content:"";border:6px solid transparent;border-top-color:var(--ouro2);margin-top:6px}
 .fontes{display:flex;gap:6px}.fontes button{width:44px;background:var(--capa2);color:#f3e3d3;font-family:var(--serif)}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.wrap{max-width:calc(760px + var(--sal) + var(--sar));margin:0 auto;padding:0 max(18px,var(--sar)) 0 max(18px,var(--sal))}
 /* ---------- leitor ---------- */
-#planoBarra{background:var(--realce);color:var(--ink);font-size:14px;padding:8px 18px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+#planoBarra{background:var(--realce);color:var(--ink);font-size:14px;padding:8px max(18px,var(--sar)) 8px max(18px,var(--sal));display:flex;justify-content:space-between;gap:10px;align-items:center}
 #planoBarra button{min-height:32px;font-size:13px;padding:0 10px;background:var(--chip);white-space:nowrap;flex:none}
 #capitulo h2{font:700 30px/1.1 var(--serif);margin:26px 0 4px;color:var(--titulo);text-wrap:balance}
 #capitulo .sub{color:var(--mute);font-size:13px;margin:0 0 18px}
@@ -127,10 +133,10 @@ details.sobre{color:var(--mute);font-size:13px;margin:26px 0 10px}details.sobre 
 .grade button.atual{background:var(--capa);color:#f7ecdf}
 .fundo{position:fixed;inset:0;z-index:30;background:#0007}
 .folha{position:fixed;left:0;right:0;bottom:0;z-index:31;background:var(--bg);border-radius:18px 18px 0 0;
-  padding:18px 18px calc(18px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -6px 30px #0004}
+  padding:18px max(18px,var(--sar)) calc(18px + var(--sab)) max(18px,var(--sal));max-width:760px;margin:0 auto;box-shadow:0 -6px 30px #0004}
 .folha strong{font:700 19px var(--serif);color:var(--titulo)}.folha p{font:17px/1.6 var(--serif);margin:6px 0 14px;max-height:40vh;overflow:auto}
 .folha .bts{display:grid;gap:8px}
-#abas{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;background:var(--capa);border-top:2px solid var(--ouro);padding-bottom:env(safe-area-inset-bottom)}
+#abas{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;background:var(--capa);border-top:2px solid var(--ouro);padding:0 var(--sar) var(--sab) var(--sal)}
 #abas button{flex:1;color:#d9c3b4;border-radius:0;min-height:58px;font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
 #abas button svg{width:22px;height:22px}
 #abas button.tem-aviso::after{content:"";position:absolute;margin:-26px 0 0 26px;width:9px;height:9px;border-radius:50%;background:#ffcf5a}
@@ -158,11 +164,11 @@ details.sobre{color:var(--mute);font-size:13px;margin:26px 0 10px}details.sobre 
 .folha .mut{color:var(--mute);font-size:14px}
 #btnOuvir{background:var(--capa2);color:#f3dca9;padding:0 12px;white-space:nowrap;flex:none}
 .vs.lendo{background:light-dark(#efe4ff,#2f2540);box-shadow:inset 3px 0 0 var(--ouro)}
-#player{position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));z-index:11;background:var(--capa2);color:#f7ecdf;
-  display:flex;align-items:center;gap:8px;padding:8px 12px;box-shadow:0 -2px 12px #0005}
+#player{position:fixed;left:0;right:0;bottom:calc(60px + var(--sab));z-index:11;background:var(--capa2);color:#f7ecdf;
+  display:flex;align-items:center;gap:8px;padding:8px max(12px,var(--sar)) 8px max(12px,var(--sal));box-shadow:0 -2px 12px #0005}
 #player span{flex:1;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #player button{background:#f7ecdf;color:var(--capa);min-width:48px;font-size:15px;padding:0 12px}
-body.tocando{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
+body.tocando{padding-bottom:calc(128px + var(--sab))}
 .iabox{display:flex;align-items:center;gap:8px;max-width:760px;margin:8px auto 0;font-size:13px;color:#e9d6c4}
 .iabox .pt{width:9px;height:9px;border-radius:50%;background:#c9a24a;flex:none}
 .iabox.ok .pt{background:#7fd18f}.iabox.erro .pt{background:#ff8f80}
@@ -178,7 +184,7 @@ body.tocando{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
 .card .btn{margin-top:8px}
 .prog{height:10px;border-radius:9px;background:var(--chip);overflow:hidden;margin:10px 0 4px}.prog span{display:block;height:100%;width:0;background:var(--ouro);transition:width .2s}
 .estado-ok{color:var(--ok);font-weight:600}
-#toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:60}
+#toast{position:fixed;left:50%;bottom:calc(84px + var(--sab));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:60}
 @media (prefers-reduced-motion:no-preference){.folha{animation:sobe .2s ease-out}@keyframes sobe{from{transform:translateY(30px);opacity:.5}}}
 </style>
 </head>

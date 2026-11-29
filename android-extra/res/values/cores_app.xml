@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cor da capa da Bíblia IA: aparece nas faixas da câmera e das barras do sistema -->
+    <color name="biblia_moldura">#4A1520</color>
+</resources>

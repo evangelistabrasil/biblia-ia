@@ -68,6 +68,18 @@ def main():
     (raw / "vdia_padrao.json").write_text(json.dumps(lista, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"✔ recursos do widget e lista padrão ({len(lista)} versículos)")
 
+    # Fundo da janela na cor da capa: se o Android reservar uma faixa para a câmera (recorte)
+    # ou para as barras do sistema, ela fica vinho como o app, e não branca.
+    estilos = MAIN / "res" / "values" / "styles.xml"
+    css = estilos.read_text(encoding="utf-8")
+    if "biblia_moldura" not in css:
+        novo, n = re.subn(r'(<style name="AppTheme\.NoActionBar"[^>]*>)',
+                          r'\1\n        <item name="android:windowBackground">@color/biblia_moldura</item>', css, count=1)
+        if n != 1:
+            sys.exit("✘ styles.xml sem AppTheme.NoActionBar")
+        estilos.write_text(novo, encoding="utf-8")
+    print("✔ fundo da janela na cor do app (faixas laterais e da câmera)")
+
     manifesto = MAIN / "AndroidManifest.xml"
     xml = manifesto.read_text(encoding="utf-8")
     if "android.speech.action.RECOGNIZE_SPEECH" not in xml:
