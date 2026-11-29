@@ -5,12 +5,13 @@
   "description": "Bíblia com leitura, planos, áudio e busca com IA no aparelho",
   "author": "Evangelista P. Silva",
   "scripts": {
-    "android:preparar": "cap add android || true; capacitor-assets generate --android --iconBackgroundColor '#4a1520' --iconBackgroundColorDark '#4a1520' --splashBackgroundColor '#4a1520' --splashBackgroundColorDark '#141011'; cap sync android"
+    "android:preparar": "cap add android || true; capacitor-assets generate --android --iconBackgroundColor '#4a1520' --iconBackgroundColorDark '#4a1520' --splashBackgroundColor '#4a1520' --splashBackgroundColorDark '#141011'; cap sync android; python3 android-extra/aplicar.py"
   },
   "dependencies": {
     "@capacitor-community/text-to-speech": "8.0.2",
     "@capacitor/android": "8.6.2",
-    "@capacitor/core": "8.6.2"
+    "@capacitor/core": "8.6.2",
+    "@capacitor/preferences": "8.0.1"
   },
   "devDependencies": {
     "@capacitor/assets": "4.0.0",

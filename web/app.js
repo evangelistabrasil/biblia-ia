@@ -11,6 +11,9 @@ const APOIO = { autor: "Evangelista P. Silva", pix: CFG.pix || "", mostrar: CFG.
 const NATIVO = !!window.Capacitor?.isNativePlatform?.();
 const DESKTOP = /Electron/i.test(navigator.userAgent);
 const INSTALADO = NATIVO || DESKTOP;   // tudo já vem dentro do app: não precisa do botão "Baixar"
+const ANDROID = NATIVO && window.Capacitor?.getPlatform?.() === "android";
+// Armazenamento do Android que o widget "Versículo do dia" também lê (SharedPreferences "CapacitorStorage")
+const PREFS = NATIVO ? window.Capacitor?.Plugins?.Preferences : null;
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -93,6 +96,7 @@ async function trocarVersao(id) {
   const y = window.scrollY;
   abrirCapitulo(estado.cap, null, false); window.scrollTo(0, y);
   $("#btnVersao").textContent = versaoAtual().sigla;
+  if (estado.vdia) atualizarVdia(); // versículo do dia (e widget) na versão escolhida
   if (estado.view === "buscar") estado.semDe !== null ? mostrarSemelhantes(estado.semDe) : executarBusca();
 }
 const nomeCap = (id) => `${B.livros[CAPS[id].b].nome} ${CAPS[id].c}`;
@@ -339,6 +343,7 @@ function abrirCapitulo(id, destaque = null, salvarPos = true) {
   h += `</div>`;
   $("#capitulo").innerHTML = h;
   if (salvarPos && !estado.plano) { S.cap = id; salvar(); }
+  if (salvarPos) registrarLeitura(id, destaque);
   atualizarNavCap();
   if (destaque !== null) {
     const el = $("#v" + VS[destaque]);
@@ -349,6 +354,7 @@ function abrirCapitulo(id, destaque = null, salvarPos = true) {
 function atualizarNavCap() {
   const p = estado.plano;
   $("#planoBarra").hidden = !p;
+  vdiaVisivel();
   if (!p) {
     $("#ant").disabled = estado.cap === 0;
     $("#ant").textContent = "‹ Anterior";
@@ -435,6 +441,7 @@ const TANAKH = {
 let folhaI = null;
 function abrirFolha(i) {
   folhaI = i;
+  registrarInteresse(i);
   $("#folhaRef").textContent = refDe(i);
   $("#folhaTxt").innerHTML = italico(txtOu(i));
   $("#fundo").hidden = $("#folha").hidden = false;
@@ -486,6 +493,7 @@ async function executarBusca() {
 
 function mostrarSemelhantes(i) {
   estado.semDe = i; estado.ultima = "";
+  registrarInteresse(i);
   const t = performance.now();
   const res = semelhantes(i);
   $("#origem").innerHTML = `<div class="origem"><span class="tag">passagens semelhantes a</span><br><strong>${esc(refDe(i))}</strong><p>${italico(txtOu(i))}</p></div>`;
@@ -664,14 +672,19 @@ function iaStatus(txt, cls = "") {
   if (estado.view === "mais") renderMais();
 }
 
-async function carregarEmbeddings() {
-  try {
-    const r = await fetch("emb.bin");
-    if (!r.ok) throw new Error("emb.bin " + r.status);
-    EMB = new Int8Array(await r.arrayBuffer());
-    if (EMB.length !== N * B.dims) throw new Error("emb.bin com tamanho inesperado");
-  } catch (e) { EMB = null; console.error(e); estado.iaErro = String(e?.message || e); iaStatus("Dados da IA não encontrados: só palavras", "erro"); return false; }
-  return true;
+let embCarregando = null; // a busca e o versículo do dia podem pedir ao mesmo tempo: baixa uma vez só
+function carregarEmbeddings() {
+  if (EMB) return Promise.resolve(true);
+  return (embCarregando ||= (async () => {
+    try {
+      const r = await fetch("emb.bin");
+      if (!r.ok) throw new Error("emb.bin " + r.status);
+      EMB = new Int8Array(await r.arrayBuffer());
+      if (EMB.length !== N * B.dims) throw new Error("emb.bin com tamanho inesperado");
+    } catch (e) { EMB = null; console.error(e); estado.iaErro = String(e?.message || e); iaStatus("Dados da IA não encontrados: só palavras", "erro"); return false; }
+    finally { embCarregando = null; }
+    return true;
+  })());
 }
 
 async function carregarIA() {
@@ -975,6 +988,7 @@ async function oferecerApp() {
 }
 
 function renderMais() {
+  renderVdiaMais();
   // --- offline
   let h;
   $("#cardBaixarApp").hidden = !CFG.releases || INSTALADO;
@@ -1041,6 +1055,134 @@ function renderMais() {
   $("#vozIdioma").textContent = `Versão atual: ${versaoAtual().nome}. A voz segue o idioma da versão.`;
 }
 
+// ============================================================ VERSÍCULO DO DIA
+// Todo dia um versículo da lista de web/vdia.json (feita pelo preparar_vdia.py). A IA escolhe, dentro
+// da lista, os que mais combinam com o que a pessoa leu e abriu nos últimos dias (embeddings guardados,
+// sem o modelo e sem internet); 1 dia em cada 4 é uma surpresa fora desse tema. Tudo fica no aparelho.
+// No Android, os próximos 14 dias vão para o widget da tela inicial (ele funciona mesmo sem abrir o app).
+let VDIA = null;              // [{i, ref, t}]
+const DIAS_WIDGET = 14;
+const dataLocal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const capDe = (i) => capId[LV[i]][CP[i] - 1];
+function semente(s) { let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+
+function registrarLeitura(cap, verso = null) {
+  S.lidos = [cap, ...(S.lidos || []).filter((c) => c !== cap)].slice(0, 20);
+  if (verso !== null) registrarInteresse(verso); else salvar();
+}
+function registrarInteresse(i) {
+  S.interesse = [i, ...(S.interesse || []).filter((x) => x !== i)].slice(0, 30);
+  salvar();
+}
+
+// Média dos embeddings do que a pessoa leu/abriu (os mais recentes pesam mais).
+function vetorInteresse() {
+  if (!EMB) return null;
+  const dim = B.dims, v = new Float32Array(dim);
+  let peso = 0;
+  const somar = (i, p) => { const o = i * dim; for (let j = 0; j < dim; j++) v[j] += EMB[o + j] * p; peso += p; };
+  (S.interesse || []).slice(0, 20).forEach((i, k) => { if (i >= 0 && i < N) somar(i, 2 / (1 + k * 0.2)); });
+  (S.lidos || []).slice(0, 10).forEach((c, k) => {
+    const C = CAPS[c]; if (!C) return;
+    const n = C.fim - C.ini, passo = Math.max(1, Math.floor(n / 8)), qtd = Math.ceil(n / passo);
+    for (let i = C.ini; i < C.fim; i += passo) somar(i, 1 / (1 + k * 0.3) / qtd);
+  });
+  return peso ? v : null;
+}
+
+function escolherVdia(data, vet, usados) {
+  const r = semente("vdia " + data);
+  let cand = VDIA.filter((x) => !usados.has(x.i));
+  if (cand.length < 20) cand = VDIA.slice();
+  if (vet && r % 4 !== 0) { // 3 dias em 4: perto do que a pessoa tem lido
+    const dim = B.dims;
+    cand = cand.map((x) => { let a = 0; const o = x.i * dim; for (let j = 0; j < dim; j++) a += EMB[o + j] * vet[j]; return [x, a]; })
+      .sort((a, b) => b[1] - a[1]).slice(0, 12).map((a) => a[0]);
+  }
+  return cand[(r >>> 3) % cand.length];
+}
+
+// Texto para mostrar: a versão que a pessoa lê (português, inglês, espanhol, francês) ou a Almeida.
+function textoVdia(x) {
+  const V = versaoAtual();
+  if (V.id === "almeida" || V.idioma === "he" || V.idioma === "el") return x.t;
+  const t = txt(x.i);
+  return t ? limpar(t).replace(/\s+([,;:.!?])/g, "$1").replace(/\s{2,}/g, " ").trim() : x.t;
+}
+
+async function planejarVdia() {
+  if (!VDIA) {
+    try { VDIA = await (await fetch("vdia.json")).json(); } catch (e) { console.error(e); return null; }
+  }
+  if (!VDIA.length) return null;
+  const agora = new Date(), datas = [];
+  for (let k = 0; k < DIAS_WIDGET; k++) datas.push(dataLocal(new Date(agora.getFullYear(), agora.getMonth(), agora.getDate() + k)));
+  const M = (S.vdia ||= {});
+  const antigos = Object.keys(M).filter((d) => d < datas[0]).sort();
+  for (const d of antigos.slice(0, Math.max(0, antigos.length - 90))) delete M[d];
+  const usados = new Set(antigos.map((d) => M[d]));
+  const vet = vetorInteresse();
+  datas.forEach((d, k) => {
+    if (k === 0 && VDIA.some((x) => x.i === M[d])) { usados.add(M[d]); return; } // o de hoje não muda depois de escolhido
+    const x = escolherVdia(d, vet, usados);
+    M[d] = x.i; usados.add(x.i);
+  });
+  salvar();
+  const porI = new Map(VDIA.map((x) => [x.i, x]));
+  return datas.map((d) => { const x = porI.get(M[d]); return { d, i: x.i, ref: x.ref, t: textoVdia(x) }; });
+}
+
+async function atualizarVdia() {
+  const lista = await planejarVdia();
+  if (!lista) return;
+  estado.vdia = lista[0];
+  mostrarVdia();
+  if (PREFS) {
+    try {
+      const dias = Object.fromEntries(lista.map((x) => [x.d, { ref: x.ref, t: x.t, i: x.i }]));
+      await PREFS.set({ key: "vdia", value: JSON.stringify({ v: 1, dias }) });
+    } catch (e) { console.error("widget", e); }
+  }
+}
+
+function mostrarVdia() {
+  const x = estado.vdia; if (!x) return;
+  $("#vdiaTxt").textContent = x.t;
+  $("#vdiaRef").textContent = x.ref;
+  vdiaVisivel();
+  if (estado.view === "mais") renderVdiaMais();
+}
+function vdiaVisivel() { $("#vdia").hidden = !estado.vdia || S.vdiaVisto === estado.vdia.d || !!estado.plano; }
+function renderVdiaMais() {
+  const x = estado.vdia, el = $("#vdiaMais");
+  if (!x) return;
+  el.innerHTML = `<p class="vt">${esc(x.t)}</p><p class="vr">${esc(x.ref)}</p>
+    <button type="button" class="btn" id="vdiaLerMais">Ler o capítulo</button>
+    <p class="mut" style="margin-top:12px">A IA escolhe o versículo de cada dia pensando no que você tem lido, aqui mesmo no aparelho.</p>` +
+    (ANDROID ? `<p class="mut"><strong>Na tela inicial do celular:</strong> toque e segure num espaço vazio da tela inicial › <em>Widgets</em> › <em>Bíblia IA</em> › arraste o <em>Versículo do dia</em>. Ele troca sozinho todo dia, mesmo sem abrir o app.</p>` : "");
+}
+function lerVdia() {
+  const x = estado.vdia; if (!x) return;
+  S.vdiaVisto = x.d; salvar(); $("#vdia").hidden = true;
+  fecharOverlays(); estado.plano = null; ir("ler");
+  abrirCapitulo(capDe(x.i), x.i);
+}
+
+// Tocou no widget: o Android guarda o versículo em "abrir_vdia"; o app abre direto no capítulo.
+async function abrirPeloWidget() {
+  if (!PREFS) return;
+  try {
+    const { value } = await PREFS.get({ key: "abrir_vdia" });
+    if (value == null) return;
+    await PREFS.remove({ key: "abrir_vdia" });
+    const i = parseInt(value, 10);
+    if (!(i >= 0 && i < N)) return;
+    if (estado.vdia && estado.vdia.i === i) { S.vdiaVisto = estado.vdia.d; salvar(); $("#vdia").hidden = true; }
+    fecharOverlays(); estado.plano = null; ir("ler");
+    abrirCapitulo(capDe(i), i);
+  } catch (e) { console.error(e); }
+}
+
 // ============================================================ início
 function ligarEventos() {
   document.querySelectorAll("#abas button").forEach((b) => b.addEventListener("click", () => {
@@ -1063,6 +1205,13 @@ function ligarEventos() {
   });
   $("#ant").addEventListener("click", () => navegar(-1));
   $("#prox").addEventListener("click", () => navegar(1));
+  $("#vdiaLer").addEventListener("click", lerVdia);
+  $("#vdiaFechar").addEventListener("click", () => { if (estado.vdia) { S.vdiaVisto = estado.vdia.d; salvar(); } vdiaVisivel(); });
+  $("#vdiaMais").addEventListener("click", (e) => { if (e.target.id === "vdiaLerMais") lerVdia(); });
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") { abrirPeloWidget(); if (estado.vdia && estado.vdia.d !== dataLocal()) atualizarVdia(); }
+    else atualizarVdia(); // ao sair do app: o widget já recebe os próximos dias com o que foi lido agora
+  });
   $("#planoSair").addEventListener("click", () => { estado.plano = null; atualizarNavCap(); S.cap = estado.cap; salvar(); });
   const fonte = (d) => { S.fonte = Math.max(15, Math.min(28, S.fonte + d)); document.documentElement.style.setProperty("--fs", S.fonte + "px"); salvar(); };
   $("#btnVersao").addEventListener("click", () => abrirFolha2(htmlVersoes()));
@@ -1182,9 +1331,11 @@ async function iniciar() {
   $("#carregando").hidden = true;
   $("#lista").innerHTML = `<li class="vazio">Digite uma palavra, um tema ou uma referência.</li>`;
   setTimeout(() => { prepararIndice(); if (!window.__semIA) carregarIA(); else carregarEmbeddings(); }, 50);
+  abrirPeloWidget();
+  setTimeout(async () => { if (!window.__semIA) await carregarEmbeddings(); atualizarVdia(); }, 200);
   setTimeout(() => { autoAtualizarGuardado(); verificarNovaVersao(); }, 4000); // depois que tudo abriu
   setTimeout(oferecerApp, 1500);
-  window.__app = { novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
+  window.__app = { planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
   if (!INSTALADO && "serviceWorker" in navigator && self.isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 

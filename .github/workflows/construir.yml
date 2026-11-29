@@ -63,6 +63,9 @@ jobs:
       - name: Versões da Bíblia
         run: python preparar_versoes.py
 
+      - name: Versículo do dia (lista do app e do widget)
+        run: python preparar_vdia.py
+
       - name: Índice da busca (31.102 versículos)
         run: python biblia_busca.py indexar biblia_almeida.json --se-necessario
 
@@ -133,6 +136,7 @@ jobs:
           npx cap add android
           npx capacitor-assets generate --android --iconBackgroundColor '#4a1520' --iconBackgroundColorDark '#4a1520' --splashBackgroundColor '#4a1520' --splashBackgroundColorDark '#141011'
           npx cap sync android
+          python3 android-extra/aplicar.py   # widget "Versículo do dia" na tela inicial
 
       - name: Número da versão
         run: |

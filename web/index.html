@@ -48,6 +48,15 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px so
 .vs sup{font:700 11px var(--sans);color:var(--ouro);margin-right:5px;vertical-align:4px}
 .vs i{color:light-dark(#5b4b4d,#cbbdb9)}
 .vs.destaque{background:var(--realce)}
+/* ---------- versículo do dia ---------- */
+.vdia{background:linear-gradient(135deg,var(--capa),var(--capa2));color:#f4ece6;border-radius:16px;padding:12px 16px 12px;margin:18px 0 6px;box-shadow:0 6px 18px rgba(74,21,32,.18)}
+.vdia-top{display:flex;justify-content:space-between;align-items:center;font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ouro2)}
+.vdia-top button{color:#f4ece6;font-size:24px;font-weight:400;line-height:1;min-height:36px;min-width:36px;padding:0;margin:-6px -8px -6px 0;opacity:.75}
+.vdia p{margin:4px 0 10px;font:17px/1.5 var(--serif);text-wrap:pretty}
+.vdia-pe{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.vdia-pe strong{color:var(--ouro2);font-weight:600}
+.vdia-pe button{background:rgba(255,255,255,.12);color:#f4ece6;border-radius:999px;padding:0 14px;font-size:13px;min-height:36px;white-space:nowrap}
+#vdiaMais .vt{font:17px/1.5 var(--serif);margin:6px 0 2px}#vdiaMais .vr{color:var(--titulo);font-weight:600;font-size:14px;margin:0 0 12px}
 .navcap{display:flex;gap:10px;margin:28px 0 20px}
 .navcap button{flex:1;background:var(--chip);font-size:15px}
 .navcap button.prin{background:var(--capa);color:#f7ecdf}
@@ -179,6 +188,11 @@ body.tocando{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
   </div></div>
   <div id="planoBarra" hidden><span id="planoTxt"></span><button id="planoSair" type="button">Sair do plano</button></div>
   <div class="wrap">
+    <aside id="vdia" class="vdia" hidden aria-label="Versículo do dia">
+      <div class="vdia-top"><span>Versículo do dia</span><button type="button" id="vdiaFechar" aria-label="Fechar o versículo do dia">×</button></div>
+      <p id="vdiaTxt"></p>
+      <div class="vdia-pe"><strong id="vdiaRef"></strong><button type="button" id="vdiaLer">Ler o capítulo ›</button></div>
+    </aside>
     <article id="capitulo"></article>
     <nav class="navcap"><button id="ant" type="button">‹ Anterior</button><button id="prox" type="button" class="prin">Próximo ›</button></nav>
     <p class="credito"></p>
@@ -226,6 +240,10 @@ body.tocando{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
 <section id="v-mais" hidden>
   <div class="topo"><div class="linha1"><h1>Mais</h1></div></div>
   <div class="wrap">
+    <div class="card" id="cardVdia">
+      <h3>Versículo do dia</h3>
+      <div id="vdiaMais"><p class="mut">Carregando…</p></div>
+    </div>
     <div class="card" id="cardBaixarApp" hidden>
       <h3>Instale o app</h3>
       <p class="mut">Versões para Android, Windows e Linux, com tudo dentro (funcionam sem internet).</p>

@@ -27,3 +27,4 @@ web/lib/transformers.min.js
 # chaves NUNCA vão para o GitHub
 *.jks
 *.keystore
+loja/

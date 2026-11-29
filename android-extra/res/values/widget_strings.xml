@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_nome">Versículo do dia</string>
+    <string name="widget_titulo">VERSÍCULO DO DIA</string>
+    <string name="widget_descricao">Um versículo novo a cada dia, escolhido pela IA da Bíblia IA</string>
+    <string name="widget_exemplo_texto">O SENHOR é meu pastor, nada me faltará.</string>
+    <string name="widget_exemplo_ref">Salmos 23:1</string>
+</resources>

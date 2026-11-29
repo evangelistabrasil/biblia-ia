@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""
+Coloca o widget "Versículo do dia" no projeto Android gerado pelo Capacitor.
+
+A pasta android/ é criada do zero a cada compilação (npx cap add android), então este
+script roda depois do `npx cap sync android`:
+
+  python3 android-extra/aplicar.py
+
+- copia VersiculoWidget.java e MainActivity.java (com o pacote do appId)
+- copia layout, fundo, textos e a configuração do widget
+- copia web/vdia.json como lista padrão do widget (res/raw/vdia_padrao.json)
+- registra o widget no AndroidManifest.xml (sem nenhuma permissão nova)
+"""
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+EXTRA = RAIZ / "android-extra"
+MAIN = RAIZ / "android" / "app" / "src" / "main"
+
+RECEIVER = """
+        <!-- Widget "Versículo do dia" (android-extra/aplicar.py) -->
+        <receiver
+            android:name=".VersiculoWidget"
+            android:exported="false"
+            android:label="@string/widget_nome">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_versiculo_info" />
+        </receiver>
+"""
+
+
+def main():
+    if not MAIN.exists():
+        sys.exit("✘ android/app/src/main não existe: rode antes  npx cap add android")
+    pacote = json.loads((RAIZ / "capacitor.config.json").read_text(encoding="utf-8"))["appId"]
+    destino_java = MAIN / "java" / Path(*pacote.split("."))
+    destino_java.mkdir(parents=True, exist_ok=True)
+    for f in (EXTRA / "java").glob("*.java"):
+        (destino_java / f.name).write_text(f.read_text(encoding="utf-8").replace("__PACOTE__", pacote), encoding="utf-8")
+        print(f"✔ {f.name} -> {destino_java.relative_to(RAIZ)}")
+
+    for f in (EXTRA / "res").rglob("*"):
+        if f.is_file():
+            alvo = MAIN / "res" / f.relative_to(EXTRA / "res")
+            alvo.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(f, alvo)
+    raw = MAIN / "res" / "raw"
+    raw.mkdir(parents=True, exist_ok=True)
+    lista = json.loads((RAIZ / "web" / "vdia.json").read_text(encoding="utf-8"))
+    (raw / "vdia_padrao.json").write_text(json.dumps(lista, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"✔ recursos do widget e lista padrão ({len(lista)} versículos)")
+
+    manifesto = MAIN / "AndroidManifest.xml"
+    xml = manifesto.read_text(encoding="utf-8")
+    if ".VersiculoWidget" not in xml:
+        if "</application>" not in xml:
+            sys.exit("✘ AndroidManifest.xml sem </application>")
+        xml = xml.replace("</application>", RECEIVER + "    </application>", 1)
+        manifesto.write_text(xml, encoding="utf-8")
+    if not re.search(r'android:launchMode="singleTask"', xml):
+        print("! MainActivity não está em singleTask: o toque no widget abre uma nova tela do app")
+    print("✔ widget registrado no AndroidManifest.xml")
+
+
+if __name__ == "__main__":
+    main()
