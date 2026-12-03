@@ -9,6 +9,7 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
   // downloads de atualização pedem "no-store": vão direto ao servidor (senão receberiam a cópia velha)
   if (req.cache === "no-store" || req.cache === "reload") return;
+  if (req.mode==`navigate` || (/\.(html|js|css)$/.test(new URL(req.url).pathname) && !req.url.includes(`/lib/`))) { e.respondWith(fetch(req,{cache:`no-cache`}).catch(async()=>(await caches.match(req,{ignoreSearch:true}))||caches.match(`./`))); return; }
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     // 1º o que está guardado no aparelho; se não tiver, busca no servidor

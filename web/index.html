@@ -146,6 +146,7 @@ details.sobre{color:var(--mute);font-size:13px;margin:26px 0 10px}details.sobre 
 .fundo{position:fixed;inset:0;z-index:30;background:#0007}
 .folha{position:fixed;left:0;right:0;bottom:0;z-index:31;background:var(--bg);border-radius:18px 18px 0 0;
   padding:18px max(18px,var(--sar)) calc(18px + var(--sab)) max(18px,var(--sal));max-width:760px;margin:0 auto;box-shadow:0 -6px 30px #0004}
+.folha{max-height:calc(100vh - 12px);max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain}
 .folha strong{font:700 19px var(--serif);color:var(--titulo)}.folha p{font:17px/1.6 var(--serif);margin:6px 0 14px;max-height:40vh;overflow:auto}
 .folha .bts{display:grid;gap:8px}
 #abas{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;background:var(--capa);border-top:2px solid var(--ouro);padding:0 var(--sar) var(--sab) var(--sal)}
