@@ -301,4 +301,4 @@ jobs:
             **Atualizações:** no Windows e no AppImage o app se atualiza sozinho. No Android e no `.deb` o app avisa na aba Mais e baixa a versão nova com um toque.
 
             Tudo funciona sem internet: texto, versões, áudio e busca com IA vêm dentro do app.
-            Made by Evangelista P. Silva.
+            Made by Evangelista PS.
