@@ -6,7 +6,7 @@
 const CFG = window.BIBLIA_CONFIG || {};
 // Versão da Play Store (config { loja: "play" }): sem Pix (regra de pagamentos da loja) e sem baixar APK por fora (a loja atualiza).
 const LOJA = CFG.loja === "play";
-const APOIO = { autor: "Evangelista P. Silva", pix: CFG.pix || "", mostrar: CFG.apoio !== false && !!CFG.pix && !LOJA };
+const APOIO = { autor: "Evangelista PS", pix: CFG.pix || "", mostrar: CFG.apoio !== false && !!CFG.pix && !LOJA };
 // Onde o app está rodando: APK (Capacitor), Windows/Linux (Electron) ou navegador/site
 const NATIVO = !!window.Capacitor?.isNativePlatform?.();
 const DESKTOP = /Electron/i.test(navigator.userAgent);
