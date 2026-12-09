@@ -3,7 +3,7 @@
   "productName": "Bíblia IA",
   "version": "1.0.0",
   "description": "Bíblia com leitura, planos, áudio e busca com IA no aparelho",
-  "author": "Evangelista P. Silva",
+  "author": "Evangelista PS",
   "license": "UNLICENSED",
   "main": "main.js",
   "scripts": {
@@ -18,7 +18,7 @@
   "build": {
     "appId": "com.evangelistapsilva.bibliaia",
     "productName": "Bíblia IA",
-    "copyright": "Made by Evangelista P. Silva",
+    "copyright": "Made by Evangelista PS",
     "files": [
       "main.js",
       "build/icon.png",
@@ -47,7 +47,7 @@
       ],
       "category": "Education",
       "icon": "build/icon.png",
-      "maintainer": "Evangelista P. Silva"
+      "maintainer": "Evangelista PS"
     },
     "deb": {
       "depends": [
