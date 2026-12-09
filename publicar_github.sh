@@ -44,7 +44,7 @@ mkdir -p "$CHAVES"; chmod 700 "$CHAVES"
 if [ ! -f "$CHAVES/biblia.jks" ]; then
   SENHA=$(head -c 32 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' | head -c 24)
   keytool -genkeypair -v -keystore "$CHAVES/biblia.jks" -alias biblia -keyalg RSA -keysize 4096 -validity 36500 \
-    -storepass "$SENHA" -keypass "$SENHA" -dname "CN=Evangelista P. Silva, O=Biblia IA, C=BR" >/dev/null 2>&1
+    -storepass "$SENHA" -keypass "$SENHA" -dname "CN=Evangelista PS, O=Biblia IA, C=BR" >/dev/null 2>&1
   echo "$SENHA" > "$CHAVES/senha.txt"; chmod 600 "$CHAVES/senha.txt" "$CHAVES/biblia.jks"
   ok "chave criada em $CHAVES"
   aviso "FAÇA BACKUP da pasta $CHAVES (pendrive/nuvem privada). Sem ela você não consegue publicar atualizações do APK."
@@ -67,7 +67,7 @@ grep -q "huggingface/transformers@" .github/workflows/construir.yml \
   || erro "Arquivos desatualizados: apague os .zip antigos de Downloads, baixe o novo e extraia de novo."
 git add -A
 git rm -q --cached --ignore-unmatch web/lib/transformers.min.js
-git -c user.name="${GIT_NOME:-Evangelista P. Silva}" -c user.email="${GIT_EMAIL:-$USUARIO@users.noreply.github.com}" \
+git -c user.name="${GIT_NOME:-Evangelista PS}" -c user.email="${GIT_EMAIL:-$USUARIO@users.noreply.github.com}" \
   commit -q -m "Bíblia IA $VERSAO" || true
 if git ls-files --error-unmatch web/lib/transformers.min.js >/dev/null 2>&1; then
   erro "web/lib/transformers.min.js ainda está no envio; rode: rm -rf .git && bash publicar_github.sh"
