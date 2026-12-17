@@ -56,7 +56,9 @@ def slug(t):
 
 
 def norm(t):
-    return re.sub(r"\s+", " ", t).strip()
+    # compara sem os espaços: o texto original às vezes cola duas frases ("filho?E a multidão"),
+    # e ao dividir o trecho ali entra um espaço; as palavras e a pontuação continuam idênticas
+    return re.sub(r"\s+", "", t)
 
 
 def conferir(versos, trechos, ids_validos):
