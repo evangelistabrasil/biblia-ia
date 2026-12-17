@@ -799,7 +799,46 @@ function vozesPt(lang = idiomaAtual()) {
   if (TTS_NATIVO || !temVoz) return []; // no APK o Android escolhe a voz do idioma
   return speechSynthesis.getVoices().filter((v) => pre.some((p) => v.lang.toLowerCase().startsWith(p)));
 }
-const pararFala = () => { if (TTS_NATIVO) TTS_NATIVO.stop().catch(() => {}); else if (temVoz) speechSynthesis.cancel(); };
+// ---------- Áudio gravado com vozes de personagens (Novo Testamento na Almeida)
+// web/audio/nt/<livro>-<cap>.json diz quem fala em cada trecho e o código do MP3 gravado
+// (gerado por ferramentas/audio-biblia/gerar_nt.py). Trecho ainda sem gravação: lê com a voz do aparelho.
+const AUDIO_GRAV = CFG.audioBiblia || "https://firebasestorage.googleapis.com/v0/b/curso-de-frances-evans.firebasestorage.app/o/audio%2Fbiblia%2F";
+const gravPlayer = new Audio();
+const gravCache = new Map(), gravFalhou = new Set();
+const slugLivro = (t) => t.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+async function carregarGravacao(id) {
+  if (versaoAtual().id !== "almeida" || S.vozGravada === false) return null;
+  if (gravCache.has(id)) return gravCache.get(id);
+  const C = CAPS[id];
+  let g = null;
+  try {
+    const r = await fetch(`audio/nt/${slugLivro(B.livros[C.b].nome)}-${String(C.c).padStart(3, "0")}.json`);
+    if (r.ok) {
+      const d = await r.json(); g = {};
+      for (const [v, f, h, t] of d.trechos) (g[v] ||= []).push({ f, h, t });
+    }
+  } catch (e) { g = null; }
+  gravCache.set(id, g);
+  return g;
+}
+function tocarTrechos(lista, k, depois) {
+  if (k >= lista.length) return depois();
+  const tr = lista[k], tok = voz.token;
+  let feito = false;
+  const seguir = () => { if (tok === voz.token) tocarTrechos(lista, k + 1, depois); };
+  const semGravacao = () => {
+    if (feito || tok !== voz.token) return;
+    feito = true; gravFalhou.add(tr.h);
+    if (tr.t && temVoz) falar(tr.t, seguir); else seguir();
+  };
+  if (gravFalhou.has(tr.h)) { feito = true; return tr.t && temVoz ? falar(tr.t, seguir) : seguir(); }
+  gravPlayer.onended = () => { if (!feito) { feito = true; seguir(); } };
+  gravPlayer.onerror = semGravacao;
+  gravPlayer.src = AUDIO_GRAV + tr.h + ".mp3?alt=media";
+  gravPlayer.playbackRate = S.velocidade || 1;
+  gravPlayer.play().catch(semGravacao);
+}
+const pararFala = () => { gravPlayer.onended = gravPlayer.onerror = null; gravPlayer.pause(); if (TTS_NATIVO) TTS_NATIVO.stop().catch(() => {}); else if (temVoz) speechSynthesis.cancel(); };
 function escolherVoz(lang = idiomaAtual()) {
   const vs = vozesPt(lang), pref = PREF_LANG[lang] || /./;
   S.vozes = S.vozes || {};
@@ -832,21 +871,31 @@ function marcarLendo(i) {
   document.querySelectorAll(".vs.lendo").forEach((x) => x.classList.remove("lendo"));
   const el = document.querySelector(`.vs[data-i="${i}"]`);
   if (el) { el.classList.add("lendo"); if (S.acompanhar !== false) el.scrollIntoView({ block: "center", behavior: "smooth" }); }
-  $("#playerTxt").textContent = "Lendo " + refDe(i);
+  $("#playerTxt").textContent = "Lendo " + refDe(i) + (voz.grav ? " · vozes gravadas" : "");
 }
 function lerVersiculo(i) {
   const C0 = CAPS[estado.cap];
   const semCap = capSemTexto(estado.cap);           // versão sem este Testamento: lê a Almeida
   while (!semCap && txt(i) == null && i + 1 < C0.fim) i++; // pula versículos que a versão uniu ao vizinho
   voz.i = i; marcarLendo(i);
-  falar(limpar(txtOu(i)), () => {
+  const depois = () => {
     const C = CAPS[estado.cap];
     if (i + 1 < C.fim) lerVersiculo(i + 1); else fimDoCapitulo();
-  });
+  };
+  const gravado = !semCap && voz.grav && voz.grav[VS[i]];
+  if (gravado) tocarTrechos(gravado, 0, depois); else falar(limpar(txtOu(i)), depois);
 }
 function ouvir(i = null) {
-  if (!temVoz) return toast("Este navegador não tem leitura em voz alta");
   voz.token++; pararFala();
+  const id = estado.cap, tok = voz.token;
+  carregarGravacao(id).then((g) => {
+    if (tok !== voz.token || id !== estado.cap) return;
+    voz.grav = g;
+    iniciarLeitura(i);
+  });
+}
+function iniciarLeitura(i) {
+  if (!temVoz && !voz.grav) return toast("Este navegador não tem leitura em voz alta");
   const C = CAPS[estado.cap];
   voz.ativo = true; voz.pausado = false;
   document.body.classList.add("tocando"); $("#player").hidden = false; $("#plPausa").textContent = "❚❚";
@@ -854,7 +903,7 @@ function ouvir(i = null) {
   if (i === null || i === C.ini) {
     voz.i = C.ini; $("#playerTxt").textContent = "Lendo " + nomeCap(estado.cap);
     const anuncio = { en: `Chapter ${C.c}.`, es: `Capítulo ${C.c}.`, fr: `Chapitre ${C.c}.`, he: `פרק ${C.c}.`, el: `Κεφάλαιο ${C.c}.` }[idiomaAtual()] || `${B.livros[C.b].nome}, capítulo ${C.c}.`;
-    falar(anuncio, () => lerVersiculo(C.ini));
+    if (temVoz) falar(anuncio, () => lerVersiculo(C.ini)); else lerVersiculo(C.ini);
   } else lerVersiculo(i);
 }
 function fimDoCapitulo() {

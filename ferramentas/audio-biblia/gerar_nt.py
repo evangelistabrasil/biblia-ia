@@ -133,7 +133,7 @@ def main():
             if not t:
                 continue
             voz = vozes[f]; c = codigo(voz, t)
-            lista.append([ver, f, c])
+            lista.append([ver, f, c, t])   # o texto serve de reserva: sem gravação, o app lê com a voz do aparelho
             destino = SAIDA / f"{c}.mp3"
             if c not in vistos and not destino.exists():
                 vistos.add(c); tarefas.append((t, voz, destino))
