@@ -1110,10 +1110,7 @@ function renderMais() {
 // Gera um cartão (imagem 1080×1350, vinho e dourado) com o versículo e manda junto o texto e o link
 // do site. No Android abre o "compartilhar" do sistema (WhatsApp, status, Instagram...); no navegador
 // usa o compartilhar do celular ou, no computador, baixa a imagem e copia o texto.
-const SITE = CFG.site || (() => {
-  const m = /github\.com\/([^/]+)\/([^/]+)/.exec(CFG.releases || "");
-  return m ? `https://${m[1]}.github.io/${m[2]}/` : "https://evangelistabrasil.github.io/biblia-ia/";
-})();
+const SITE = CFG.site || "https://abibliaia.com/"; // site oficial (domínio próprio)
 const linkDoVerso = (i) => `${SITE}#v=${encodeURIComponent(refDe(i))}`;
 const textoLimpo = (i) => limpar(txtOu(i)).replace(/\s+([,;:.!?])/g, "$1").replace(/\s{2,}/g, " ").trim();
 
