@@ -1,0 +1,303 @@
+{
+"livro": "Atos",
+"cap": 19,
+"novos": {
+"discipulos_efeso": {
+"nome": "Os discípulos de Éfeso",
+"genero": "M"
+},
+"exorcistas": {
+"nome": "Os exorcistas judeus",
+"genero": "M"
+},
+"demetrio": {
+"nome": "Demétrio, o artífice de prata",
+"genero": "M"
+},
+"artesaos": {
+"nome": "Os artesãos",
+"genero": "M"
+},
+"escrivao": {
+"nome": "O escrivão da cidade",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E enquanto Apolo estava em Corinto, aconteceu que, tendo Paulo passado por todas as regiões altas, ele veio a Éfeso; e achando [ali] alguns discípulos,"
+],
+[
+2,
+"narrador",
+"Disse-lhes:"
+],
+[
+2,
+"paulo",
+"Vós [já] recebestes o Espírito Santo [desde que] crestes?"
+],
+[
+2,
+"narrador",
+"E eles lhe disseram:"
+],
+[
+2,
+"discipulos_efeso",
+"Nós nem tínhamos ouvido falar que havia Espírito Santo."
+],
+[
+3,
+"narrador",
+"E ele lhes disse:"
+],
+[
+3,
+"paulo",
+"Em que vós fostes batizados?"
+],
+[
+3,
+"narrador",
+"E eles disseram:"
+],
+[
+3,
+"discipulos_efeso",
+"No batismo de João."
+],
+[
+4,
+"narrador",
+"Então Paulo disse:"
+],
+[
+4,
+"paulo",
+"João verdadeiramente batizou [com] o batismo do arrependimento, dizendo ao povo que cressem naquele que viria após ele, isto é, em Jesus Cristo."
+],
+[
+5,
+"narrador",
+"Ao ouvirem [isto] , eles foram batizados no nome do Senhor Jesus."
+],
+[
+6,
+"narrador",
+"E Paulo, impondo-lhes as mãos, veio sobre eles o Espírito Santo; e falavam em línguas, e profetizavam."
+],
+[
+7,
+"narrador",
+"E todos os homens eram cerca de doze."
+],
+[
+8,
+"narrador",
+"E ele, entrando na sinagoga, falava ousadamente durante três meses, disputando e persuadindo as coisas do Reino de Deus."
+],
+[
+9,
+"narrador",
+"Mas quando alguns se endureceram, e não creram, e falando mal do Caminho diante da multidão, ele se desviou deles; e separou aos discípulos, disputando a cada dia na escola de um certo Tirano."
+],
+[
+10,
+"narrador",
+"E isto aconteceu durante dois anos; de tal maneira que todos os que habitavam na Ásia tinham ouvido a palavra do Senhor Jesus, tanto judeus como gregos."
+],
+[
+11,
+"narrador",
+"E Deus fazia milagres extraordinários pelas mãos de Paulo,"
+],
+[
+12,
+"narrador",
+"De tal maneira que até os lenços e aventais de seu corpo eram levados aos enfermos, e as doenças os deixavam, e os espíritos malignos saíam deles."
+],
+[
+13,
+"narrador",
+"E alguns exorcistas dos judeus, itinerantes, tentaram invocar o nome do Senhor Jesus sobre os que tinham espíritos malignos, dizendo:"
+],
+[
+13,
+"exorcistas",
+"Nós vos repreendemos por Jesus, a quem Paulo prega."
+],
+[
+14,
+"narrador",
+"E eram sete filhos de Ceva, judeu, chefe dos sacerdotes, os que faziam isto."
+],
+[
+15,
+"narrador",
+"Mas o espírito maligno respondeu:"
+],
+[
+15,
+"demonio",
+"Eu conheço Jesus, e sei quem é Paulo; mas vós, quem sois?"
+],
+[
+16,
+"narrador",
+"E o homem em quem estava o espírito maligno saltou sobre eles, e dominando-os, foi mais forte do que eles; de tal maneira que eles fugiram nus e feridos daquela casa."
+],
+[
+17,
+"narrador",
+"E isto se fez conhecido a todos que habitavam em Éfeso, tanto a judeus como a gregos; e caiu temor sobre todos eles; e [assim] foi engrandecido o nome do Senhor Jesus."
+],
+[
+18,
+"narrador",
+"E muitos dos que criam vinham, confessando e declararando as suas atitudes."
+],
+[
+19,
+"narrador",
+"Também muitos dos que praticavam ocultismo trouxeram seus livros, e [os] queimaram na presença de todos; e calcularam o preço deles, e acharam que [custavam] cinquenta mil [moedas] de prata."
+],
+[
+20,
+"narrador",
+"Assim a palavra do Senhor crescia e prevalecia poderosamente."
+],
+[
+21,
+"narrador",
+"E quando se cumpriram estas coisas, Paulo propôs em espírito que, passando pela Macedônia e Acaia, ir até Jerusalém, dizendo:"
+],
+[
+21,
+"paulo",
+"Depois de eu estar lá, também tenho que ver Roma."
+],
+[
+22,
+"narrador",
+"E ele, tendo enviado à Macedônia dois daqueles que o serviam, Timóteo e Erasto, ele ficou por [algum] tempo na Ásia."
+],
+[
+23,
+"narrador",
+"Mas naquele tempo aconteceu um não pequeno alvoroço quanto ao Caminho ."
+],
+[
+24,
+"narrador",
+"Porque um certo artífice de prata, de nome Demétrio, que fazia objetos de prata para o templo de Diana , e dava não pouco lucro aos artesãos."
+],
+[
+25,
+"narrador",
+"Aos quais, tendo os reunido com os trabalhadores de semelhantes coisas, disse:"
+],
+[
+25,
+"demetrio",
+"Homens, vós sabeis que deste ofício temos nossa prosperidade."
+],
+[
+26,
+"demetrio",
+"E vós estais vendo e ouvindo que este Paulo, não somente em Éfeso, mas até quase em toda a Ásia, tem persuadido e apartado uma grande multidão, dizendo que não são deuses os que são feitos com as mãos."
+],
+[
+27,
+"demetrio",
+"E não somente há perigo de que isto torne [nosso] ofício em desprezo, mas também que [até] o tempo da grande deusa Diana seja considerado inútil, e que a grandiosidade dela, a quem toda a Ásia e o mundo venera, venha a ser destruída."
+],
+[
+28,
+"narrador",
+"E eles, ao ouvirem [estas coisas] ,encheram-se de ira, e clamaram, dizendo:"
+],
+[
+28,
+"artesaos",
+"Grande é a Diana dos efésios!"
+],
+[
+29,
+"narrador",
+"E toda a cidade se encheu de tumulto, e em concordância eles invadiram ao teatro, tomando consigo Gaio e Aristarco, macedônios, companheiros de Paulo na viagem."
+],
+[
+30,
+"narrador",
+"E Paulo, querendo comparecer diante do povo, os discípulos não o permitiram."
+],
+[
+31,
+"narrador",
+"E também alguns dos líderes da Ásia, que eram amigos dele, enviaram-lhe [aviso] , rogando[-lhe] para que não se apresentasse no teatro."
+],
+[
+32,
+"narrador",
+"Então gritavam, [alguns de uma maneira] , outros de outra; porque a aglomeração estava confusa; e a maioria não sabia por que causa estavam aglomerados."
+],
+[
+33,
+"narrador",
+"E tiraram da multidão a Alexandre, os judeus o pondo para a frente. E Alexandre, acenando com a mão, queria [se] defender ao povo."
+],
+[
+34,
+"narrador",
+"Mas ao saberem que ele era judeu, levantou-se uma voz de todos, clamando por cerca de duas horas:"
+],
+[
+34,
+"multidao",
+"Grande é a Diana dos efésios!"
+],
+[
+35,
+"narrador",
+"E o escrivão, tendo apaziguado a multidão, disse:"
+],
+[
+35,
+"escrivao",
+"Homens efésios, quem não sabe que a cidade dos efésios é a guardadora do templo da grande deusa Diana, e da [imagem] que desceu do céu?"
+],
+[
+36,
+"escrivao",
+"Portanto, sendo que estas coisas não podem ser contraditas, vós deveis vos acalmar, e nada façais precipitadamente;"
+],
+[
+37,
+"escrivao",
+"Porque vós trouxestes [aqui] estes homens, que nem são sacrílegos, nem blasfemam de vossa deusa."
+],
+[
+38,
+"escrivao",
+"Então se Demétrio e os artesãos que estão com ele tem algum assunto contra ele, os tribunais estão abertos, e há procônsules; que se acusem uns aos outros."
+],
+[
+39,
+"escrivao",
+"E se procurais alguma outra coisa, será decidido em uma reunião legalizada."
+],
+[
+40,
+"escrivao",
+"Porque corremos perigo de que hoje sejamos acusados de rebelião, tendo causa nenhuma para dar como explicação para este tumulto."
+],
+[
+41,
+"narrador",
+"E tendo dito isto, despediu o ajuntamento."
+]
+]
+}

@@ -1,0 +1,277 @@
+{
+"livro": "João",
+"cap": 20,
+"novos": {
+"tome": {
+"nome": "Tomé",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E no primeiro [dia] da semana Maria Madalena veio de madrugada, sendo ainda escuro, ao sepulcro; e viu a pedra já tirada do sepulcro."
+],
+[
+2,
+"narrador",
+"Correu pois, e veio a Simão Pedro, e ao outro discípulo a quem Jesus amava, e disse-lhes:"
+],
+[
+2,
+"maria_madalena",
+"Tomaram o Senhor do sepulcro, e não sabemos onde o puseram."
+],
+[
+3,
+"narrador",
+"Pedro saiu pois e o outro discípulo [também] ,e vieram ao sepulcro."
+],
+[
+4,
+"narrador",
+"E corriam estes dois juntos: e o outro discípulo correu adiante mais depressa que Pedro, e chegou primeiro ao sepulcro."
+],
+[
+5,
+"narrador",
+"E abaixando-se, viu estar os lençóis; entretanto não entrou."
+],
+[
+6,
+"narrador",
+"Chegou pois Simão Pedro seguindo-o, e entrou no sepulcro, e viu estar os lençóis [ali] ."
+],
+[
+7,
+"narrador",
+"E o lenço que fora [posto] sobre sua cabeça, não [o viu] estar com os lençóis, mas [estava] dobrado em um lugar à parte."
+],
+[
+8,
+"narrador",
+"Então pois entrou também o outro discípulo, que primeiro chegara ao sepulcro, e viu, e creu."
+],
+[
+9,
+"narrador",
+"Porque ainda não sabiam a Escritura, que era necessário que ressuscitasse dos mortos."
+],
+[
+10,
+"narrador",
+"Voltaram pois os Discípulos para [a casa] deles."
+],
+[
+11,
+"narrador",
+"E Maria estava fora chorando junto ao sepulcro. Estando ela pois chorando, abaixou-se para [ver] o sepulcro."
+],
+[
+12,
+"narrador",
+"E viu a dois anjos [vestidos] de branco, sentados um à cabeceira, e o outro aos pés, onde estava posto o corpo de Jesus."
+],
+[
+13,
+"narrador",
+"E disseram-lhe eles:"
+],
+[
+13,
+"anjo",
+"Mulher, por que choras?"
+],
+[
+13,
+"narrador",
+"Disse-lhes ela:"
+],
+[
+13,
+"maria_madalena",
+"Porque levaram a meu Senhor, e não sei onde o puseram."
+],
+[
+14,
+"narrador",
+"E havendo dito isto, virou-se para trás, e viu Jesus em pé, e não sabia que era Jesus."
+],
+[
+15,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+15,
+"jesus",
+"Mulher, por que choras? A quem buscas?"
+],
+[
+15,
+"narrador",
+"Ela, pensando que era o jardineiro, disse-lhe:"
+],
+[
+15,
+"maria_madalena",
+"Senhor, se tu o levaste, dize-me onde o puseste, e eu o levarei."
+],
+[
+16,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+16,
+"jesus",
+"Maria!"
+],
+[
+16,
+"narrador",
+"Ela, virando-se, disse-lhe:"
+],
+[
+16,
+"maria_madalena",
+"Rabôni!"
+],
+[
+16,
+"narrador",
+"(que quer dizer Mestre)."
+],
+[
+17,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+17,
+"jesus",
+"Não me toques; porque ainda não subi para o meu Pai; porém vai a meus irmãos, e dize- lhes: Subo para meu Pai, e para vosso Pai; [para] meu Deus, e [para] vosso Deus."
+],
+[
+18,
+"narrador",
+"Veio Maria Madalena, e anunciou aos discípulos, que vira ao Senhor, e [que] estas coisas lhe dissera."
+],
+[
+19,
+"narrador",
+"Vinda pois já a tarde, o primeiro dia da semana, e fechadas as portas onde os Discípulos, por medo dos judeus, tinham se reunido, veio Jesus, e pôs-se no meio [deles] ,e disse-lhes:"
+],
+[
+19,
+"jesus",
+"Tenhais paz!"
+],
+[
+20,
+"narrador",
+"E dizendo isto, mostrou-lhes suas mãos, e [seu] lado. Então os discípulos se alegraram, vendo ao Senhor."
+],
+[
+21,
+"narrador",
+"Disse-lhes pois Jesus outra vez:"
+],
+[
+21,
+"jesus",
+"Tenhais Paz! Como o Pai me enviou, assim eu vos envio."
+],
+[
+22,
+"narrador",
+"E havendo dito isto, soprou [sobre eles] ,e disse-lhes:"
+],
+[
+22,
+"jesus",
+"Recebei o Espírito Santo."
+],
+[
+23,
+"jesus",
+"A quem quer que perdoardes os pecados, lhes são perdoados; [e] a quem quer que vós retiverdes [os pecados] ,[lhes] são retidos."
+],
+[
+24,
+"narrador",
+"E a Tomé, um dos doze, chamado o Dídimo, não estava com eles, quando Jesus veio."
+],
+[
+25,
+"narrador",
+"Disseram-lhe pois os outros discípulos:"
+],
+[
+25,
+"discipulos",
+"Vimos ao Senhor."
+],
+[
+25,
+"narrador",
+"Porém ele lhes disse:"
+],
+[
+25,
+"tome",
+"Se em suas mãos não vir o sinal dos cravos, e não pôr meu dedo no lugar dos cravos, e não pôr minha mão em seu lado, em maneira nenhuma crerei."
+],
+[
+26,
+"narrador",
+"E oito dias depois, estavam os discípulos outra vez dentro, [e] com eles Tomé; e veio Jesus, fechadas já as portas, e pôs-se no meio, e disse:"
+],
+[
+26,
+"jesus",
+"Tenhais paz!"
+],
+[
+27,
+"narrador",
+"Depois disse a Tomé:"
+],
+[
+27,
+"jesus",
+"Põe teu dedo aqui, e vê minhas mãos; e chega tua mão, e toca-a em meu lado; e não sejas incrédulo, mas sim crente."
+],
+[
+28,
+"narrador",
+"E respondeu Tomé e disse-lhe:"
+],
+[
+28,
+"tome",
+"Senhor meu, e Deus meu!"
+],
+[
+29,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+29,
+"jesus",
+"Porque me viste, Tomé, creste; bem-aventurados aqueles que não virem, e crerem."
+],
+[
+30,
+"narrador",
+"Jesus fez também ainda muitos outros sinais ainda em presença de seus discípulos, que neste livro não estão escritos;"
+],
+[
+31,
+"narrador",
+"Porém estes estão escritos, para que creiais que Jesus é o Cristo, o Filho de Deus; e para que crendo, tenhais vida em seu nome."
+]
+]
+}

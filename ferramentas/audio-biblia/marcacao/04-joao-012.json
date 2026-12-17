@@ -1,0 +1,322 @@
+{
+"livro": "João",
+"cap": 12,
+"novos": {
+"gregos": {
+"nome": "Os gregos",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Veio, pois, Jesus seis dias antes da páscoa a Betânia, onde estava Lázaro, o que havia morrido, a quem ressuscitara dos mortos."
+],
+[
+2,
+"narrador",
+"Fizeram-lhe, pois, ali uma ceia, e Marta servia; e Lázaro era um dos que juntamente com ele estavam sentados [à mesa] ."
+],
+[
+3,
+"narrador",
+"Tomando então Maria um arrátel de óleo perfumado de nardo puro, de muito preço, ungiu os pés de Jesus, e limpou os pés dele com seus cabelos; e encheu-se a casa do cheiro do óleo perfumado."
+],
+[
+4,
+"narrador",
+"Então disse Judas de Simão Iscariotes, um de seus discípulos, o que o trairia:"
+],
+[
+5,
+"judas_iscariotes",
+"Por que se não vendeu este óleo perfumado por trezentos dinheiros, e se deu aos pobres?"
+],
+[
+6,
+"narrador",
+"E isto disse ele, não pelo cuidado que tivesse dos pobres; mas porque era ladrão, e tinha a bolsa, e trazia o que se lançava [nela] ."
+],
+[
+7,
+"narrador",
+"Disse pois Jesus:"
+],
+[
+7,
+"jesus",
+"Deixa-a; para o dia de meu sepultamento guardou isto."
+],
+[
+8,
+"jesus",
+"Porque aos pobres sempre os tendes convosco; porém a mim não me tendes sempre."
+],
+[
+9,
+"narrador",
+"Muita gente dos judeus soube pois, que ele estava ali; e vieram, não somente por causa de Jesus, mas também para verem a Lázaro, a quem ressuscitara dos mortos."
+],
+[
+10,
+"narrador",
+"E os chefes dos sacerdotes se aconselharam de também matarem a Lázaro,"
+],
+[
+11,
+"narrador",
+"Porque muitos dos judeus iam por causa dele, e criam em Jesus."
+],
+[
+12,
+"narrador",
+"No dia seguinte, ouvindo uma grande multidão, que viera à festa, que Jesus vinha a Jerusalém,"
+],
+[
+13,
+"narrador",
+"Tomaram ramos de plantas e lhe saíram ao encontro, e clamavam:"
+],
+[
+13,
+"multidao",
+"Hosana! Bendito aquele que vem no nome do Senhor, o Rei de Israel!"
+],
+[
+14,
+"narrador",
+"E Jesus achou um jumentinho, e sentou-se sobre ele, como está escrito:"
+],
+[
+15,
+"narrador",
+"Não temas, ó filha de Sião; eis que teu Rei vem sentado sobre o filhote de uma jumenta."
+],
+[
+16,
+"narrador",
+"Porém seus discípulos não entenderam isto ao princípio; mas sendo Jesus já glorificado, então se lembraram que isto dele estava escrito, e [que] isto lhe fizeram."
+],
+[
+17,
+"narrador",
+"A multidão pois, que estava com ele, testemunhava, que a Lázaro chamara da sepultura, e o ressuscitara dos mortos."
+],
+[
+18,
+"narrador",
+"Pelo que também a multidão lhe saiu ao encontro, porque ouvira que fizera este sinal."
+],
+[
+19,
+"narrador",
+"Disseram pois os fariseus entre si:"
+],
+[
+19,
+"fariseus",
+"Vedes que nada aproveitais? Eis que o mundo vai após ele."
+],
+[
+20,
+"narrador",
+"E havia alguns gregos dos que haviam subido para adorarem na festa."
+],
+[
+21,
+"narrador",
+"Estes pois vieram a Filipe, que era de Betsaida de Galileia, e rogaram-lhe, dizendo:"
+],
+[
+21,
+"gregos",
+"Senhor, queríamos ver a Jesus."
+],
+[
+22,
+"narrador",
+"Veio Filipe, e disse-o a André; e André então e Filipe o disseram a Jesus."
+],
+[
+23,
+"narrador",
+"Porém Jesus lhes respondeu, dizendo:"
+],
+[
+23,
+"jesus",
+"Chegada é a hora em que o Filho do homem será glorificado."
+],
+[
+24,
+"jesus",
+"Em verdade, em verdade vos digo, se o grão de trigo, ao cair na terra, não morrer, ele fica só; porém se morrer, dá muito fruto."
+],
+[
+25,
+"jesus",
+"Quem ama sua vida a perderá; e quem neste mundo odeia sua vida, a guardará para a vida eterna."
+],
+[
+26,
+"jesus",
+"Se alguém me serve, siga-me; e onde eu estiver, ali estará também meu servo. E se alguém me servir, o Pai o honrará."
+],
+[
+27,
+"jesus",
+"Agora minha alma está perturbada; e que direi? Pai, salva-me desta hora; mas por isso vim a esta hora."
+],
+[
+28,
+"jesus",
+"Pai, glorifica teu Nome."
+],
+[
+28,
+"narrador",
+"Veio, pois, uma voz do céu, [que dizia] :"
+],
+[
+28,
+"deus",
+"E já [o] tenho glorificado, e outra vez [o] glorificarei."
+],
+[
+29,
+"narrador",
+"A multidão pois que ali estava, e [a] ouviu, dizia que havia sido trovão. Outros diziam:"
+],
+[
+29,
+"multidao",
+"Algum anjo falou com ele."
+],
+[
+30,
+"narrador",
+"Respondeu Jesus e disse:"
+],
+[
+30,
+"jesus",
+"Esta voz não veio por causa de mim, mas sim por causa de vós."
+],
+[
+31,
+"jesus",
+"Agora é o juízo deste mundo; agora será lançado fora o príncipe deste mundo."
+],
+[
+32,
+"jesus",
+"E eu, quando for levantado da terra, trarei todos a mim."
+],
+[
+33,
+"narrador",
+"(E isto dizia, indicando de que morte [ele] morreria.)"
+],
+[
+34,
+"narrador",
+"Respondeu-lhe a multidão:"
+],
+[
+34,
+"multidao",
+"Temos ouvido da Lei que o Cristo permanece para sempre; e como tu dizes que convém que o Filho do homem seja levantado? Quem é este Filho do homem?"
+],
+[
+35,
+"narrador",
+"Disse-lhes pois Jesus:"
+],
+[
+35,
+"jesus",
+"Ainda por um pouco de tempo a luz está convosco; andai enquanto tendes luz, para que as trevas vos não apanhem. E quem anda em trevas não sabe para onde vai."
+],
+[
+36,
+"jesus",
+"Enquanto tendes luz, crede na luz, para que sejais filhos da luz.Estas coisas falou Jesus, e indo-se, escondeu-se deles."
+],
+[
+37,
+"narrador",
+"E ainda que perante eles tinha feito tantos sinais, não criam nele."
+],
+[
+38,
+"narrador",
+"Para que se cumprisse a palavra do profeta Isaías, que disse: Senhor, quem creu em nossa pregação? E a quem o braço do Senhor foi revelado?"
+],
+[
+39,
+"narrador",
+"Por isso não podiam crer, porque outra vez Isaías disse:"
+],
+[
+40,
+"narrador",
+"Os olhos lhes cegou, e o coração lhes endureceu; para não acontecer que vejam dos olhos, e entendam do coração, e se convertam, e eu os cure."
+],
+[
+41,
+"narrador",
+"Isto disse Isaías, quando viu sua glória, e falou dele."
+],
+[
+42,
+"narrador",
+"Contudo ainda até muitos dos chefes também creram nele; mas não o confessavam por causa dos fariseus; para não serem expulsos da sinagoga."
+],
+[
+43,
+"narrador",
+"Porque amavam mais a glória humana do que a glória de Deus."
+],
+[
+44,
+"narrador",
+"E exclamou Jesus, e disse:"
+],
+[
+44,
+"jesus",
+"Quem crê em mim, não crê [somente] em mim, mas [também] naquele que me enviou."
+],
+[
+45,
+"jesus",
+"E quem vê a mim, vê a aquele que me enviou."
+],
+[
+46,
+"jesus",
+"Eu sou a luz que vim ao mundo, para que todo aquele que crê em mim, não permaneça em trevas."
+],
+[
+47,
+"jesus",
+"E se alguém ouvir minhas palavras, e não crer, eu não o julgo; porque não vim para julgar o mundo, mas sim para salvar o mundo."
+],
+[
+48,
+"jesus",
+"Quem me rejeitar e não receber minhas palavras, já tem quem o julgue: a palavra que eu tenho falado, essa o julgará no último dia."
+],
+[
+49,
+"jesus",
+"Porque eu não tenho falado de mim mesmo; porém o Pai que me enviou, ele me deu mandamento do que devo dizer, e do que devo falar."
+],
+[
+50,
+"jesus",
+"E sei que seu mandamento é vida eterna. Portanto o que eu falo, falo assim como o Pai tem me dito."
+]
+]
+}

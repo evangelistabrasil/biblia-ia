@@ -1,0 +1,257 @@
+{
+"livro": "Mateus",
+"cap": 19,
+"novos": {
+"jovem_rico": {
+"nome": "O jovem rico",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E aconteceu que, quando Jesus acabou essas palavras, partiu da Galileia, e veio para a região da Judeia, além do Jordão."
+],
+[
+2,
+"narrador",
+"E muitas multidões o seguiram, e ele os curou ali."
+],
+[
+3,
+"narrador",
+"Então os fariseus se aproximaram dele e, provando-o, perguntaram-lhe:"
+],
+[
+3,
+"fariseus",
+"É lícito ao homem se divorciar da sua mulher por qualquer causa?"
+],
+[
+4,
+"narrador",
+"Porém ele lhes respondeu:"
+],
+[
+4,
+"jesus",
+"Não tendes lido que aquele que [os] fez no princípio, macho e fêmea os fez,"
+],
+[
+5,
+"jesus",
+"e disse: Portanto o homem deixará pai e mãe, e se unirá a sua mulher, e os dois serão uma única carne?"
+],
+[
+6,
+"jesus",
+"Assim eles já não são mais dois, mas sim uma única carne; portanto, o que Deus juntou, o ser humano não separe."
+],
+[
+7,
+"narrador",
+"Eles lhe disseram:"
+],
+[
+7,
+"fariseus",
+"Por que, pois, Moisés mandou [lhe] dar carta de separação, e divorciar-se dela?"
+],
+[
+8,
+"narrador",
+"[Jesus] lhes disse:"
+],
+[
+8,
+"jesus",
+"Por causa da dureza dos vossos corações Moisés vos permitiu divorciardes de vossas mulheres; mas no princípio não foi assim."
+],
+[
+9,
+"jesus",
+"Porém eu vos digo que qualquer um que se divorciar de sua mulher, a não ser por causa de pecado sexual, e se casar com outra, adultera; e o que se casar com a divorciada [também] adultera."
+],
+[
+10,
+"narrador",
+"Os seus discípulos lhe disseram:"
+],
+[
+10,
+"discipulos",
+"Se assim é a condição do homem com a mulher, não convém se casar."
+],
+[
+11,
+"narrador",
+"Porém ele lhes disse:"
+],
+[
+11,
+"jesus",
+"Nem todos recebem esta palavra, a não ser aqueles a quem é dado;"
+],
+[
+12,
+"jesus",
+"Pois há castrados que nasceram assim do ventre da mãe; e há castrados que foram castrados pelos homens; e há castrados que castraram a si mesmos por causa do Reino dos céus. Quem pode receber [isto] ,receba."
+],
+[
+13,
+"narrador",
+"Então lhe trouxeram crianças, para que pusesse as mãos sobre elas e orasse, mas os discípulos os repreendiam."
+],
+[
+14,
+"narrador",
+"Mas Jesus disse:"
+],
+[
+14,
+"jesus",
+"Deixai as crianças, e não as impeçais de vir a mim, porque delas é o Reino dos céus."
+],
+[
+15,
+"narrador",
+"Ele pôs as mãos sobre elas, e depois partiu-se dali."
+],
+[
+16,
+"narrador",
+"E eis que alguém se aproximou, e perguntou-lhe:"
+],
+[
+16,
+"jovem_rico",
+"“Bom Mestre, que bem farei para eu ter a vida eterna?”"
+],
+[
+17,
+"narrador",
+"E ele lhe disse:"
+],
+[
+17,
+"jesus",
+"“Por que me chamas bom? Ninguém há bom, a não ser um: Deus. Porém, se queres entrar na vida, guarda os mandamentos.”"
+],
+[
+18,
+"narrador",
+"Perguntou-lhe ele:"
+],
+[
+18,
+"jovem_rico",
+"“Quais?”"
+],
+[
+18,
+"narrador",
+"E Jesus respondeu:"
+],
+[
+18,
+"jesus",
+"“Não cometerás homicídio, não adulterarás, não furtarás, não darás falso testemunho;"
+],
+[
+19,
+"jesus",
+"honra ao teu pai e à [tua] mãe; e amarás ao teu próximo como a ti mesmo.”"
+],
+[
+20,
+"narrador",
+"O rapaz lhe disse:"
+],
+[
+20,
+"jovem_rico",
+"“Tenho guardado tudo isso desde a minha juventude. Que me falta ainda?”"
+],
+[
+21,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+21,
+"jesus",
+"“Se queres ser completo, vai, vende o que tens, e dá aos pobres. Assim terás um tesouro no céu. Então vem, segue-me.”"
+],
+[
+22,
+"narrador",
+"Mas quando o rapaz ouviu essa palavra, foi embora triste, porque tinha muitos bens."
+],
+[
+23,
+"narrador",
+"Jesus, então, disse aos seus discípulos:"
+],
+[
+23,
+"jesus",
+"“Em verdade vos digo que dificilmente um rico entrará no reino dos céus."
+],
+[
+24,
+"jesus",
+"Aliás, eu vos digo que é mais fácil um camelo passar pela abertura de uma agulha do que o rico entrar no reino de Deus.”"
+],
+[
+25,
+"narrador",
+"Quando os seus discípulos ouviram [isso] , espantaram-se muito, e disseram:"
+],
+[
+25,
+"discipulos",
+"“Quem, pois, pode se salvar?”"
+],
+[
+26,
+"narrador",
+"Jesus olhou [para eles] ,e lhes respondeu:"
+],
+[
+26,
+"jesus",
+"Para os seres humanos, isto é impossível; mas para Deus tudo é possível."
+],
+[
+27,
+"narrador",
+"Então Pedro se pôs a falar, e lhe perguntou:"
+],
+[
+27,
+"pedro",
+"Eis que deixamos tudo, e te seguimos; o que, pois, conseguiremos ter?"
+],
+[
+28,
+"narrador",
+"E Jesus lhes disse:"
+],
+[
+28,
+"jesus",
+"Em verdade vos digo que vós que me seguistes, na regeneração, quando o Filho do homem se sentar no trono de sua glória, vós também vos sentareis sobre doze tronos, para julgar as doze tribos de Israel."
+],
+[
+29,
+"jesus",
+"E qualquer um que houver deixado casas, ou irmãos, ou irmãs, ou pai, ou mãe, ou mulher, ou filhos, ou terras por causa do meu nome, receberá cem vezes tanto, e herdará a vida eterna."
+],
+[
+30,
+"jesus",
+"Porém muitos primeiros serão últimos; e últimos, primeiros."
+]
+]
+}

@@ -1,0 +1,256 @@
+{
+"livro": "Lucas",
+"cap": 3,
+"novos": {
+"publicanos": {
+"nome": "Os publicanos",
+"genero": "M"
+},
+"soldados": {
+"nome": "Os soldados",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"No ano quinze do império de Tibério César, sendo Pôncio Pilatos o governador da Judeia, Herodes tetraca da Galileia, e seu irmão Filipe o tetrarca da Itureia e da província de Traconites, e Lisânias o tetrarca de Abilene;"
+],
+[
+2,
+"narrador",
+"sendo Anás e Caifás os sumos sacerdotes, a palavra de Deus veio a João, filho de Zacarias, no deserto."
+],
+[
+3,
+"narrador",
+"Ele percorreu toda a região ao redor do Jordão, pregando o batismo de arrependimento, para o perdão dos pecados;"
+],
+[
+4,
+"narrador",
+"conforme o que está escrito no livro das palavras do profeta Isaías, que diz: “Voz do que clama no deserto: Preparai o caminho do Senhor, endireitai as suas veredas."
+],
+[
+5,
+"narrador",
+"Todo vale se encherá, e todo monte e colina se abaixará; os tortos serão endireitados, e os caminhos ásperos se suavizarão;"
+],
+[
+6,
+"narrador",
+"e todos verão a salvação de Deus.”"
+],
+[
+7,
+"narrador",
+"[João] dizia às multidões que vinham ser batizadas por ele:"
+],
+[
+7,
+"joao_batista",
+"“Raça de víboras, quem vos ensinou a fugir da ira que está para chegar?"
+],
+[
+8,
+"joao_batista",
+"Dai, pois, frutos condizentes com o arrependimento, e não comeceis a dizer em vós mesmos: ‘Temos Abraão por pai’; pois eu vos digo que até destas pedras Deus pode produzir filhos a Abraão."
+],
+[
+9,
+"joao_batista",
+"E também o machado já está posto à raiz das árvores; portanto, toda árvore que não dá bom fruto é cortada e lançada ao fogo."
+],
+[
+10,
+"narrador",
+"E as multidões lhe perguntavam:"
+],
+[
+10,
+"multidao",
+"Então o que devemos fazer?"
+],
+[
+11,
+"narrador",
+"E ele lhes respondeu:"
+],
+[
+11,
+"joao_batista",
+"Quem tiver duas túnicas, reparta com o não tem; e quem tiver comida, faça da mesma maneira."
+],
+[
+12,
+"narrador",
+"E chegaram também uns publicanos, para serem batizados; e disseram-lhe:"
+],
+[
+12,
+"publicanos",
+"Mestre, que devemos fazer?"
+],
+[
+13,
+"narrador",
+"E ele lhes disse:"
+],
+[
+13,
+"joao_batista",
+"Não exijais mais do que vos está ordenado."
+],
+[
+14,
+"narrador",
+"E uns soldados também lhe perguntaram:"
+],
+[
+14,
+"soldados",
+"E nós, que devemos fazer?"
+],
+[
+14,
+"narrador",
+"E ele lhes disse:"
+],
+[
+14,
+"joao_batista",
+"Não maltrateis nem defraudeis a ninguém; e contentai-vos com vossos salários."
+],
+[
+15,
+"narrador",
+"E, enquanto o povo estava em expectativa, e todos pensando em seus corações se talvez João seria o Cristo,"
+],
+[
+16,
+"narrador",
+"João respondeu a todos:"
+],
+[
+16,
+"joao_batista",
+"De fato, eu vos batizo com água, mas vem um que é mais poderoso do que eu, de quem eu não sou digno de desatar a tira das sandálias; ele vos batizará com o Espírito Santo e com fogo."
+],
+[
+17,
+"joao_batista",
+"Sua pá está na sua mão, e limpará sua eira, e juntará o trigo no seu celeiro; porém queimará a palha com fogo que nunca se apaga."
+],
+[
+18,
+"narrador",
+"Assim, exortando com muitas outras coisas, [João] anunciava a boa notícia ao povo."
+],
+[
+19,
+"narrador",
+"Porém, quando Herodes, o tetrarca, foi repreendido por ele por causa de Herodias, mulher do seu irmão Filipe, e por todas as maldades que Herodes havia feito,"
+],
+[
+20,
+"narrador",
+"acrescentou a todas ainda esta: encarcerou João na prisão."
+],
+[
+21,
+"narrador",
+"E aconteceu que, quando todo o povo era batizado, Jesus [também] foi batizado, e enquanto orava, o céu se abriu,"
+],
+[
+22,
+"narrador",
+"e o Espírito Santo desceu sobre ele em forma corpórea, como pomba; e veio do céu uma voz que dizia:"
+],
+[
+22,
+"deus",
+"Tu és o meu Filho amado, em ti me agrado."
+],
+[
+23,
+"narrador",
+"E o mesmo Jesus começou quando tinha cerca de trinta anos, sendo (como se pensava) filho de José, [filho] de Eli,"
+],
+[
+24,
+"narrador",
+"[filho] de Matate, [filho] de Levi, [filho] de Melqui, [filho] de Janai, [filho] de José."
+],
+[
+25,
+"narrador",
+"[filho] de Matatias, [filho] de Amós, [filho] de Naum, [filho] de Esli, [filho] de Nagai."
+],
+[
+26,
+"narrador",
+"[filho] de Maate, [filho] de Matatias, [filho] de Semei, [filho] de José, [filho] de Judá."
+],
+[
+27,
+"narrador",
+"[filho] de Joaná, [filho] de Resa, [filho] de Zorobabel, e [filho] de Salatiel, [filho] de Neri."
+],
+[
+28,
+"narrador",
+"[filho] de Melqui, [filho] de Adi, e [filho] de Cosã, [filho] de Elmodã, [filho] de Er."
+],
+[
+29,
+"narrador",
+"[filho] de José,[filho] de Eliézer, [filho] de Jorim, [filho] de Matate, [filho] de Levi."
+],
+[
+30,
+"narrador",
+"[filho] de Simeão, [filho] de Judá, [filho] de José, [filho] de Jonã, [filho] de Eliaquim."
+],
+[
+31,
+"narrador",
+"[filho] de Meleá, [filho] de Mainã, [filho] de Matatá, [filho] de Natã, [filho] de Davi."
+],
+[
+32,
+"narrador",
+"[Filho] de Jessé, [filho] de Obede, [filho] de Boaz, [filho] de Salmom, [filho] de Naassom."
+],
+[
+33,
+"narrador",
+"[Filho] de Aminadabe, [filho] de Arão,[filho] de Esrom, [filho] de Peres, [filho] de Judá."
+],
+[
+34,
+"narrador",
+"[filho] de Jacó, [filho] de Isaque, [filho] de Abraão, [filho] de Terá, [filho] de Naor."
+],
+[
+35,
+"narrador",
+"[filho] de Serugue, [filho] de Ragaú, [filho] de Faleque, [filho] de Éber, [filho] de Salá."
+],
+[
+36,
+"narrador",
+"[Filho] de Cainã, [filho] de Arfaxade, [filho] de Sem, [filho] de Noé, [filho] de Lameque."
+],
+[
+37,
+"narrador",
+"[Filho] de Matusalém, [filho] de Enoque, [filho] de Jarede, [filho] de Maleleel, [filho] de Cainã."
+],
+[
+38,
+"narrador",
+"[filho] de Enos, [filho] de Sete, [filho] de Adão, [e Adão] de Deus."
+]
+]
+}

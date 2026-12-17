@@ -1,0 +1,299 @@
+{
+"livro": "Mateus",
+"cap": 8,
+"novos": {
+"leproso": {
+"nome": "O leproso",
+"genero": "M"
+},
+"centuriao": {
+"nome": "O centurião",
+"genero": "M"
+},
+"escriba": {
+"nome": "Um escriba",
+"genero": "M"
+},
+"discipulo": {
+"nome": "Um discípulo",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Quando ele desceu do monte, muitas multidões o seguiram."
+],
+[
+2,
+"narrador",
+"E eis que um leproso veio e prostrou-se diante dele, dizendo:"
+],
+[
+2,
+"leproso",
+"Senhor, se quiseres, podes me limpar."
+],
+[
+3,
+"narrador",
+"Jesus estendeu a mão e o tocou, dizendo:"
+],
+[
+3,
+"jesus",
+"Quero, sê limpo."
+],
+[
+3,
+"narrador",
+"E logo ele ficou limpo de sua lepra."
+],
+[
+4,
+"narrador",
+"Então Jesus lhe disse:"
+],
+[
+4,
+"jesus",
+"Tem o cuidado de dizeres a ninguém; mas vai mostrar-te ao sacerdote, e oferece a oferta que Moisés ordenou, para que lhes haja testemunho."
+],
+[
+5,
+"narrador",
+"Quando Jesus entrou em Cafarnaum, veio a ele um centurião, rogando-lhe,"
+],
+[
+6,
+"narrador",
+"E dizendo:"
+],
+[
+6,
+"centuriao",
+"Senhor, o meu servo jaz em casa, paralítico, e gravemente atormentado."
+],
+[
+7,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+7,
+"jesus",
+"Eu irei, e o curarei."
+],
+[
+8,
+"narrador",
+"E o centurião respondeu:"
+],
+[
+8,
+"centuriao",
+"Senhor, não sou digno de que entres sob meu telhado; mas dize somente uma palavra, e o meu servo sarará."
+],
+[
+9,
+"centuriao",
+"Pois eu também sou homem debaixo de autoridade, e tenho debaixo de meu comando soldados; e digo a este: “Vai”, e ele vai; e ao outro: “Vem”, e vem; e a meu servo: “Faze isto”, e ele faz."
+],
+[
+10,
+"narrador",
+"Quando Jesus ouviu [isto] , maravilhou-se, e disse aos que o seguiam:"
+],
+[
+10,
+"jesus",
+"Em verdade vos digo que nem mesmo em Israel encontrei tanta fé."
+],
+[
+11,
+"jesus",
+"Mas eu vos digo que muitos virão do oriente e do ocidente, e se sentarão à mesa com Abraão, Isaque, e Jacó, no Reino dos céus."
+],
+[
+12,
+"jesus",
+"Os filhos do reino, porém, serão lançados nas trevas de fora; ali haverá pranto e ranger de dentes."
+],
+[
+13,
+"narrador",
+"Então Jesus disse ao centurião:"
+],
+[
+13,
+"jesus",
+"Vai, e assim como creste, a ti seja feito.E naquela mesma hora o servo dele foi sarado."
+],
+[
+14,
+"narrador",
+"E quando Jesus veio à casa de Pedro, viu a sogra dele, deitada e com febre."
+],
+[
+15,
+"narrador",
+"Ele tocou a mão dela, e a febre a deixou. Então ela se levantou e começou a servi-los."
+],
+[
+16,
+"narrador",
+"Quando chegou o anoitecer, trouxeram-lhe muitos endemoninhados. Ele expulsou-lhes os espíritos com a palavra, e curou todos os que estavam doentes,"
+],
+[
+17,
+"narrador",
+"Para que se cumprisse o que havia sido dito pelo profeta Isaías, que disse: Ele tomou sobre si as nossas enfermidades, e levou as nossas doenças."
+],
+[
+18,
+"narrador",
+"E Jesus, ao ver muitas multidões ao redor de si, mandou que passassem para a outra margem."
+],
+[
+19,
+"narrador",
+"Então um escriba se aproximou, e disse-lhe:"
+],
+[
+19,
+"escriba",
+"Mestre, eu te seguirei aonde quer que fores."
+],
+[
+20,
+"narrador",
+"Jesus lhe respondeu:"
+],
+[
+20,
+"jesus",
+"As raposas têm covis, e as aves do céu ninhos; mas o Filho do homem não tem onde recostar a cabeça."
+],
+[
+21,
+"narrador",
+"E outro dos seus discípulos lhe disse:"
+],
+[
+21,
+"discipulo",
+"Senhor, permite-me ir primeiro enterrar meu pai."
+],
+[
+22,
+"narrador",
+"Porém Jesus lhe disse:"
+],
+[
+22,
+"jesus",
+"Segue-me, e deixa aos mortos enterrarem seus mortos."
+],
+[
+23,
+"narrador",
+"Então ele entrou no barco, e seus discípulos o seguiram."
+],
+[
+24,
+"narrador",
+"E eis que se levantou no mar uma tormenta tão grande que o barco era coberto pelas ondas; porém ele dormia."
+],
+[
+25,
+"narrador",
+"E seus discípulos se aproximaram para acordá-lo, dizendo:"
+],
+[
+25,
+"discipulos",
+"Senhor, salva-nos! Estamos sendo destruídos!"
+],
+[
+26,
+"narrador",
+"E ele lhes respondeu:"
+],
+[
+26,
+"jesus",
+"Por que temeis, [homens] de pouca fé?"
+],
+[
+26,
+"narrador",
+"Então ele se levantou e repreendeu os ventos e o mar. E houve grande calmaria."
+],
+[
+27,
+"narrador",
+"E aqueles homens se maravilharam, dizendo:"
+],
+[
+27,
+"discipulos",
+"Quem é este, que até os ventos e o mar lhe obedecem?"
+],
+[
+28,
+"narrador",
+"E quando chegou à outra margem, à terra dos gergesenos, vieram-lhe ao encontro dois endemoninhados que tinham saído dos sepulcros. Eles eram tão ferozes que ninguém podia passar por aquele caminho."
+],
+[
+29,
+"narrador",
+"E eis que gritaram, dizendo:"
+],
+[
+29,
+"demonio",
+"Que temos contigo, Jesus, Filho de Deus? Vieste aqui nos atormentar antes do tempo?"
+],
+[
+30,
+"narrador",
+"Enquanto isso longe deles estava uma manada de muitos porcos pastando."
+],
+[
+31,
+"narrador",
+"E os demônios rogaram-lhe, dizendo:"
+],
+[
+31,
+"demonio",
+"Se nos expulsares, permite-nos entrar naquela manada de porcos."
+],
+[
+32,
+"narrador",
+"E ele lhes disse:"
+],
+[
+32,
+"jesus",
+"Ide."
+],
+[
+32,
+"narrador",
+"Então eles saíram, e entraram na manada de porcos; e eis que toda aquela manada de porcos se lançou de um precipício ao mar, e morreram nas águas."
+],
+[
+33,
+"narrador",
+"E os que cuidavam dos porcos fugiram; e ao chegarem à cidade, anunciaram todas [estas] coisas, inclusive o que [havia acontecido] aos endemoninhados."
+],
+[
+34,
+"narrador",
+"E eis que toda aquela cidade saiu ao encontro de Jesus; e quando o viram, rogaram-lhe que se retirasse do território deles."
+]
+]
+}

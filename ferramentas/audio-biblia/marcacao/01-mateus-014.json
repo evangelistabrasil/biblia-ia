@@ -1,0 +1,276 @@
+{
+"livro": "Mateus",
+"cap": 14,
+"novos": {
+"herodes": {
+"nome": "Herodes",
+"genero": "M"
+},
+"filha_herodias": {
+"nome": "A filha de Herodias",
+"genero": "F"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Naquele tempo Herodes, o tetrarca, ouviu relato a respeito de Jesus,"
+],
+[
+2,
+"narrador",
+"e disse aos seus servos:"
+],
+[
+2,
+"herodes",
+"Este é João Batista; ele ressuscitou dos mortos, e por isso os milagres operam nele."
+],
+[
+3,
+"narrador",
+"Porque Herodes havia prendido a João, acorrentado-o, e posto na prisão, por causa de Herodias, mulher do seu irmão Filipe;"
+],
+[
+4,
+"narrador",
+"pois João lhe dizia:"
+],
+[
+4,
+"joao_batista",
+"Não te lícito que a tenhas."
+],
+[
+5,
+"narrador",
+"[Herodes] queria matá-lo, mas tinha medo do povo, pois o consideravam profeta."
+],
+[
+6,
+"narrador",
+"Porém, enquanto era celebrado o aniversário de Herodes, a filha de Herodias dançou no meio [das pessoas] , e agradou a Herodes."
+],
+[
+7,
+"narrador",
+"Por isso prometeu a ela dar tudo o que pedisse."
+],
+[
+8,
+"narrador",
+"E ela, tendo sido induzida por sua mãe, disse:"
+],
+[
+8,
+"filha_herodias",
+"Dá-me aqui num prato a cabeça de João Batista."
+],
+[
+9,
+"narrador",
+"E o rei se entristeceu; mas devido ao juramento, e aos que estavam presentes, ordenou que isso fosse concedido."
+],
+[
+10,
+"narrador",
+"Então mandou degolarem João na prisão."
+],
+[
+11,
+"narrador",
+"Sua cabeça foi trazida num prato, e dada à garota, e ela a levou à sua mãe."
+],
+[
+12,
+"narrador",
+"E seus discípulos vieram, tomaram o corpo, e o enterraram; e foram avisar a Jesus."
+],
+[
+13,
+"narrador",
+"Depois de Jesus ouvir, retirou-se dali num barco, a um lugar deserto, sozinho; mas assim que as multidões ouviram acerca disso, seguiram-no a pé das cidades."
+],
+[
+14,
+"narrador",
+"Quando Jesus saiu, viu uma grande multidão. Ele se compadeceu deles, e curou dentre eles os enfermos."
+],
+[
+15,
+"narrador",
+"E chegando o entardecer, os seus discípulos se aproximaram dele, e disseram:"
+],
+[
+15,
+"discipulos",
+"O lugar é deserto, e já é tarde. Despede as multidões, para irem às aldeias, e comprarem para si de comer."
+],
+[
+16,
+"narrador",
+"Mas Jesus lhes respondeu:"
+],
+[
+16,
+"jesus",
+"Eles não precisam ir. Vós mesmos, dai-lhes de comer."
+],
+[
+17,
+"narrador",
+"E eles lhe disseram:"
+],
+[
+17,
+"discipulos",
+"Nada temos aqui além de cinco pães e dois peixes."
+],
+[
+18,
+"narrador",
+"Então disse:"
+],
+[
+18,
+"jesus",
+"Trazei-os aqui a mim."
+],
+[
+19,
+"narrador",
+"Ele mandou às multidões que se sentassem sobre a grama. Então tomou os cinco pães e os dois peixes, levantou os olhos ao céu, e [os] abençoou. Em seguida partiu os pães, deu-os aos discípulos, e os discípulos às multidões."
+],
+[
+20,
+"narrador",
+"E todos comeram, e se fartaram. E do que sobrou dos pedaços levantaram doze cestos cheios."
+],
+[
+21,
+"narrador",
+"E os que comeram foram quase cinco mil homens, sem contar as mulheres e as crianças."
+],
+[
+22,
+"narrador",
+"E logo Jesus mandou os seus discípulos entrarem no barco, e que fossem adiante dele para a outra margem, enquanto ele despedia as multidões."
+],
+[
+23,
+"narrador",
+"Depois de despedir as multidões, subiu ao monte, à parte, para orar. Tendo chegado a noite, ele estava ali sozinho."
+],
+[
+24,
+"narrador",
+"E o barco já estava no meio do mar, atormentado pelas ondas, porque o vento era contrário."
+],
+[
+25,
+"narrador",
+"Mas à quarta vigília da noite Jesus foi até eles, andando sobre o mar."
+],
+[
+26,
+"narrador",
+"Quando os discípulos o viram andar sobre o mar, apavoraram-se, dizendo:"
+],
+[
+26,
+"discipulos",
+"É um fantasma!"
+],
+[
+26,
+"narrador",
+"E gritaram de medo."
+],
+[
+27,
+"narrador",
+"Mas Jesus logo lhes falou, dizendo:"
+],
+[
+27,
+"jesus",
+"Tende coragem! Sou eu, não tenhais medo."
+],
+[
+28,
+"narrador",
+"E Pedro lhe respondeu, dizendo:"
+],
+[
+28,
+"pedro",
+"Senhor, se és tu, manda-me vir a ti sobre as águas."
+],
+[
+29,
+"narrador",
+"E ele disse:"
+],
+[
+29,
+"jesus",
+"Vem."
+],
+[
+29,
+"narrador",
+"Então Pedro desceu do barco e andou sobre as águas, para vir em direção a Jesus."
+],
+[
+30,
+"narrador",
+"Mas quando viu o vento forte, teve medo; e começando a afundar, gritou:"
+],
+[
+30,
+"pedro",
+"Senhor, salva-me!"
+],
+[
+31,
+"narrador",
+"Imediatamente Jesus estendeu a mão, segurou-o, e disse-lhe:"
+],
+[
+31,
+"jesus",
+"[Homem] de pouca fé, por que duvidaste?"
+],
+[
+32,
+"narrador",
+"E quando subiram no barco, o vento se aquietou."
+],
+[
+33,
+"narrador",
+"Então os que estavam no barco vieram e o adoraram, dizendo:"
+],
+[
+33,
+"discipulos",
+"Verdadeiramente tu és o Filho de Deus."
+],
+[
+34,
+"narrador",
+"E havendo passado para a outra margem, chegaram à terra de Genesaré."
+],
+[
+35,
+"narrador",
+"E quando os homens daquele lugar o reconheceram, deram aviso por toda aquela região em redor, e lhe trouxeram todos os que estavam enfermos."
+],
+[
+36,
+"narrador",
+"E rogavam-lhe que tão somente tocassem a borda de sua roupa; e todos os que tocavam ficaram curados."
+]
+]
+}

@@ -1,0 +1,474 @@
+{
+"livro": "João",
+"cap": 1,
+"novos": {
+"sacerdotes_levitas": {
+"nome": "Os sacerdotes e levitas",
+"genero": "M"
+},
+"andre": {
+"nome": "André",
+"genero": "M"
+},
+"filipe": {
+"nome": "Filipe",
+"genero": "M"
+},
+"natanael": {
+"nome": "Natanael",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus."
+],
+[
+2,
+"narrador",
+"Esta estava no princípio junto de Deus."
+],
+[
+3,
+"narrador",
+"Por esta foram feitas todas as coisas, e sem ela não se fez coisa nenhuma do que foi feito."
+],
+[
+4,
+"narrador",
+"Nela estava a vida, e a vida era a luz dos seres humanos."
+],
+[
+5,
+"narrador",
+"E a luz brilha nas trevas; e as trevas não a compreenderam."
+],
+[
+6,
+"narrador",
+"Houve um homem enviado por Deus, cujo nome era João."
+],
+[
+7,
+"narrador",
+"Este veio por testemunho, para que testemunhasse da Luz, para que todos por ele cressem."
+],
+[
+8,
+"narrador",
+"Ele não era a Luz; mas [foi enviado] para que testemunhasse da Luz."
+],
+[
+9,
+"narrador",
+"[Esta] era a luz verdadeira, que ilumina a todo ser humano que vem ao mundo."
+],
+[
+10,
+"narrador",
+"No mundo estava, e por ele foi feito o mundo; e o mundo não o conheceu."
+],
+[
+11,
+"narrador",
+"Ao [seu] próprio veio, e os seus não o receberam."
+],
+[
+12,
+"narrador",
+"Mas a todos quantos o receberam, deu-lhes poder de serem feitos filhos de Deus: aos que creem em seu nome."
+],
+[
+13,
+"narrador",
+"Os quais não são gerados de sangue, nem de vontade da carne, nem de vontade de homem, mas sim de Deus."
+],
+[
+14,
+"narrador",
+"E aquela Palavra se fez carne, e habitou entre nós; (e vimos sua glória, como glória do unigênito do Pai) cheio de graça e de verdade."
+],
+[
+15,
+"narrador",
+"E João dele testemunhou, e clamou, dizendo:"
+],
+[
+15,
+"joao_batista",
+"Este era aquele, de quem eu dizia: O que vem após mim é antes de mim; porque era primeiro que eu."
+],
+[
+16,
+"narrador",
+"E de sua plenitude recebemos todos também graça por graça."
+],
+[
+17,
+"narrador",
+"Porque a Lei foi dada por Moisés; a graça e a verdade foi feita por Jesus Cristo."
+],
+[
+18,
+"narrador",
+"A Deus nunca ninguém o viu; o unigênito Filho, que está no seio do Pai, ele [o] declarou."
+],
+[
+19,
+"narrador",
+"E este é o testemunho de João, quando os judeus mandaram alguns sacerdotes e levitas de Jerusalém, que lhe perguntassem:"
+],
+[
+19,
+"sacerdotes_levitas",
+"Tu quem és?"
+],
+[
+20,
+"narrador",
+"E confessou, e não negou; e confessou:"
+],
+[
+20,
+"joao_batista",
+"Eu não sou o Cristo."
+],
+[
+21,
+"narrador",
+"E lhe perguntaram:"
+],
+[
+21,
+"sacerdotes_levitas",
+"Que, então? És tu Elias?"
+],
+[
+21,
+"narrador",
+"E ele disse:"
+],
+[
+21,
+"joao_batista",
+"Não sou."
+],
+[
+21,
+"narrador",
+"[Eles disseram] :"
+],
+[
+21,
+"sacerdotes_levitas",
+"Tu és o Profeta?"
+],
+[
+21,
+"narrador",
+"E ele respondeu:"
+],
+[
+21,
+"joao_batista",
+"Não."
+],
+[
+22,
+"narrador",
+"Disseram-lhe pois:"
+],
+[
+22,
+"sacerdotes_levitas",
+"Quem és? Para darmos resposta aos que nos enviaram. Que dizes de ti mesmo?"
+],
+[
+23,
+"narrador",
+"Disse:"
+],
+[
+23,
+"joao_batista",
+"Eu sou a voz do que clama no deserto: Endireitai o caminho do Senhor, como disse o profeta Isaías."
+],
+[
+24,
+"narrador",
+"E os enviados eram dos fariseus."
+],
+[
+25,
+"narrador",
+"E perguntaram-lhe, e disseram-lhe:"
+],
+[
+25,
+"sacerdotes_levitas",
+"Por que pois batizas, se tu não és o Cristo, nem Elias, nem o profeta?"
+],
+[
+26,
+"narrador",
+"João lhes respondeu, dizendo:"
+],
+[
+26,
+"joao_batista",
+"Eu batizo com água; mas em meio de vós, está a quem vós não conheceis,"
+],
+[
+27,
+"joao_batista",
+"Este é aquele que vem após mim, o qual já foi antes de mim, do qual eu não sou digno de desatar a tira de sua sandália."
+],
+[
+28,
+"narrador",
+"Estas coisas aconteceram em Betábara, do outro lado do Jordão, onde João estava batizando."
+],
+[
+29,
+"narrador",
+"O dia seguinte viu João a Jesus vir a ele, e disse:"
+],
+[
+29,
+"joao_batista",
+"Eis o Cordeiro de Deus, que tira o pecado do mundo."
+],
+[
+30,
+"joao_batista",
+"Este é aquele do qual eu disse: Após mim vem um homem que já foi antes de mim; porque já era primeiro que eu."
+],
+[
+31,
+"joao_batista",
+"E eu não o conhecia; mas para que fosse manifesto a Israel, por isso vim eu batizando com água."
+],
+[
+32,
+"narrador",
+"E João testemunhou, dizendo:"
+],
+[
+32,
+"joao_batista",
+"Eu vi o Espírito como pomba descer do céu, e repousou sobre ele."
+],
+[
+33,
+"joao_batista",
+"E eu não o conhecia, mas aquele que me mandou a batizar com água, esse me disse: Sobre aquele que vires descer ao Espírito, e repousar sobre ele, esse é o que batiza com Espírito Santo."
+],
+[
+34,
+"joao_batista",
+"E eu [o] vi, e testemunhado tenho, que este é o Filho de Deus."
+],
+[
+35,
+"narrador",
+"O seguinte dia estava outra vez [ali] João, e dois de seus discípulos."
+],
+[
+36,
+"narrador",
+"E vendo [por ali] andar a Jesus, disse:"
+],
+[
+36,
+"joao_batista",
+"Eis o Cordeiro de Deus."
+],
+[
+37,
+"narrador",
+"E os dois discípulos ouviram[-lhe] dizer [aquilo] , e seguiram a Jesus."
+],
+[
+38,
+"narrador",
+"E Jesus, virando-se, e vendo-os seguir, disse-lhes:"
+],
+[
+38,
+"jesus",
+"Que buscais?"
+],
+[
+38,
+"narrador",
+"E eles lhe disseram:"
+],
+[
+38,
+"discipulos",
+"Rabi,"
+],
+[
+38,
+"narrador",
+"(que traduzido, quer dizer, Mestre)"
+],
+[
+38,
+"discipulos",
+"onde moras?"
+],
+[
+39,
+"narrador",
+"Disse-lhes ele:"
+],
+[
+39,
+"jesus",
+"Vinde, e vede-o;"
+],
+[
+39,
+"narrador",
+"Vieram, e viram onde morava, e na companhia dele naquele dia; e já era quase a hora décima."
+],
+[
+40,
+"narrador",
+"Era André, o irmão de Simão Pedro, um dos dois que ouvira aquilo de João, e o haviam seguido."
+],
+[
+41,
+"narrador",
+"Este achou primeiro a seu irmão Simão, e disse-lhe:"
+],
+[
+41,
+"andre",
+"Já achamos ao Messias(que traduzido, é o Cristo)."
+],
+[
+42,
+"narrador",
+"E levou-o a Jesus. E Jesus, olhando para ele, disse:"
+],
+[
+42,
+"jesus",
+"Tu és Simão, filho de Jonas; tu serás chamado Cefas."
+],
+[
+42,
+"narrador",
+"(que se traduz Pedro)."
+],
+[
+43,
+"narrador",
+"O dia seguinte Jesus quis ir à Galileia, achou Filipe, e disse-lhe:"
+],
+[
+43,
+"jesus",
+"Segue-me."
+],
+[
+44,
+"narrador",
+"E Filipe era de Betsaida, da cidade de André e de Pedro."
+],
+[
+45,
+"narrador",
+"Filipe achou Natanael, e disse-lhe:"
+],
+[
+45,
+"filipe",
+"Achamos [aquele] de quem Moisés escreveu na Lei, e os Profetas: a Jesus, o filho de José, de Nazaré."
+],
+[
+46,
+"narrador",
+"E disse-lhe Natanael:"
+],
+[
+46,
+"natanael",
+"Pode haver alguma coisa boa de Nazaré?"
+],
+[
+46,
+"narrador",
+"Filipe lhe disse:"
+],
+[
+46,
+"filipe",
+"Vem, e vê."
+],
+[
+47,
+"narrador",
+"Jesus viu Natanael vir, e disse dele:"
+],
+[
+47,
+"jesus",
+"Eis verdadeiramente um israelita, em quem não há engano!"
+],
+[
+48,
+"narrador",
+"Natanael lhe disse:"
+],
+[
+48,
+"natanael",
+"De onde tu me conheces?"
+],
+[
+48,
+"narrador",
+"Respondeu Jesus, e disse-lhe:"
+],
+[
+48,
+"jesus",
+"Antes que Filipe te chamasse, estando tu debaixo da figueira, eu te vi."
+],
+[
+49,
+"narrador",
+"Natanael respondeu, e disse-lhe:"
+],
+[
+49,
+"natanael",
+"Rabi, tu és o Filho de Deus, tu és o Rei de Israel!"
+],
+[
+50,
+"narrador",
+"Jesus respondeu, e disse-lhe:"
+],
+[
+50,
+"jesus",
+"Porque te disse: Debaixo da figueira te vi, crês? Tu verás coisas maiores que estas."
+],
+[
+51,
+"narrador",
+"E disse-lhe:"
+],
+[
+51,
+"jesus",
+"Em verdade, em verdade vos digo, que daqui em diante vereis o céu aberto, e aos anjos de Deus subir e descer sobre o Filho do homem."
+]
+]
+}

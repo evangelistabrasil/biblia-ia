@@ -1,0 +1,393 @@
+{
+"livro": "Lucas",
+"cap": 7,
+"novos": {
+"anciaos": {
+"nome": "Os anciãos dos judeus",
+"genero": "M"
+},
+"centuriao": {
+"nome": "O centurião",
+"genero": "M"
+},
+"mensageiros_joao": {
+"nome": "Os mensageiros de João",
+"genero": "M"
+},
+"simao_fariseu": {
+"nome": "Simão, o fariseu",
+"genero": "M"
+},
+"convidados": {
+"nome": "Os convidados à mesa",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E depois de acabar todos os seus discursos aos ouvidos do povo, ele entrou em Cafarnaum."
+],
+[
+2,
+"narrador",
+"E o servo de um certo centurião, a quem muito estimava, que estava doente, e a ponto de morrer."
+],
+[
+3,
+"narrador",
+"E quando [o centurião] ouviu falar sobre Jesus, enviou-lhe uns anciãos dos judeus, rogando-lhe que viesse curar o seu servo."
+],
+[
+4,
+"narrador",
+"Eles vieram a Jesus, e rogaram-lhe com urgência, dizendo:"
+],
+[
+4,
+"anciaos",
+"Ele é digno de lhe concederes isto,"
+],
+[
+5,
+"anciaos",
+"porque ele ama a nossa nação, e ele mesmo construiu a nossa sinagoga."
+],
+[
+6,
+"narrador",
+"Jesus foi com eles; mas quando já não estava longe da casa, o centurião enviou-lhe uns amigos, dizendo-lhe:"
+],
+[
+6,
+"centuriao",
+"“Senhor, não te incomodes, porque não sou digno que entres abaixo do meu telhado."
+],
+[
+7,
+"centuriao",
+"Por isso que nem mesmo me considerei digno de vir a ti; mas diz uma palavra, e o meu servo sarará."
+],
+[
+8,
+"centuriao",
+"Porque também eu sou homem subordinado à autoridade, e tenho soldados sob o meu comando, e digo a este: 'Vai', e ele vai; e a outro: 'Vem', e ele vem; e a meu servo: 'Faz isto', e ele faz”."
+],
+[
+9,
+"narrador",
+"Quando Jesus ouviu isso, admirou-se dele; então se virou, e disse à multidão que o seguia:"
+],
+[
+9,
+"jesus",
+"Digo-vos que nem mesmo em Israel achei tanta fé."
+],
+[
+10,
+"narrador",
+"E quando os que foram enviados voltaram para casa, acharam com boa saúde o servo antes doente."
+],
+[
+11,
+"narrador",
+"E aconteceu no dia seguinte, que [Jesus] ia a uma cidade chamada Naim, e com ele iam muitos de seus discípulos e uma grande multidão."
+],
+[
+12,
+"narrador",
+"E quando chegou perto da porta da cidade, eis que levavam um defunto, filho único de sua mãe, que [era] viúva; e com ela [ia] grande multidão da cidade."
+],
+[
+13,
+"narrador",
+"Quando o Senhor a viu, comoveu-se de intima compaixão por ela, e disse-lhe:"
+],
+[
+13,
+"jesus",
+"Não chores."
+],
+[
+14,
+"narrador",
+"Então se aproximou, tocou o caixão (e os que a levavam, pararam), e disse:"
+],
+[
+14,
+"jesus",
+"Jovem, a ti eu digo: levanta-te."
+],
+[
+15,
+"narrador",
+"E o defunto se sentou e começou a falar; e ele o entregou à sua mãe."
+],
+[
+16,
+"narrador",
+"Todos se encheram de temor, e glorificavam a Deus, dizendo:"
+],
+[
+16,
+"multidao",
+"“Um grande profeta se levantou entre nós, e Deus visitou o seu povo!”"
+],
+[
+17,
+"narrador",
+"E essa sua fama correu por toda a Judeia, e por toda a região em redor."
+],
+[
+18,
+"narrador",
+"E os discípulos de João lhe anunciaram essas coisas."
+],
+[
+19,
+"narrador",
+"Então João chamou dois de seus discípulos, e os enviou a Jesus, dizendo:"
+],
+[
+19,
+"joao_batista",
+"“És tu aquele que havia de vir, ou esperamos outro?”"
+],
+[
+20,
+"narrador",
+"E quando aqueles homens vieram a ele, disseram:"
+],
+[
+20,
+"mensageiros_joao",
+"“João Batista nos enviou a ti, dizendo: 'És tu aquele que havia de vir, ou esperamos outro?'”"
+],
+[
+21,
+"narrador",
+"E naquela mesma hora ele curou a muitos de enfermidades, males, e espíritos maus, e a deu vista a muitos cegos."
+],
+[
+22,
+"narrador",
+"E Jesus lhes respondeu:"
+],
+[
+22,
+"jesus",
+"Ide, e anunciai a João as coisas que tendes visto e ouvido: que os cegos veem, os mancos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam, e aos pobres é anunciado o Evangelho."
+],
+[
+23,
+"jesus",
+"E bendito é aquele que não se ofender em mim."
+],
+[
+24,
+"narrador",
+"E quando os mensageiros de João se foram, [Jesus] começou a dizer às multidões acerca de João:"
+],
+[
+24,
+"jesus",
+"Que saístes para ver no deserto? Alguma cana sacudida pelo vento?"
+],
+[
+25,
+"jesus",
+"Mas que saístes para ver? Um homem vestido de roupas delicadas? Eis que os que [vestem] roupas delicadas e vivem no luxo estão nos palácios reais."
+],
+[
+26,
+"jesus",
+"Mas que saístes para ver? Um profeta? Sim, vos digo, e muito mais que profeta."
+],
+[
+27,
+"jesus",
+"Este é aquele de quem está escrito: Eis que envio o meu mensageiro adiante de tua face, o qual preparará o teu caminho diante de ti."
+],
+[
+28,
+"jesus",
+"Pois eu vos digo, que dentre os nascidos de mulheres, não há profeta maior que João, o Batista; mas o menor no reino dos céus é maior que ele."
+],
+[
+29,
+"narrador",
+"E todo o povo e os publicanos ouviram, concordaram que Deus era justo, e foram batizados com o batismo de João."
+],
+[
+30,
+"narrador",
+"Mas os fariseus e os estudiosos da Lei rejeitaram o conselho de Deus contra si mesmos, e não foram batizados por ele."
+],
+[
+31,
+"narrador",
+"E o Senhor disse:"
+],
+[
+31,
+"jesus",
+"“A quem, pois, compararei as pessoas desta geração? E a quem são semelhantes?"
+],
+[
+32,
+"jesus",
+"São semelhantes às crianças sentadas na praça, que gritam umas às outras: 'Nós vos tocamos flautas, mas não dançastes; nós vos cantamos lamentações, mas não chorastes'."
+],
+[
+33,
+"jesus",
+"Porque veio João Batista, que não comia pão, nem bebia vinho, e dizeis: 'Ele tem demônio';"
+],
+[
+34,
+"jesus",
+"Veio o Filho do homem, que come e bebe, e dizeis: 'Eis um homem comilão e bebedor de vinho, amigo dos publicanos e dos pecadores'."
+],
+[
+35,
+"jesus",
+"Mas a sabedoria foi considerada justa por todos os seus filhos”."
+],
+[
+36,
+"narrador",
+"E um dos fariseus lhe pediu que comesse com ele; então entrou na casa do fariseu, e sentou-se [à mesa] ."
+],
+[
+37,
+"narrador",
+"E eis que uma mulher da cidade, que era pecadora, quando soube que ele estava na casa do fariseu, trouxe um vaso de alabastro de óleo perfumado."
+],
+[
+38,
+"narrador",
+"E estando atrás, aos seus pés, chorando, começou a molhar-lhe os pés com lágrimas; e os enxugava com os cabelos da sua cabeça; e beijava-lhe os pés, e os ungia com o óleo perfumado."
+],
+[
+39,
+"narrador",
+"E quando o fariseu que o havia convidado viu [isso] , falou consigo mesmo:"
+],
+[
+39,
+"simao_fariseu",
+"Se ele fosse profeta, saberia quem e qual é a mulher que o toca; porque ela é pecadora."
+],
+[
+40,
+"narrador",
+"E Jesus lhe respondeu:"
+],
+[
+40,
+"jesus",
+"“Simão, tenho uma coisa a te dizer”;"
+],
+[
+40,
+"narrador",
+"e ele disse:"
+],
+[
+40,
+"simao_fariseu",
+"“Dize-a, Mestre”."
+],
+[
+41,
+"narrador",
+"[Jesus] disse:"
+],
+[
+41,
+"jesus",
+"“Certo credor tinha dois devedores. Um lhe devia quinhentas moedas de prata, e o outro cinquenta."
+],
+[
+42,
+"jesus",
+"Como não tinham com que pagar, perdoou-lhes [a dívida] de ambos. Dize, pois, qual deles o amará mais?”"
+],
+[
+43,
+"narrador",
+"Simão respondeu:"
+],
+[
+43,
+"simao_fariseu",
+"Tenho para mim que aquele a quem mais perdoou."
+],
+[
+43,
+"narrador",
+"E ele lhe disse:"
+],
+[
+43,
+"jesus",
+"Julgaste corretamente."
+],
+[
+44,
+"narrador",
+"Ele se voltou à mulher, e disse a Simão:"
+],
+[
+44,
+"jesus",
+"Vês tu esta mulher? Entrei na tua casa, e não me deste água para os pés; porém esta molhou os meus pés com lágrimas, e os enxugou com os seus cabelos da cabeça."
+],
+[
+45,
+"jesus",
+"Tu não me beijaste; porém esta, desde que entrou, não parou de me beijar os pés."
+],
+[
+46,
+"jesus",
+"Não ungiste a minha cabeça com óleo, porém esta ungiu os meus pés com óleo perfumado."
+],
+[
+47,
+"jesus",
+"Por isso te digo, os muitos pecados dela são perdoados, porque muito amou; mas ao que pouco se perdoa, pouco ama."
+],
+[
+48,
+"narrador",
+"E disse a ela:"
+],
+[
+48,
+"jesus",
+"Os teus pecados são perdoados."
+],
+[
+49,
+"narrador",
+"E os que estavam sentados começaram a dizer entre si:"
+],
+[
+49,
+"convidados",
+"Quem é este, que até perdoa pecados?"
+],
+[
+50,
+"narrador",
+"E disse à mulher:"
+],
+[
+50,
+"jesus",
+"A tua fé te salvou; vai em paz."
+]
+]
+}

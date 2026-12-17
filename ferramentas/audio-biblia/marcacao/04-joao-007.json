@@ -1,0 +1,413 @@
+{
+"livro": "João",
+"cap": 7,
+"novos": {
+"irmaos_de_jesus": {
+"nome": "Os irmãos de Jesus",
+"genero": "M"
+},
+"judeus": {
+"nome": "Os judeus",
+"genero": "M"
+},
+"moradores_de_jerusalem": {
+"nome": "Alguns dos de Jerusalém",
+"genero": "M"
+},
+"oficiais": {
+"nome": "Os oficiais",
+"genero": "M"
+},
+"nicodemos": {
+"nome": "Nicodemos",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E depois disto andava Jesus na Galileia; e já não queria andar na Judeia, porque os judeus procuravam matá-lo."
+],
+[
+2,
+"narrador",
+"E já estava perto a festa dos tabernáculos dos judeus."
+],
+[
+3,
+"narrador",
+"Disseram-lhe pois seus irmãos:"
+],
+[
+3,
+"irmaos_de_jesus",
+"Parti daqui, e vai-te para a Judeia, para que também teus discípulos vejam as tuas obras que fazes."
+],
+[
+4,
+"irmaos_de_jesus",
+"Pois ninguém que procura ser conhecido faz coisa alguma em oculto. Se fazes estas coisas, manifesta-te ao mundo."
+],
+[
+5,
+"narrador",
+"Porque nem mesmo os seus irmãos criam nele."
+],
+[
+6,
+"narrador",
+"Então Jesus lhes disse:"
+],
+[
+6,
+"jesus",
+"Meu tempo ainda não é chegado; mas vosso tempo sempre está pronto."
+],
+[
+7,
+"jesus",
+"O mundo não pode vos odiar, mas a mim me odeia, porque dele testemunho que suas obras são más."
+],
+[
+8,
+"jesus",
+"Subi vós para esta festa; eu não subo ainda a esta festa, porque ainda meu tempo não é cumprido."
+],
+[
+9,
+"narrador",
+"E havendo-lhes dito isto, ficou na Galileia."
+],
+[
+10,
+"narrador",
+"Mas havendo seus irmãos já subido, então subiu ele também à festa, não abertamente, mas como em oculto."
+],
+[
+11,
+"narrador",
+"Buscavam-no pois os judeus na festa, e diziam:"
+],
+[
+11,
+"judeus",
+"Onde ele está?"
+],
+[
+12,
+"narrador",
+"E havia grande murmuração dele nas multidões. Alguns diziam:"
+],
+[
+12,
+"multidao",
+"Ele é Bom;e"
+],
+[
+12,
+"narrador",
+"outros diziam:"
+],
+[
+12,
+"multidao",
+"Não; ele, porém, engana a multidão."
+],
+[
+13,
+"narrador",
+"Todavia ninguém falava dele abertamente, com medo dos judeus."
+],
+[
+14,
+"narrador",
+"Porém no meio da festa subiu Jesus ao Templo, e ensinava."
+],
+[
+15,
+"narrador",
+"E maravilhavam-se os Judeus, dizendo:"
+],
+[
+15,
+"judeus",
+"Como este sabe as Escrituras, não as havendo aprendido?"
+],
+[
+16,
+"narrador",
+"Respondeu-lhes Jesus, e disse:"
+],
+[
+16,
+"jesus",
+"Minha doutrina não é minha, mas sim daquele que me enviou."
+],
+[
+17,
+"jesus",
+"Se alguém quiser fazer sua vontade, da doutrina conhecerá, se é de Deus, ou [se] eu falo de mim mesmo."
+],
+[
+18,
+"jesus",
+"Quem fala de si mesmo busca sua própria honra; mas quem busca a honra daquele que o enviou, esse é verdadeiro, e não há nele injustiça."
+],
+[
+19,
+"jesus",
+"Não vos deu Moisés a Lei? Mas ninguém de vós cumpre a Lei. Por que procurais me matar?"
+],
+[
+20,
+"narrador",
+"Respondeu a multidão, e disse:"
+],
+[
+20,
+"multidao",
+"Tens demônio; quem procura te matar?"
+],
+[
+21,
+"narrador",
+"Respondeu Jesus, e disse-lhes:"
+],
+[
+21,
+"jesus",
+"Uma obra fiz, e todos vos maravilhais."
+],
+[
+22,
+"jesus",
+"Por isso Moisés vos deu a circuncisão (não porque seja de Moisés, mas dois pais) e no sábado circuncidais ao homem."
+],
+[
+23,
+"jesus",
+"Se o homem recebe a circuncisão no sábado, para que a Lei de Moisés não seja quebrada, irritai-vos comigo, porque no sábado curei por completo um homem?"
+],
+[
+24,
+"jesus",
+"Não julgueis segundo a aparência, mas julgai juízo justo."
+],
+[
+25,
+"narrador",
+"Diziam, pois, alguns dos de Jerusalém:"
+],
+[
+25,
+"moradores_de_jerusalem",
+"Não é este ao que procuram matar?"
+],
+[
+26,
+"moradores_de_jerusalem",
+"E eis que ele fala livremente, e nada lhe dizem; por acaso é verdade que os chefes sabem que este realmente é o Cristo?"
+],
+[
+27,
+"moradores_de_jerusalem",
+"Mas este bem sabemos de onde é: Porém quando vier o Cristo, ninguém saberá de onde é."
+],
+[
+28,
+"narrador",
+"Exclamava pois Jesus no Templo, ensinando, e dizendo:"
+],
+[
+28,
+"jesus",
+"E a mim me conheceis, e sabeis de onde sou; e eu não vim de mim mesmo; mas aquele que me enviou é verdadeiro, ao qual vós não conheceis."
+],
+[
+29,
+"jesus",
+"Porém eu o conheço, porque dele sou, e ele me enviou."
+],
+[
+30,
+"narrador",
+"Procuravam pois prendê-lo, mas ninguém pôs a mão nele, porque sua hora ainda não era vinda."
+],
+[
+31,
+"narrador",
+"E muitos da multidão creram nele, e diziam:"
+],
+[
+31,
+"multidao",
+"Quando o Cristo vier, fará ainda mais sinais do que os que este tem feito?"
+],
+[
+32,
+"narrador",
+"Ouviram os fariseus que a multidão murmurava estas coisas sobre ele; e os fariseus e os chefes dos Sacerdotes mandaram oficiais para prendê-lo."
+],
+[
+33,
+"narrador",
+"Disse-lhes pois Jesus:"
+],
+[
+33,
+"jesus",
+"Ainda um pouco de tempo estou convosco, e [então] me irei para aquele que me enviou."
+],
+[
+34,
+"jesus",
+"Vós me buscareis, mas não [me] achareis; e onde eu estou vós não podeis vir."
+],
+[
+35,
+"narrador",
+"Disseram, pois, os judeus uns aos outros:"
+],
+[
+35,
+"judeus",
+"Para onde este se irá, que não o acharemos? Por acaso ele irá aos dispersos entre os gregos, e a ensinar aos gregos?"
+],
+[
+36,
+"judeus",
+"Que palavra é esta que disse: Vós me buscareis, mas não [me] achareis; e onde eu estou vós não podeis vir?"
+],
+[
+37,
+"narrador",
+"E no último e grande dia da festa se pôs Jesus em pé, e exclamou, dizendo:"
+],
+[
+37,
+"jesus",
+"Se alguém tem sede, venha a mim, e beba."
+],
+[
+38,
+"jesus",
+"Quem crê em mim, como diz a Escritura, rios de água viva correrão do interior de seu corpo."
+],
+[
+39,
+"narrador",
+"(E ele disse isto do Espírito que receberiam aqueles que nele cressem; pois o Espírito Santo ainda não era [vindo] ,porque Jesus ainda não havia sido glorificado)."
+],
+[
+40,
+"narrador",
+"Então muitos da multidão, ouvindo esta palavra, diziam:"
+],
+[
+40,
+"multidao",
+"Verdadeiramente este é o Profeta."
+],
+[
+41,
+"narrador",
+"Outros diziam:"
+],
+[
+41,
+"multidao",
+"Este é o Cristo;"
+],
+[
+41,
+"narrador",
+"e outros diziam:"
+],
+[
+41,
+"multidao",
+"Por acaso vem o Cristo da Galileia?"
+],
+[
+42,
+"multidao",
+"Não diz a Escritura que o Cristo virá da semente de Davi, e da aldeia de Belém, de onde era Davi?"
+],
+[
+43,
+"narrador",
+"Por isso havia divisão de opiniões na multidão por causa dele."
+],
+[
+44,
+"narrador",
+"E alguns deles queriam prendê-lo, mas ninguém pôs a mão nele."
+],
+[
+45,
+"narrador",
+"Vieram pois os oficiais dos sacerdotes e fariseus; e eles lhes disseram:"
+],
+[
+45,
+"fariseus",
+"Por que não o trouxestes?"
+],
+[
+46,
+"narrador",
+"Os oficiais responderam:"
+],
+[
+46,
+"oficiais",
+"Ninguém jamais falou assim como este homem."
+],
+[
+47,
+"narrador",
+"Responderam-lhes, pois, os fariseus:"
+],
+[
+47,
+"fariseus",
+"Estais vós também enganados?"
+],
+[
+48,
+"fariseus",
+"Por acaso algum dos chefes ou dos fariseus creu nele?"
+],
+[
+49,
+"fariseus",
+"Mas esta multidão, que não sabe a Lei, maldita é."
+],
+[
+50,
+"narrador",
+"Disse-lhes Nicodemos, o que viera a ele de noite, que era um deles:"
+],
+[
+51,
+"nicodemos",
+"Por acaso nossa Lei julga ao homem sem primeiro o ouvir, e entender o que faz?"
+],
+[
+52,
+"narrador",
+"Responderam eles, e disseram:"
+],
+[
+52,
+"fariseus",
+"És tu também da Galileia? Pesquisa, e vê que nenhum profeta se levantou da Galileia."
+],
+[
+53,
+"narrador",
+"E cada um foi para sua casa."
+]
+]
+}

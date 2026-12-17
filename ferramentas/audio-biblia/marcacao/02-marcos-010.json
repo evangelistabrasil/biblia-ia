@@ -1,0 +1,435 @@
+{
+"livro": "Marcos",
+"cap": 10,
+"novos": {
+"homem_rico": {
+"nome": "O homem rico",
+"genero": "M"
+},
+"tiago_e_joao": {
+"nome": "Tiago e João",
+"genero": "M"
+},
+"bartimeu": {
+"nome": "Bartimeu, o cego",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E levantando-se dali, [Jesus] se foi aos limites da Judeia, por dalém do Jordão; e as multidões voltaram a se juntar a ele, e voltou a lhes ensinar, como tinha costume."
+],
+[
+2,
+"narrador",
+"E vindo a ele os fariseus, perguntaram-lhe se era lícito ao homem deixar a [sua] mulher, testando-o."
+],
+[
+3,
+"narrador",
+"Mas ele lhes respondeu:"
+],
+[
+3,
+"jesus",
+"O que Moisés vos mandou?"
+],
+[
+4,
+"narrador",
+"E eles disseram:"
+],
+[
+4,
+"fariseus",
+"Moisés permitiu escrever carta de divórcio, e deixá-la."
+],
+[
+5,
+"narrador",
+"E Jesus lhes respondeu:"
+],
+[
+5,
+"jesus",
+"Foi pela dureza dos vossos corações que ele vos escreveu este mandamento."
+],
+[
+6,
+"jesus",
+"Porém, desde o princípio da criação, macho e fêmea Deus os fez."
+],
+[
+7,
+"jesus",
+"Por isso, deixará o homem a seu pai e a [sua] mãe, e se unirá à sua mulher."
+],
+[
+8,
+"jesus",
+"E os dois serão uma [só] carne; assim, já não são dois, mas sim uma [só] carne."
+],
+[
+9,
+"jesus",
+"Portanto, o que Deus juntou, não separe o homem."
+],
+[
+10,
+"narrador",
+"E em casa seus discípulos voltaram a lhe perguntar sobre isto mesmo."
+],
+[
+11,
+"narrador",
+"E disse-lhes:"
+],
+[
+11,
+"jesus",
+"Qualquer um que deixar a sua mulher, e se casar com outra, adultera contra ela."
+],
+[
+12,
+"jesus",
+"E se a mulher deixar o seu marido, e se casar com outro, adultera."
+],
+[
+13,
+"narrador",
+"E lhe traziam crianças para que ele as tocasse, mas os discípulos repreendiam aos que [as] traziam."
+],
+[
+14,
+"narrador",
+"Porém Jesus, vendo, indignou-se, e lhe disse:"
+],
+[
+14,
+"jesus",
+"Deixai vir as crianças a mim, e não as impeçais; porque delas é o Reino de Deus."
+],
+[
+15,
+"jesus",
+"Em verdade vos digo, que qualquer um que não receber o Reino de Deus como criança, em maneira nenhuma nele entrará."
+],
+[
+16,
+"narrador",
+"Então, tomando-as entre seus braços, e pondo as mãos sobre elas, ele as abençoou."
+],
+[
+17,
+"narrador",
+"E quando ele saiu para caminhar, um [homem] correu até ele; e pondo-se de joelhos diante dele, perguntou-lhe:"
+],
+[
+17,
+"homem_rico",
+"Bom Mestre, que farei para herdar a vida eterna?"
+],
+[
+18,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+18,
+"jesus",
+"Por que me chamas bom? Ninguém é bom, a não ser um: Deus."
+],
+[
+19,
+"jesus",
+"Sabes os mandamentos: Não adulterarás; não matarás; não furtarás; não darás falso testemunho; não serás enganador; honra o teu pai e a [tua] mãe."
+],
+[
+20,
+"narrador",
+"Porém ele lhe respondeu:"
+],
+[
+20,
+"homem_rico",
+"Mestre, tudo isto guardei desde a minha juventude."
+],
+[
+21,
+"narrador",
+"E olhando Jesus para ele, amou-o, e disse-lhe:"
+],
+[
+21,
+"jesus",
+"Uma coisa te falta: vai, vende tudo quanto tens, e dá aos pobres; e terás um tesouro no céu; e vem, segue-me, toma [tua] cruz."
+],
+[
+22,
+"narrador",
+"Mas ele, pesaroso desta palavra, foi-se triste; porque tinha muitas propriedades."
+],
+[
+23,
+"narrador",
+"Então Jesus olhando ao redor, disse a seus discípulos:"
+],
+[
+23,
+"jesus",
+"Como é difícil aos que têm riquezas entrar no Reino de Deus!"
+],
+[
+24,
+"narrador",
+"E os discípulos se espantaram destas suas palavras; mas Jesus, voltando a responder, disse-lhes:"
+],
+[
+24,
+"jesus",
+"Filhos, como é difícil aos que confiam em riquezas entrar no Reino de Deus!"
+],
+[
+25,
+"jesus",
+"Mais fácil é passar um camelo pelo olho de uma agulha, do que entrar um rico no Reino de Deus."
+],
+[
+26,
+"narrador",
+"E eles se espantavam ainda mais, dizendo uns para os outros:"
+],
+[
+26,
+"discipulos",
+"Quem, pois, poderá se salvar?"
+],
+[
+27,
+"narrador",
+"Porém, olhando Jesus para eles, disse:"
+],
+[
+27,
+"jesus",
+"Para os seres humanos, é impossível; mas para Deus, não; porque para Deus tudo é possível."
+],
+[
+28,
+"narrador",
+"E Pedro começou a lhe dizer:"
+],
+[
+28,
+"pedro",
+"Eis que nós deixamos tudo, e te seguimos."
+],
+[
+29,
+"narrador",
+"Jesus respondeu:"
+],
+[
+29,
+"jesus",
+"Em verdade vos digo, que não há ninguém que tenha deixado casa, ou irmãos, ou irmãs, ou pai, ou mãe, ou esposa, ou filhos, ou campos, por amor de mim e do Evangelho,"
+],
+[
+30,
+"jesus",
+"que não receba cem vezes tanto, agora neste tempo, casas, e irmãos, e irmãs, e mães, e filhos, e campos, com perseguições; e a vida eterna, no tempo que virá."
+],
+[
+31,
+"jesus",
+"Porém muitos primeiros serão últimos, e últimos, primeiros."
+],
+[
+32,
+"narrador",
+"E iam pelo caminho, subindo para Jerusalém; e Jesus ia diante deles, e espantavam-se, e seguiam-no atemorizados. E voltando a tomar consigo aos doze, começou-lhes a dizer as coisas que lhe viriam a acontecer:"
+],
+[
+33,
+"jesus",
+"Eis que subimos a Jerusalém, e o Filho do homem será entregue aos chefes dos sacerdotes, e aos escribas; e o condenarão à morte, e o entregarão aos gentios."
+],
+[
+34,
+"jesus",
+"E escarnecerão dele, e o açoitarão, e cuspirão nele, e o matarão; e ao terceiro dia ressuscitará."
+],
+[
+35,
+"narrador",
+"E vieram a ele Tiago e João, filhos de Zebedeu, dizendo:"
+],
+[
+35,
+"tiago_e_joao",
+"Mestre, queríamos que nos fizesses o que pedirmos."
+],
+[
+36,
+"narrador",
+"E ele lhes disse:"
+],
+[
+36,
+"jesus",
+"O que quereis que eu vos faça?"
+],
+[
+37,
+"narrador",
+"E eles lhe disseram:"
+],
+[
+37,
+"tiago_e_joao",
+"Concede-nos que em tua glória nos sentemos, um à tua direita, e outro à tua esquerda?"
+],
+[
+38,
+"narrador",
+"Mas Jesus lhes disse:"
+],
+[
+38,
+"jesus",
+"Não sabeis o que pedis; podeis vós beber o copo que eu bebo, e ser batizados com o batismo com que eu sou batizado?"
+],
+[
+39,
+"narrador",
+"E eles lhe disseram:"
+],
+[
+39,
+"tiago_e_joao",
+"Podemos."
+],
+[
+39,
+"narrador",
+"Porém Jesus lhes disse:"
+],
+[
+39,
+"jesus",
+"Em verdade, o copo que eu bebo, bebereis; e com o batismo com que eu sou batizado, sereis batizados."
+],
+[
+40,
+"jesus",
+"Mas sentar-se à minha direita, e à minha esquerda, não é meu concedê-lo, mas sim, para aqueles a quem está preparado."
+],
+[
+41,
+"narrador",
+"E quando os dez ouviram isto, começaram a se irritar contra Tiago e João."
+],
+[
+42,
+"narrador",
+"Mas Jesus, chamando-os a si, disse-lhes:"
+],
+[
+42,
+"jesus",
+"Já sabeis que os que são vistos como governadores dos gentios, agem como senhores deles; e os grandes usam de autoridade sobre eles."
+],
+[
+43,
+"jesus",
+"Mas entre vós não será assim; antes qualquer que entre vós quiser ser grande, será vosso servidor."
+],
+[
+44,
+"jesus",
+"E qualquer que de vós quiser ser o primeiro, será servo de todos."
+],
+[
+45,
+"jesus",
+"Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua vida em resgate por muitos."
+],
+[
+46,
+"narrador",
+"E vieram a Jericó. E saindo ele, e seus discípulos, e uma grande multidão de Jericó, estava Bartimeu, um cego, filho de Timeu, sentado junto ao caminho."
+],
+[
+47,
+"narrador",
+"E ouvindo que era Jesus o nazareno, começou a clamar, e a dizer:"
+],
+[
+47,
+"bartimeu",
+"Jesus, Filho de Davi! Tem misericórdia de mim!"
+],
+[
+48,
+"narrador",
+"E muitos o repreendiam, para que se calasse; mas ele clamava ainda mais:"
+],
+[
+48,
+"bartimeu",
+"Filho de Davi! Tem misericórdia de mim!"
+],
+[
+49,
+"narrador",
+"Jesus parou, e disse que o chamassem. Então chamaram ao cego, dizendo-lhe:"
+],
+[
+49,
+"multidao",
+"Tem bom ânimo, levanta-te, ele está te chamando."
+],
+[
+50,
+"narrador",
+"Então ele lançou sua capa, levantou-se, e veio a Jesus."
+],
+[
+51,
+"narrador",
+"Jesus, lhe perguntou:"
+],
+[
+51,
+"jesus",
+"Que queres que eu te faça?"
+],
+[
+51,
+"narrador",
+"E o cego lhe disse:"
+],
+[
+51,
+"bartimeu",
+"Mestre, que eu veja."
+],
+[
+52,
+"narrador",
+"Jesus lhe disse:"
+],
+[
+52,
+"jesus",
+"Vai; a tua fé te salvou."
+],
+[
+52,
+"narrador",
+"E logo consegiu ver. Então seguiu Jesus pelo caminho."
+]
+]
+}

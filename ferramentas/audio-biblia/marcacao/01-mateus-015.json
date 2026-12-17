@@ -1,0 +1,302 @@
+{
+"livro": "Mateus",
+"cap": 15,
+"novos": {
+"mulher_cananeia": {
+"nome": "A mulher cananeia",
+"genero": "F"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Então [alguns] escribas e fariseus de Jerusalém se aproximaram de Jesus, e perguntaram:"
+],
+[
+2,
+"fariseus",
+"Por que os teus discípulos transgridem a tradição dos anciãos? Pois não lavam suas mãos quando comem pão."
+],
+[
+3,
+"narrador",
+"Porém ele lhes respondeu:"
+],
+[
+3,
+"jesus",
+"E vós, por que transgredis o mandamento de Deus por vossa tradição?"
+],
+[
+4,
+"jesus",
+"Pois Deus mandou, dizendo: Honra ao teu pai e à [tua] mãe; e quem maldisser ao pai ou à mãe seja sentenciado à morte."
+],
+[
+5,
+"jesus",
+"Mas vós dizeis: “Qualquer um que disser ao pai ou à mãe: ‘Todo o proveito que terias de mim é oferta exclusiva [para Deus] ’, não [precisa] honrar seu pai ou à sua mãe”."
+],
+[
+6,
+"jesus",
+"E [assim] invalidastes o mandamento de Deus por vossa tradição."
+],
+[
+7,
+"jesus",
+"Hipócritas! Isaías bem profetizou sobre vós, dizendo:"
+],
+[
+8,
+"jesus",
+"Este povo com sua boca se aproxima de mim, e com os lábios me honra; mas o seu coração está longe de mim."
+],
+[
+9,
+"jesus",
+"Em vão, porém, me veneram, ensinando doutrinas que são regras humanas."
+],
+[
+10,
+"narrador",
+"Assim chamou a multidão para si, e disse-lhes:"
+],
+[
+10,
+"jesus",
+"Ouvi e entendei."
+],
+[
+11,
+"jesus",
+"Não é o que entra na boca que contamina o ser humano; mas sim o que sai da boca, isso contamina o ser humano."
+],
+[
+12,
+"narrador",
+"Então os seus discípulos aproximaram-se dele, e lhe perguntaram:"
+],
+[
+12,
+"discipulos",
+"Tu sabes que os fariseus se ofenderam quando ouviram essa palavra?"
+],
+[
+13,
+"narrador",
+"Mas ele respondeu:"
+],
+[
+13,
+"jesus",
+"Toda planta que meu Pai celestial não plantou será arrancada pela raiz."
+],
+[
+14,
+"jesus",
+"Deixai-os, são guias cegos de cegos. E se o cego guiar [outro] cego, ambos cairão na cova."
+],
+[
+15,
+"narrador",
+"E Pedro lhe disse:"
+],
+[
+15,
+"pedro",
+"Explica-nos esta parábola."
+],
+[
+16,
+"narrador",
+"Porém Jesus disse:"
+],
+[
+16,
+"jesus",
+"Até vós ainda estais sem entender?"
+],
+[
+17,
+"jesus",
+"Não percebeis ainda que tudo o que entra na boca vai ao ventre, mas [depois] é lançado na privada?"
+],
+[
+18,
+"jesus",
+"Porém as coisas que saem da boca procedem do coração; e elas contaminam o ser humano."
+],
+[
+19,
+"jesus",
+"Pois do coração procedem maus pensamentos, mortes, adultérios, pecados sexuais, furtos, falsos testemunhos, blasfêmias."
+],
+[
+20,
+"jesus",
+"Estas coisas são as que contaminam o ser humano; mas comer sem lavar as mãos não contamina o ser humano."
+],
+[
+21,
+"narrador",
+"E, tendo Jesus partido dali, foi para as partes de Tiro e de Sidom."
+],
+[
+22,
+"narrador",
+"E eis que uma mulher Cananeia, que tinha saído daquela região, clamou-lhe:"
+],
+[
+22,
+"mulher_cananeia",
+"Senhor, Filho de Davi, tem misericórdia de mim! Minha filha está miseravelmente endemoninhada."
+],
+[
+23,
+"narrador",
+"Mas ele não lhe respondeu palavra. Então seus discípulos se aproximaram dele, e rogaram-lhe, dizendo:"
+],
+[
+23,
+"discipulos",
+"Manda-a embora, porque ela está gritando atrás de nós."
+],
+[
+24,
+"narrador",
+"E ele respondeu:"
+],
+[
+24,
+"jesus",
+"Não fui enviado para ninguém além das ovelhas perdidas da casa de Israel."
+],
+[
+25,
+"narrador",
+"Então ela veio e se prostrou diante dele, dizendo:"
+],
+[
+25,
+"mulher_cananeia",
+"Senhor, socorre-me."
+],
+[
+26,
+"narrador",
+"Mas ele respondeu:"
+],
+[
+26,
+"jesus",
+"Não é bom tomar o pão dos filhos e lançá-lo aos cachorrinhos."
+],
+[
+27,
+"narrador",
+"Ela, porém, disse:"
+],
+[
+27,
+"mulher_cananeia",
+"Sim, Senhor. Porém os cachorrinhos também comem, das migalhas que caem da mesa dos seus senhores."
+],
+[
+28,
+"narrador",
+"Então Jesus lhe respondeu:"
+],
+[
+28,
+"jesus",
+"Ó mulher, grande [é] a tua fé. A ti seja feito como tu queres."
+],
+[
+28,
+"narrador",
+"E desde aquela hora sua filha ficou curada."
+],
+[
+29,
+"narrador",
+"E tendo Jesus partido dali, veio ao mar da Galileia. Ele subiu a um monte, e ali se sentou."
+],
+[
+30,
+"narrador",
+"E vieram a ele muitas multidões, que tinham consigo mancos, cegos, mudos, aleijados, e muitos outros; e os lançaram aos pés de Jesus, e ele os curou."
+],
+[
+31,
+"narrador",
+"Desta maneira, as multidões se maravilhavam quando viam os mudos falarem, os aleijados ficarem sãos, os mancos andarem, e os cegos verem; então glorificaram ao Deus de Israel."
+],
+[
+32,
+"narrador",
+"Jesus chamou a si os seus discípulos, e disse:"
+],
+[
+32,
+"jesus",
+"Estou compadecido com a multidão, porque já há três dias que estão comigo, e não têm o que comer. E não quero os deixar ir em jejum, para que não desmaiem no caminho."
+],
+[
+33,
+"narrador",
+"E os seus discípulos lhe responderam:"
+],
+[
+33,
+"discipulos",
+"De onde conseguiremos tantos pães no deserto, para saciar tão grande multidão?"
+],
+[
+34,
+"narrador",
+"Jesus lhes perguntou:"
+],
+[
+34,
+"jesus",
+"Quantos pães tendes?"
+],
+[
+34,
+"narrador",
+"E eles disseram:"
+],
+[
+34,
+"discipulos",
+"Sete; e uns poucos peixinhos."
+],
+[
+35,
+"narrador",
+"Então mandou as multidões que se sentassem pelo chão."
+],
+[
+36,
+"narrador",
+"Tomou os sete pães e os peixes, deu graças e os partiu. Em seguida, ele os deu aos seus discípulos, e os discípulos à multidão."
+],
+[
+37,
+"narrador",
+"E todos comeram e se saciaram; e levantaram dos pedaços que sobraram sete cestos cheios."
+],
+[
+38,
+"narrador",
+"E foram os que comeram quatro mil homens, sem contar as mulheres e as crianças."
+],
+[
+39,
+"narrador",
+"Depois de despedir as multidões, [Jesus] entrou em um barco, e veio à região de Magdala."
+]
+]
+}

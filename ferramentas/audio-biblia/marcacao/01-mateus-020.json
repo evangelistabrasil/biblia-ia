@@ -1,0 +1,250 @@
+{
+"livro": "Mateus",
+"cap": 20,
+"novos": {
+"mae_filhos_zebedeu": {
+"nome": "A mãe dos filhos de Zebedeu",
+"genero": "F"
+},
+"filhos_zebedeu": {
+"nome": "Os filhos de Zebedeu (Tiago e João)",
+"genero": "M"
+},
+"dois_cegos": {
+"nome": "Os dois cegos",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"jesus",
+"Pois o reino dos céus é semelhante a um homem, dono de propriedade, que saiu de madrugada para empregar trabalhadores para a sua vinha."
+],
+[
+2,
+"jesus",
+"Ele entrou em acordo com os trabalhadores por um denário ao dia, e os mandou à sua vinha."
+],
+[
+3,
+"jesus",
+"E quando saiu perto da hora terceira, viu outros que estavam desocupados na praça."
+],
+[
+4,
+"jesus",
+"Então disse-lhes: “Ide vós também à vinha, e vos darei o que for justo”. E eles foram."
+],
+[
+5,
+"jesus",
+"Saindo novamente perto da hora sexta e nona, fez o mesmo."
+],
+[
+6,
+"jesus",
+"E quando saiu perto da décima primeira hora, achou outros que estavam desocupados, e lhes perguntou: “Por que estais aqui o dia todo desocupados?”"
+],
+[
+7,
+"jesus",
+"Eles lhe disseram: “Porque ninguém nos empregou”. Ele lhes respondeu: “Ide vós também à vinha, e recebereis o que for justo”."
+],
+[
+8,
+"jesus",
+"E chegando o anoitecer, o senhor da vinha disse ao seu mordomo: “Chama aos trabalhadores, e paga-lhes o salário, começando dos últimos, até os primeiros”."
+],
+[
+9,
+"jesus",
+"Então vieram os de cerca da hora décima primeira, e receberam um denário cada um."
+],
+[
+10,
+"jesus",
+"Quando os primeiros vieram, pensavam que receberiam mais; porém eles também receberam um denário cada um."
+],
+[
+11,
+"jesus",
+"Assim, ao receberem, murmuraram contra o chefe de casa,"
+],
+[
+12,
+"jesus",
+"dizendo: “Estes últimos trabalharam uma única hora, e tu os igualaste conosco, que suportamos a carga e o calor do dia”."
+],
+[
+13,
+"jesus",
+"Ele, porém, respondeu a um deles: “Amigo, nada de errado estou fazendo contigo. Não concordaste tu comigo por um denário?"
+],
+[
+14,
+"jesus",
+"Toma o que é teu, e vai embora; e quero dar a este último tanto quanto a ti."
+],
+[
+15,
+"jesus",
+"Acaso não me é lícito fazer do que é meu o que eu quiser? Ou o teu olho é mau, porque eu sou bom?”"
+],
+[
+16,
+"jesus",
+"Assim os últimos serão primeiros; e os primeiros, últimos; pois muitos são chamados, mas poucos escolhidos."
+],
+[
+17,
+"narrador",
+"E enquanto Jesus subia a Jerusalém, tomou consigo os doze discípulos à parte no caminho, e lhes disse:"
+],
+[
+18,
+"jesus",
+"Eis que estamos subindo a Jerusalém, e o Filho do homem será entregue aos chefes dos sacerdotes e aos escribas, e o condenarão à morte."
+],
+[
+19,
+"jesus",
+"E o entregarão aos gentios, para que dele escarneçam, e o açoitem, e crucifiquem; mas ao terceiro dia ressuscitará."
+],
+[
+20,
+"narrador",
+"Então se aproximou dele a mãe dos filhos de Zebedeu, com os seus filhos. Ela o adorou para lhe pedir algo."
+],
+[
+21,
+"narrador",
+"E ele lhe perguntou:"
+],
+[
+21,
+"jesus",
+"O que queres?"
+],
+[
+21,
+"narrador",
+"Ela lhe disse:"
+],
+[
+21,
+"mae_filhos_zebedeu",
+"Dá ordem para que estes meus dois filhos se sentem, um à tua direita e outro à tua esquerda, no teu Reino."
+],
+[
+22,
+"narrador",
+"Porém Jesus respondeu:"
+],
+[
+22,
+"jesus",
+"Não sabeis o que pedis. Podeis vós beber o cálice que eu beberei, e ser batizados com o batismo com que eu sou batizado?"
+],
+[
+22,
+"narrador",
+"Eles lhe disseram:"
+],
+[
+22,
+"filhos_zebedeu",
+"Podemos."
+],
+[
+23,
+"narrador",
+"E ele lhes disse:"
+],
+[
+23,
+"jesus",
+"De fato meu cálice bebereis, e com o batismo com que eu sou batizado sereis batizados; mas sentar-se à minha direita, e à minha esquerda, não me cabe concedê-lo, mas [será] para os que por meu Pai está preparado."
+],
+[
+24,
+"narrador",
+"E quando os dez ouviram [isso] ,indignaram-se contra os dois irmãos."
+],
+[
+25,
+"narrador",
+"Então Jesus os chamou a si, e disse:"
+],
+[
+25,
+"jesus",
+"Vós bem sabeis que os chefes dos gentios os dominam, e os grandes usam de autoridade sobre eles."
+],
+[
+26,
+"jesus",
+"Mas não será assim entre vós. Ao contrário, quem quiser se tornar grande entre vós seja o vosso assistente;"
+],
+[
+27,
+"jesus",
+"e quem quiser ser o primeiro entre vós seja o vosso servo;"
+],
+[
+28,
+"jesus",
+"assim como o Filho do homem não veio para ser servido, mas sim para servir, e para dar a sua vida em resgate por muitos."
+],
+[
+29,
+"narrador",
+"Quando eles saíram de Jericó, uma grande multidão o seguiu."
+],
+[
+30,
+"narrador",
+"E eis que dois cegos assentados junto ao caminho, ao ouvirem que Jesus passava, clamaram:"
+],
+[
+30,
+"dois_cegos",
+"Senhor, Filho de Davi, tem misericórdia de nós!"
+],
+[
+31,
+"narrador",
+"E a multidão os repreendia, para que se calassem, mas eles clamavam ainda mais:"
+],
+[
+31,
+"dois_cegos",
+"Senhor, Filho de Davi, tem misericórdia de nós!"
+],
+[
+32,
+"narrador",
+"Então Jesus parou, chamou-os, e perguntou:"
+],
+[
+32,
+"jesus",
+"Que quereis que eu vos faça?"
+],
+[
+33,
+"narrador",
+"Eles lhe responderam:"
+],
+[
+33,
+"dois_cegos",
+"Senhor, que nossos olhos sejam abertos."
+],
+[
+34,
+"narrador",
+"E Jesus, compadecido deles, tocou-lhes os olhos. E logo os olhos deles enxergaram, e o seguiram."
+]
+]
+}

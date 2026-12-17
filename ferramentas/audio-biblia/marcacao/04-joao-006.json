@@ -1,0 +1,500 @@
+{
+"livro": "João",
+"cap": 6,
+"novos": {
+"filipe": {
+"nome": "Filipe",
+"genero": "M"
+},
+"andre": {
+"nome": "André",
+"genero": "M"
+},
+"judeus": {
+"nome": "Os judeus",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Depois disto Jesus partiu para a outro lado do mar da Galileia, que é o de Tibérias."
+],
+[
+2,
+"narrador",
+"E uma grande multidão o seguia, porque viam seus sinais que ele fazia nos enfermos."
+],
+[
+3,
+"narrador",
+"E subiu Jesus ao monte, e sentou-se ali com seus discípulos."
+],
+[
+4,
+"narrador",
+"E já a Páscoa, a festa dos judeus, estava perto."
+],
+[
+5,
+"narrador",
+"Levantando pois Jesus os olhos, e vendo que uma grande multidão vinha a ele, disse a Filipe:"
+],
+[
+5,
+"jesus",
+"De onde comparemos pães, para que estes comam?"
+],
+[
+6,
+"narrador",
+"(Mas ele disse isto para o testar; pois ele bem sabia o que havia de fazer.)"
+],
+[
+7,
+"narrador",
+"Respondeu-lhe Filipe:"
+],
+[
+7,
+"filipe",
+"Duzentos dinheiros de pão não lhes bastarão, para que cada um deles tome um pouco."
+],
+[
+8,
+"narrador",
+"Disse-lhe um de seus discípulos, André, o irmão de Simão Pedro:"
+],
+[
+9,
+"andre",
+"Um menino está aqui que tem cinco pães de cevada e dois peixinhos; mas que é isto entre tantos?"
+],
+[
+10,
+"narrador",
+"E disse Jesus:"
+],
+[
+10,
+"jesus",
+"Fazei sentar as pessoas;"
+],
+[
+10,
+"narrador",
+"e havia muita erva naquele lugar. Sentaram-se, pois, os homens, em número de cinco mil."
+],
+[
+11,
+"narrador",
+"E tomou Jesus os pães, e havendo dado graças, repartiu-os aos discípulos, e os discípulos aos que estavam sentados, semelhantemente também dos peixes, quanto queriam."
+],
+[
+12,
+"narrador",
+"E quando já estiveram fartos, disse ele a seus discípulos:"
+],
+[
+12,
+"jesus",
+"Recolhei os pedaços que sobraram, para que nada se perca."
+],
+[
+13,
+"narrador",
+"Então eles os recolheram, e encheram doze cestos de pedaços dos cinco pães de cevada, que sobraram aos que tinham comido."
+],
+[
+14,
+"narrador",
+"Vendo, pois, aquelas pessoas o sinal que Jesus fizera, disseram:"
+],
+[
+14,
+"multidao",
+"Este é verdadeiramente o Profeta que havia de vir ao mundo!"
+],
+[
+15,
+"narrador",
+"Sabendo pois Jesus que viriam, e o tomariam, para fazê-lo rei, voltou a se retirar sozinho ao monte."
+],
+[
+16,
+"narrador",
+"E quando veio o entardecer, seus discípulos desceram para o mar."
+],
+[
+17,
+"narrador",
+"E entrando no barco, vieram do outro lado do mar para Cafarnaum. E era já escuro, e Jesus [ainda] não tinha vindo a eles."
+],
+[
+18,
+"narrador",
+"E o mar se levantou, porque um grande vento soprava."
+],
+[
+19,
+"narrador",
+"E havendo já navegado quase vinte e cinco, ou trinta estádios, viram a Jesus andando sobre o mar, e se aproximando do barco; e temeram."
+],
+[
+20,
+"narrador",
+"Mas ele lhes disse:"
+],
+[
+20,
+"jesus",
+"Sou eu, não temais."
+],
+[
+21,
+"narrador",
+"Eles, então, o receberam com agrado no barco; e logo o barco chegou à terra para onde iam."
+],
+[
+22,
+"narrador",
+"O dia seguinte, vendo a multidão, que estava do outro lado do mar, que não havia ali mais que um barquinho, em que seus discípulos entraram; e que Jesus não entrara com seus discípulos naquele barquinho, mas [que] seus discípulos sós se haviam ido;"
+],
+[
+23,
+"narrador",
+"(Porém outros barquinhos vieram de Tibérias, perto do lugar onde comeram o pão, havendo o Senhor dado graças.)"
+],
+[
+24,
+"narrador",
+"Vendo pois a multidão que Jesus não estava ali, nem seus discípulos, entraram eles também nos barcos, e vieram a Cafarnaum em busca de Jesus."
+],
+[
+25,
+"narrador",
+"E achando-o do outro lado do mar, disseram:"
+],
+[
+25,
+"multidao",
+"Rabi, quando chegaste aqui?"
+],
+[
+26,
+"narrador",
+"Respondeu-lhes Jesus, e disse:"
+],
+[
+26,
+"jesus",
+"Em verdade, em verdade vos digo, que me buscais, não pelos sinais que vistes, mas pelo pão que comestes, e vos fartastes."
+],
+[
+27,
+"jesus",
+"Trabalhai não [pela] comida que perece, mas sim [pela] comida que permanece para vida eterna, a qual o Filho do homem vos dará; porque Deus Pai a este selou."
+],
+[
+28,
+"narrador",
+"Disseram-lhe pois:"
+],
+[
+28,
+"multidao",
+"Que faremos para trabalhar as obras de Deus?"
+],
+[
+29,
+"narrador",
+"Respondeu Jesus, e disse-lhes:"
+],
+[
+29,
+"jesus",
+"Esta é a obra de Deus: que creiais naquele que ele enviou."
+],
+[
+30,
+"narrador",
+"Disseram-lhe pois:"
+],
+[
+30,
+"multidao",
+"Que sinal, pois, fazes tu para que o vejamos, e em ti creiamos? O que tu operas?"
+],
+[
+31,
+"multidao",
+"Nossos pais comeram o maná no deserto, como está escrito: Pão do céu ele lhes deu para comer."
+],
+[
+32,
+"narrador",
+"Então Jesus lhes disse:"
+],
+[
+32,
+"jesus",
+"Em verdade, em verdade vos digo, que Moisés não vos deu o pão do céu; mas meu Pai vos dá o verdadeiro pão do céu."
+],
+[
+33,
+"jesus",
+"Porque o pão de Deus é aquele que desce do céu e dá vida ao mundo."
+],
+[
+34,
+"narrador",
+"Disseram-lhe pois:"
+],
+[
+34,
+"multidao",
+"Senhor, dá-nos sempre [d] este pão."
+],
+[
+35,
+"narrador",
+"E Jesus lhes disse:"
+],
+[
+35,
+"jesus",
+"Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede."
+],
+[
+36,
+"jesus",
+"Mas já tenho vos dito que também me vistes, e não credes."
+],
+[
+37,
+"jesus",
+"Tudo o que o Pai me dá virá a mim; e ao que vem a mim, em maneira nenhuma o lançarei fora."
+],
+[
+38,
+"jesus",
+"Porque eu desci do céu, não para fazer minha vontade, mas sim a vontade daquele que me enviou;"
+],
+[
+39,
+"jesus",
+"E esta é a vontade do Pai, que me enviou: que de tudo quanto me deu, nada perca, mas que eu o ressuscite no último dia."
+],
+[
+40,
+"jesus",
+"E esta é a vontade daquele que me enviou, que todo aquele que vê ao Filho, e nele crê, tenha a vida eterna; e eu o ressuscitarei no último dia."
+],
+[
+41,
+"narrador",
+"Então os judeus murmuravam dele, porque ele tinha dito: Eu sou o pão que desceu do céu."
+],
+[
+42,
+"narrador",
+"E diziam:"
+],
+[
+42,
+"judeus",
+"Não é este Jesus o filho de José, cujos pai e mãe nós conhecemos? Como, pois, ele diz: Desci do céu?"
+],
+[
+43,
+"narrador",
+"Respondeu, então, Jesus, e disse-lhes:"
+],
+[
+43,
+"jesus",
+"Não murmureis entre vós."
+],
+[
+44,
+"jesus",
+"Ninguém pode vir a mim se o Pai que me enviou não o trouxer; e eu o ressuscitarei no último dia."
+],
+[
+45,
+"jesus",
+"Escrito está nos profetas: E todos serão ensinados por Deus. Portanto todo aquele que do Pai ouviu e aprendeu, esse vem a mim."
+],
+[
+46,
+"jesus",
+"Não que alguém tenha visto ao Pai, a não ser aquele que é de Deus; este tem visto ao Pai."
+],
+[
+47,
+"jesus",
+"Em verdade, em verdade vos digo, que aquele que crê em mim tem vida eterna."
+],
+[
+48,
+"jesus",
+"Eu sou o pão da vida."
+],
+[
+49,
+"jesus",
+"Vossos pais comeram o maná no deserto, e morreram."
+],
+[
+50,
+"jesus",
+"Este é o pão que desceu do céu, para que o ser humano coma dele e não morra."
+],
+[
+51,
+"jesus",
+"Eu sou o pão vivo, que desceu do céu; se alguém comer deste pão, para sempre viverá. E o pão que eu darei é minha carne, a qual darei pela vida do mundo."
+],
+[
+52,
+"narrador",
+"Discutiam, pois, os Judeus entre si, dizendo:"
+],
+[
+52,
+"judeus",
+"Como este pode nos dar [sua] carne para comer?"
+],
+[
+53,
+"narrador",
+"Jesus, então, lhes disse:"
+],
+[
+53,
+"jesus",
+"Em verdade, em verdade vos digo, que se não comerdes a carne do Filho do homem e beberdes seu sangue, não tereis vida em vós mesmos."
+],
+[
+54,
+"jesus",
+"Quem come minha carne e bebe meu sangue tem vida eterna, e eu o ressuscitarei no último dia."
+],
+[
+55,
+"jesus",
+"Porque minha carne verdadeiramente é comida; e meu sangue verdadeiramente é bebida."
+],
+[
+56,
+"jesus",
+"Quem come minha carne e bebe meu sangue, em mim permanece, e eu nele."
+],
+[
+57,
+"jesus",
+"Como o Pai vivo me enviou, e eu vivo pelo Pai, assim quem come a mim também por mim viverá."
+],
+[
+58,
+"jesus",
+"Este é o pão que desceu do céu. Não como vossos pais, que comeram o maná e morreram; quem comer este pão viverá para sempre."
+],
+[
+59,
+"narrador",
+"Estas coisas ele disse na sinagoga, ensinando em Cafarnaum."
+],
+[
+60,
+"narrador",
+"Muitos pois de seus discípulos, ao ouvirem [isto] , disseram:"
+],
+[
+60,
+"discipulos",
+"Dura é esta palavra; quem a pode ouvir?"
+],
+[
+61,
+"narrador",
+"Sabendo, pois, Jesus em si mesmo, que seus discípulos murmuravam disso, disse-lhes:"
+],
+[
+61,
+"jesus",
+"Isto vos ofende?"
+],
+[
+62,
+"jesus",
+"[Que seria] pois, se vísseis ao Filho do homem subir aonde estava primeiro?"
+],
+[
+63,
+"jesus",
+"O Espírito é o que vivifica, a carne para nada aproveita; as palavras que eu vos digo são espírito e são vida."
+],
+[
+64,
+"jesus",
+"Mas há alguns de vós que não creem.Porque Jesus já sabia desde o princípio quem eram os que não criam, e quem era o que o entregaria."
+],
+[
+65,
+"narrador",
+"E dizia:"
+],
+[
+65,
+"jesus",
+"Por isso tenho vos dito que ninguém pode vir a mim, se não lhe for concedido por meu Pai."
+],
+[
+66,
+"narrador",
+"Desde então muitos de seus discípulos voltaram atrás, e já não andavam com ele."
+],
+[
+67,
+"narrador",
+"Disse, então, Jesus aos doze:"
+],
+[
+67,
+"jesus",
+"Por acaso também vós quereis ir?"
+],
+[
+68,
+"narrador",
+"Respondeu-lhe pois Simão Pedro:"
+],
+[
+68,
+"pedro",
+"Senhor, a quem iremos? Tu tens as palavras da vida eterna;"
+],
+[
+69,
+"pedro",
+"E nós cremos e conhecemos que tu és o Cristo, o Filho do Deus vivo."
+],
+[
+70,
+"narrador",
+"Jesus lhes respondeu:"
+],
+[
+70,
+"jesus",
+"Por acaso não [fui] eu que vos escolhi, os doze? Porém um de vós é um diabo."
+],
+[
+71,
+"narrador",
+"E ele dizia [isto] de Judas de Simão Iscariotes; porque ele o entregaria, o qual era um dos doze."
+]
+]
+}

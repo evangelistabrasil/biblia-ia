@@ -1,0 +1,321 @@
+{
+"livro": "Lucas",
+"cap": 18,
+"novos": {
+"lider": {
+"nome": "O líder rico",
+"genero": "M"
+},
+"cego": {
+"nome": "O cego de Jericó",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E [Jesus] lhes disse também uma parábola [sobre] o dever de sempre orar, e nunca se cansar."
+],
+[
+2,
+"narrador",
+"Dizendo:"
+],
+[
+2,
+"jesus",
+"Havia um certo juiz em uma cidade, que não temia a Deus, nem respeitava pessoa alguma."
+],
+[
+3,
+"jesus",
+"Havia também naquela mesma cidade uma certa viúva, e vinha até ele, dizendo: Faze-me justiça com meu adversário."
+],
+[
+4,
+"jesus",
+"E por um [certo] tempo ele não quis; mas depois disto, disse para si: Ainda que eu não tema a Deus, nem respeite pessoa alguma,"
+],
+[
+5,
+"jesus",
+"Porém, porque esta viúva me incomoda, eu lhe farei justiça, para que ela pare de vir me chatear."
+],
+[
+6,
+"narrador",
+"E disse o Senhor:"
+],
+[
+6,
+"jesus",
+"Ouvi o que diz o juiz injusto."
+],
+[
+7,
+"jesus",
+"E Deus não fará justiça para seus escolhidos, que clamam a ele de dia e de noite? Demorará com eles?"
+],
+[
+8,
+"jesus",
+"Digo-vos que depressa lhes fará justiça. Porém, quando o Filho do homem vier, por acaso ele achará fé na terra?"
+],
+[
+9,
+"narrador",
+"E disse também a uns, que tinham confiança de si mesmos que eram justos, e desprezavam aos outros, esta parábola:"
+],
+[
+10,
+"jesus",
+"Dois homens subiram ao Templo para orar, um fariseu, e o outro publicano."
+],
+[
+11,
+"jesus",
+"O fariseu, estando de pé, orava consigo desta maneira: Ó Deus, eu te agradeço, porque não sou como os outros homens, ladrões, injustos e adúlteros; nem [sou] como este publicano."
+],
+[
+12,
+"jesus",
+"Jejuo duas vezes por semana, [e] dou dízimo de tudo quanto possuo."
+],
+[
+13,
+"jesus",
+"E o publicano, estando em pé de longe, nem mesmo queria levantar os olhos ao céu, mas batia em seu peito, dizendo: Ó Deus, tem misericórdia de mim, [que sou] pecador."
+],
+[
+14,
+"jesus",
+"Digo-vos que este desceu mais justificado à sua casa do que aquele outro; porque qualquer que a si mesmo se exalta, será humilhado; e qualquer que a si mesmo se humilha, será exaltado."
+],
+[
+15,
+"narrador",
+"E traziam-lhe também crianças pequenas, para que as tocasse; e os discípulos, vendo, os repreendiam."
+],
+[
+16,
+"narrador",
+"Mas Jesus, chamando-lhes para si, disse:"
+],
+[
+16,
+"jesus",
+"Deixai as crianças virem a mim, e não as impeçais; porque das tais é o Reino de Deus."
+],
+[
+17,
+"jesus",
+"Em verdade vos digo, que qualquer que não receber o Reino de Deus como criança, não entrará nele."
+],
+[
+18,
+"narrador",
+"E um certo líder lhe perguntou, dizendo:"
+],
+[
+18,
+"lider",
+"Bom mestre, o que tenho que fazer para herdar a vida eterna?"
+],
+[
+19,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+19,
+"jesus",
+"Por que me chamas de bom? Ninguém [é] bom, a não ser um: Deus."
+],
+[
+20,
+"jesus",
+"Tu sabes os mandamentos: não adulterarás, não matarás, não furtarás, não darás falso testemunho, honra a teu pai e a tua mãe."
+],
+[
+21,
+"narrador",
+"E ele disse:"
+],
+[
+21,
+"lider",
+"Todas estas coisas tenho guardado desde minha juventude."
+],
+[
+22,
+"narrador",
+"Porém Jesus, ouvindo isto, disse-lhe:"
+],
+[
+22,
+"jesus",
+"Ainda uma coisa te falta: vende tudo quanto tens, e reparte-o entre os pobres, e terás um tesouro no céu; e vem, segue-me."
+],
+[
+23,
+"narrador",
+"Mas ele, ouvindo isto, ficou muito triste, porque era muito rico."
+],
+[
+24,
+"narrador",
+"E vendo Jesus que ele tinha ficado muito triste, disse:"
+],
+[
+24,
+"jesus",
+"Como é difícil os que têm [muitos] bens entrarem no Reino de Deus!"
+],
+[
+25,
+"jesus",
+"Porque é mais fácil um camelo entrar pelo olho de uma agulha do que um rico entrar no Reino de Deus."
+],
+[
+26,
+"narrador",
+"E os que ouviram [isto] ,disseram:"
+],
+[
+26,
+"multidao",
+"Quem então pode se salvar?"
+],
+[
+27,
+"narrador",
+"E ele disse:"
+],
+[
+27,
+"jesus",
+"As coisas que são impossíveis para os seres humanos são possíveis para Deus."
+],
+[
+28,
+"narrador",
+"E Pedro disse:"
+],
+[
+28,
+"pedro",
+"Eis que deixamos tudo, e temos te seguido."
+],
+[
+29,
+"narrador",
+"E ele lhes disse:"
+],
+[
+29,
+"jesus",
+"Em verdade vos digo, que há ninguém que, tenha deixado casa, ou pais, ou irmãos, ou mulher, ou filhos,"
+],
+[
+30,
+"jesus",
+"Que não venha a receber de volta muito mais nestes tempos, e nos tempos vindouros [receba] a vida eterna."
+],
+[
+31,
+"narrador",
+"E tomando consigo aos doze, disse-lhes:"
+],
+[
+31,
+"jesus",
+"Eis que estamos subindo a Jerusalém, e se cumprirá no Filho do homem tudo o que [está] escrito pelos profetas."
+],
+[
+32,
+"jesus",
+"Porque ele será entregue aos gentios, e escarnecido, injuriado e cuspido."
+],
+[
+33,
+"jesus",
+"E [depois de] açoitá-lo, o matarão; e ao terceiro dia ressuscitará."
+],
+[
+34,
+"narrador",
+"E eles nada entendiam destas coisas; e esta palavra lhes era oculta; e não entendiam o que estava sendo lhes dito."
+],
+[
+35,
+"narrador",
+"E aconteceu que ele, chegando perto de Jericó, estava um cego sentado junto ao caminho, mendigando."
+],
+[
+36,
+"narrador",
+"E este, ouvindo a multidão passar, perguntou:"
+],
+[
+36,
+"cego",
+"O que era aquilo?"
+],
+[
+37,
+"narrador",
+"E disseram-lhe que Jesus Nazareno estava passando."
+],
+[
+38,
+"narrador",
+"Então clamou, dizendo:"
+],
+[
+38,
+"cego",
+"Jesus, Filho de Davi, tem misericórdia de mim!"
+],
+[
+39,
+"narrador",
+"E os que estavam mais a frente o repreendiam, para que calasse; porém ele clamava ainda mais:"
+],
+[
+39,
+"cego",
+"Filho de Davi, tem misericórdia de mim!"
+],
+[
+40,
+"narrador",
+"Então Jesus, parando, mandou que o trouxessem para si; e chegando ele, perguntou-lhe,"
+],
+[
+41,
+"narrador",
+"Dizendo: Que queres que eu te faça?E ele disse:"
+],
+[
+41,
+"cego",
+"Senhor, que eu veja."
+],
+[
+42,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+42,
+"jesus",
+"Vê, tua fé te salvou."
+],
+[
+43,
+"narrador",
+"E logo ele viu, e o seguia, glorificando a Deus. E o todo o povo, vendo [isto] , dava louvores a Deus."
+]
+]
+}

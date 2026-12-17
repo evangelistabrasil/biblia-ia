@@ -1,0 +1,296 @@
+{
+"livro": "João",
+"cap": 5,
+"novos": {
+"homem_enfermo": {
+"nome": "O homem enfermo (curado)",
+"genero": "M"
+},
+"judeus": {
+"nome": "Os judeus",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Depois disto houve uma festa dos judeus, e subiu Jesus para Jerusalém."
+],
+[
+2,
+"narrador",
+"E há em Jerusalém à [porta] das ovelhas um tanque, que em hebraico se chama Betesda, que tem cinco entradas cobertas."
+],
+[
+3,
+"narrador",
+"Nestes jazia grande multidão de enfermos, cegos, mancos, [e de corpo] ressecado, aguardando o movimento da água."
+],
+[
+4,
+"narrador",
+"Porque um anjo descia de vez em quando ao tanque, e agitava a água; e o primeiro que descia nele, depois do movimento da água, sarava de qualquer enfermidade que tivesse."
+],
+[
+5,
+"narrador",
+"E estava ali um certo homem, que havia trinta e oito anos que estava enfermo."
+],
+[
+6,
+"narrador",
+"Vendo Jesus a este deitado, e sabendo, que já havia muito tempo que [ali] jazia, disse-lhe:"
+],
+[
+6,
+"jesus",
+"Queres sarar?"
+],
+[
+7,
+"narrador",
+"Respondeu-lhe o enfermo:"
+],
+[
+7,
+"homem_enfermo",
+"Senhor, não tenho homem algum para que, quando a água se agita, me ponha no tanque; e enquanto eu venho, outro desce antes de mim."
+],
+[
+8,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+8,
+"jesus",
+"Levanta-te, toma teu leito, e anda."
+],
+[
+9,
+"narrador",
+"E logo aquele homem sarou; e tomou seu leito, e andou. E era Sábado aquele dia."
+],
+[
+10,
+"narrador",
+"Disseram pois os judeus para aquele que fora curado:"
+],
+[
+10,
+"judeus",
+"É Sábado, não te é lícito levar o leito."
+],
+[
+11,
+"narrador",
+"Respondeu-lhes ele:"
+],
+[
+11,
+"homem_enfermo",
+"Aquele que me curou, esse me disse: Toma teu leito, e anda."
+],
+[
+12,
+"narrador",
+"Perguntaram-lhe pois:"
+],
+[
+12,
+"judeus",
+"Quem é o homem que te disse: Toma teu leito e anda?"
+],
+[
+13,
+"narrador",
+"E o que fora curado, não sabia quem [o] era, porque Jesus se havia retirado, porque naquele lugar havia uma [grande] multidão."
+],
+[
+14,
+"narrador",
+"Depois Jesus achou-o no Templo, e disse-lhe:"
+],
+[
+14,
+"jesus",
+"Eis que já estás são; não peques mais, para que não te suceda alguma coisa pior."
+],
+[
+15,
+"narrador",
+"Aquele homem foi anunciar aos judeus que Jesus era o que o curara."
+],
+[
+16,
+"narrador",
+"E por isso os judeus perseguiam Jesus e procuravam matá-lo, porque ele fazia estas coisas no sábado."
+],
+[
+17,
+"narrador",
+"E Jesus lhes respondeu:"
+],
+[
+17,
+"jesus",
+"Meu Pai até agora trabalha, e eu [também] trabalho."
+],
+[
+18,
+"narrador",
+"Por isto ainda mais procuravam os Judeus matá-lo, porque não só quebrava o sábado, mas também dizia que Deus era seu próprio Pai, fazendo-se igual a Deus."
+],
+[
+19,
+"narrador",
+"Respondeu pois Jesus, e disse-lhes:"
+],
+[
+19,
+"jesus",
+"Em verdade, em verdade vos digo, que não pode o Filho fazer coisa alguma de si mesmo, a não ser aquilo que ele veja o Pai fazer; porque todas as coisas que ele faz, semelhantemente o Filho também as faz."
+],
+[
+20,
+"jesus",
+"Porque o Pai ama ao Filho, e todas as coisas que faz lhe mostra; e maiores obras que estas lhe mostrará, para que vós vos maravilheis."
+],
+[
+21,
+"jesus",
+"Porque como o Pai aos mortos ressuscita e vivifica, assim também o Filho aos que quer vivifica."
+],
+[
+22,
+"jesus",
+"Porque também o Pai a ninguém julga, mas todo o juízo deu ao Filho,"
+],
+[
+23,
+"jesus",
+"Para que todos honrem ao Filho, como honram ao Pai. Quem não honra ao Filho, não honra ao Pai que o enviou."
+],
+[
+24,
+"jesus",
+"Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a vida."
+],
+[
+25,
+"jesus",
+"Em verdade, em verdade vos digo, que a hora vem, e agora é, quando os mortos ouvirão a voz do Filho de Deus, e aos que ao ouvirem, viverão."
+],
+[
+26,
+"jesus",
+"Porque como o Pai tem vida em si mesmo, assim deu também ao Filho que tivesse vida em si mesmo."
+],
+[
+27,
+"jesus",
+"E deu-lhe poder, para fazer juízo, porque é o Filho do homem."
+],
+[
+28,
+"jesus",
+"Não vos maravilheis disto; porque a hora vem, em que todos os que estão nos sepulcros ouvirão sua voz."
+],
+[
+29,
+"jesus",
+"E sairão os que fizeram bem, para a ressurreição de vida; e os que fizeram mal, à ressurreição de condenação."
+],
+[
+30,
+"jesus",
+"Não posso eu de mim mesmo fazer alguma coisa. Como ouço, [assim] julgo; e meu juízo é justo; porque não busco minha vontade, mas a vontade do Pai que me enviou."
+],
+[
+31,
+"jesus",
+"Se eu testemunho de mim mesmo, meu testemunho não é verdadeiro."
+],
+[
+32,
+"jesus",
+"Outro há que testemunha de mim, e sei que o testemunho, que testemunha de mim, é verdadeiro."
+],
+[
+33,
+"jesus",
+"Vós enviastes [mensageiros] a João, e ele deu testemunho à verdade."
+],
+[
+34,
+"jesus",
+"Porém eu não recebo testemunho humano; mas digo isto para que sejais salvos."
+],
+[
+35,
+"jesus",
+"Ele era uma lâmpada ardente e brilhante; e vós quisestes por um pouco de tempo alegrar em sua luz."
+],
+[
+36,
+"jesus",
+"Mas eu tenho maior testemunho que [o] de João; porque as obras que o Pai me deu que cumprisse, as mesmas obras que eu faço, testemunham de mim que o Pai me enviou."
+],
+[
+37,
+"jesus",
+"E o Pai que me enviou, ele mesmo testemunhou de mim. Nunca ouvistes sua voz, nem vistes sua aparência."
+],
+[
+38,
+"jesus",
+"E não tendes sua palavra permanecendo em vós; porque ao que ele enviou, a esse vós não credes."
+],
+[
+39,
+"jesus",
+"Investigai as Escrituras; porque vós pensais que nelas tendes a vida eterna, e elas são as que de mim testemunham."
+],
+[
+40,
+"jesus",
+"E não quereis vir a mim, para que tenhais vida."
+],
+[
+41,
+"jesus",
+"Não recebo honra humana."
+],
+[
+42,
+"jesus",
+"Mas eu bem vos conheço que não tendes o amor de Deus em vós mesmos."
+],
+[
+43,
+"jesus",
+"Eu vim em nome de meu Pai, e vós não me aceitais; se outro vier em seu próprio nome, a esse aceitareis."
+],
+[
+44,
+"jesus",
+"Como podeis vós crer, [se] tomais honra uns dos outros, e não buscais a honra que [vem] somente de Deus?"
+],
+[
+45,
+"jesus",
+"Não penseis que eu vos tenha de acusar para com o Pai; o que vos acusa é Moisés, em quem vós esperais."
+],
+[
+46,
+"jesus",
+"Porque se vós crêsseis em Moisés, [também] a mim me creríeis; porque de mim ele escreveu."
+],
+[
+47,
+"jesus",
+"Mas se não credes em seus escritos, como crereis em minhas palavras?"
+]
+]
+}

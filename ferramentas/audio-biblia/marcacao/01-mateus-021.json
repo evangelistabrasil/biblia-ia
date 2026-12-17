@@ -1,0 +1,366 @@
+{
+"livro": "Mateus",
+"cap": 21,
+"novos": {
+"povo_jerusalem": {
+"nome": "O povo de Jerusalém",
+"genero": "M"
+},
+"chefes_sacerdotes": {
+"nome": "Os chefes dos sacerdotes",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E quando se aproximaram de Jerusalém, e chegaram a Betfagé, ao monte das Oliveiras, então Jesus mandou dois discípulos, dizendo-lhes:"
+],
+[
+2,
+"jesus",
+"Ide à aldeia em vossa frente, e logo achareis uma jumenta amarrada, e um jumentinho com ela; desamarra-a, e trazei-os a mim."
+],
+[
+3,
+"jesus",
+"E se alguém vos disser algo, direis: “O Senhor precisa deles, mas logo os devolverá”."
+],
+[
+4,
+"narrador",
+"Ora, tudo isto aconteceu para que se cumprisse o que foi dito pelo profeta, que disse:"
+],
+[
+5,
+"narrador",
+"Dizei à filha de Sião: “Eis que o teu rei vem a ti, manso, e sentado sobre um jumento; um jumentinho, filho de uma animal de carga”."
+],
+[
+6,
+"narrador",
+"Os discípulos foram, e fizeram como Jesus havia lhes mandado;"
+],
+[
+7,
+"narrador",
+"Então trouxeram a jumenta e o jumentinho, puseram as suas capas sobre eles, e fizeram [-no] montar sobre elas."
+],
+[
+8,
+"narrador",
+"E uma grande multidão estendia suas roupas pelo caminho, e outros cortavam ramos das árvores, e os espalhavam pelo caminho."
+],
+[
+9,
+"narrador",
+"E as multidões que iam adiante, e as que seguiam, clamavam:"
+],
+[
+9,
+"multidao",
+"Hosana ao Filho de Davi! Bendito o que vem no nome do Senhor! Hosana nas alturas!"
+],
+[
+10,
+"narrador",
+"Enquanto ele entrava em Jerusalém, toda a cidade se alvoroçou, perguntando:"
+],
+[
+10,
+"povo_jerusalem",
+"Quem é este?"
+],
+[
+11,
+"narrador",
+"E as multidões respondiam:"
+],
+[
+11,
+"multidao",
+"Este é Jesus, o Profeta de Nazaré de Galileia."
+],
+[
+12,
+"narrador",
+"Jesus entrou no Templo de Deus; então expulsou todos os que estavam vendendo e comprando no Templo, e virou as mesas dos cambistas e as cadeiras dos que vendiam pombas."
+],
+[
+13,
+"narrador",
+"E disse-lhes:"
+],
+[
+13,
+"jesus",
+"Está escrito: “Minha casa será chamada casa de oração”; mas vós a tornastes em covil de ladrões!"
+],
+[
+14,
+"narrador",
+"E cegos e mancos vieram a ele no Templo, e ele os curou."
+],
+[
+15,
+"narrador",
+"Quando os chefes dos sacerdotes e os escribas viram as maravilhas que ele fazia, e as crianças gritando no Templo: “Hosana ao Filho de Davi!”, eles ficaram indignados."
+],
+[
+16,
+"narrador",
+"E perguntaram-lhe:"
+],
+[
+16,
+"chefes_sacerdotes",
+"Ouves o que estas [crianças] dizem?"
+],
+[
+16,
+"narrador",
+"E Jesus lhes respondeu:"
+],
+[
+16,
+"jesus",
+"Sim. Nunca lestes: “Da boca das crianças e dos bebês providenciaste o louvor?”"
+],
+[
+17,
+"narrador",
+"Então ele os deixou, e saiu da cidade para Betânia, e ali passou a noite."
+],
+[
+18,
+"narrador",
+"E pela manhã, enquanto voltava para a cidade, teve fome."
+],
+[
+19,
+"narrador",
+"Quando ele viu uma figueira perto do caminho, veio a ela, mas nada nela achou, a não ser somente folhas. E disse-lhe:"
+],
+[
+19,
+"jesus",
+"Nunca de ti nasça fruto, jamais!E"
+],
+[
+19,
+"narrador",
+"imediatamente a figueira se secou."
+],
+[
+20,
+"narrador",
+"Os discípulos viram, e ficaram maravilhados, dizendo:"
+],
+[
+20,
+"discipulos",
+"Como a figueira se secou de imediato?"
+],
+[
+21,
+"narrador",
+"Porém Jesus lhes respondeu:"
+],
+[
+21,
+"jesus",
+"Em verdade vos digo: se tiverdes fé, e não duvidardes, vós não somente fareis isto à figueira, mas até se disserdes a este monte: “Levanta-te, e lança-te no mar”, isso se fará."
+],
+[
+22,
+"jesus",
+"E tudo o que pedirdes em oração, crendo, recebereis."
+],
+[
+23,
+"narrador",
+"Depois de entrar no templo, quando ele estava ensinando, os chefes dos sacerdotes e os anciãos do povo se aproximaram dele, perguntando:"
+],
+[
+23,
+"chefes_sacerdotes",
+"Com que autoridade fazes isto? E quem te deu esta autoridade?"
+],
+[
+24,
+"narrador",
+"Jesus lhes respondeu:"
+],
+[
+24,
+"jesus",
+"Eu também vos farei uma pergunta. Se vós a responderdes a mim, também eu vos responderei com que autoridade faço isto."
+],
+[
+25,
+"jesus",
+"De onde era o batismo de João? Do céu, ou dos seres humanos?E"
+],
+[
+25,
+"narrador",
+"eles pensaram entre si mesmos, dizendo:"
+],
+[
+25,
+"chefes_sacerdotes",
+"Se dissermos: “Do céu”, ele nos dirá: “Por que, então, não crestes nele?"
+],
+[
+26,
+"chefes_sacerdotes",
+"Mas se dissermos: “Dos seres humanos”, temos medo da multidão, pois todos consideram João como profeta."
+],
+[
+27,
+"narrador",
+"Então responderam a Jesus:"
+],
+[
+27,
+"chefes_sacerdotes",
+"Não sabemos."
+],
+[
+27,
+"narrador",
+"E ele lhes disse:"
+],
+[
+27,
+"jesus",
+"Nem eu vos digo com que autoridade faço isto."
+],
+[
+28,
+"jesus",
+"Mas que vos parece? Um homem tinha dois filhos. Aproximando-se do primeiro, disse: “Filho, vai hoje trabalhar na minha vinha.”"
+],
+[
+29,
+"jesus",
+"Porém ele respondeu: “Não quero”; mas depois se arrependeu, e foi."
+],
+[
+30,
+"jesus",
+"E, aproximando-se do segundo, disse da mesma maneira. E ele respondeu: “Eu [vou] , senhor”, mas não foi."
+],
+[
+31,
+"jesus",
+"Qual dos dois fez a vontade do pai?"
+],
+[
+31,
+"narrador",
+"Eles lhe responderam:"
+],
+[
+31,
+"chefes_sacerdotes",
+"O primeiro."
+],
+[
+31,
+"narrador",
+"Jesus lhes disse:"
+],
+[
+31,
+"jesus",
+"Em verdade vos digo que os publicanos e as prostitutas estão indo adiante de vós ao Reino de Deus."
+],
+[
+32,
+"jesus",
+"Pois João veio a vós mesmos no caminho de justiça, mas não crestes nele; enquanto que os publicanos e as prostitutas nele creram. Vós, porém, mesmo tendo visto [isto] , nem assim vos arrependestes, a fim de nele crer."
+],
+[
+33,
+"jesus",
+"Ouvi outra parábola. Havia um homem, dono de uma propriedade. Ele plantou uma vinha, cercou-a, fundou nela uma prensa de uvas, e construiu uma torre. Depois a arrendou a uns lavradores, e partiu-se para um lugar distante."
+],
+[
+34,
+"jesus",
+"Quando chegou o tempo dos frutos, enviou seus servos aos lavradores, para receberem os frutos que a ele pertenciam."
+],
+[
+35,
+"jesus",
+"Mas os lavradores tomaram os seus servos, e feriram um, mataram outro, e apedrejaram outro."
+],
+[
+36,
+"jesus",
+"Outra vez enviou outros servos, em maior número que os primeiros, mas fizeram-lhes o mesmo."
+],
+[
+37,
+"jesus",
+"E por último lhes enviou o seu filho, dizendo: “Respeitarão ao meu filho”."
+],
+[
+38,
+"jesus",
+"Mas quando os lavradores viram o filho, disseram entre si: “Este é o herdeiro. Venhamos matá-lo, e tomemos a sua herança”."
+],
+[
+39,
+"jesus",
+"Então o agarraram, lançaram-no para fora da vinha, e o mataram."
+],
+[
+40,
+"jesus",
+"Ora, quando o senhor da vinha chegar, o que fará com aqueles lavradores?"
+],
+[
+41,
+"narrador",
+"Eles lhe responderam:"
+],
+[
+41,
+"chefes_sacerdotes",
+"Aos maus dará uma morte má, e arrendará a vinha a outros lavradores, que lhe deem os frutos em seus tempos [de colheita] ."
+],
+[
+42,
+"narrador",
+"Jesus lhes disse:"
+],
+[
+42,
+"jesus",
+"Nunca lestes nas Escrituras: “A pedra que os construtores rejeitaram, essa se tornou cabeça da esquina. Isto foi feito pelo Senhor, e é maravilhoso aos nossos olhos”?"
+],
+[
+43,
+"jesus",
+"Portanto eu vos digo que o reino de Deus será tirado de vós, e será dado a um povo que produza os frutos dele."
+],
+[
+44,
+"jesus",
+"E quem cair sobre esta pedra será quebrado; mas sobre quem ela cair, ela o tornará em pó."
+],
+[
+45,
+"narrador",
+"Quando os chefes dos sacerdotes e os fariseus ouviram estas suas parábolas, entenderam que [Jesus] estava falando deles."
+],
+[
+46,
+"narrador",
+"E procuravam prendê-lo, mas temeram as multidões, pois elas o consideravam profeta."
+]
+]
+}

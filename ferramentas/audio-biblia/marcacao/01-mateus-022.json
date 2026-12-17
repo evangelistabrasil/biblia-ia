@@ -1,0 +1,316 @@
+{
+"livro": "Mateus",
+"cap": 22,
+"novos": {
+"saduceus": {
+"nome": "Os saduceus",
+"genero": "M"
+},
+"especialista_lei": {
+"nome": "O especialista da Lei",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Então Jesus voltou a lhes falar por parábolas, dizendo:"
+],
+[
+2,
+"jesus",
+"O reino dos céus é semelhante a um rei que fez uma festa de casamento para o seu filho;"
+],
+[
+3,
+"jesus",
+"e mandou a seus servos que chamassem os convidados para a festa de casamento, mas não quiseram vir."
+],
+[
+4,
+"jesus",
+"Outra vez ele mandou outros servos, dizendo: “Dizei aos convidados: ‘Eis que já preparei meu jantar: meus bois e animais cevados já foram mortos, e tudo está pronto. Vinde à festa de casamento’”."
+],
+[
+5,
+"jesus",
+"Porém eles não deram importância e foram embora, um ao seu campo, e outro ao seu comércio;"
+],
+[
+6,
+"jesus",
+"e outros agarraram os servos dele, e os humilharam e os mataram."
+],
+[
+7,
+"jesus",
+"Quando o rei Então enviou os seus exércitos, destruiu aqueles homicidas, e incendiou a cidade deles."
+],
+[
+8,
+"jesus",
+"Em seguida, disse aos seus servos: “Certamente a festa de casamento está pronta, porém os convidados não eram dignos."
+],
+[
+9,
+"jesus",
+"Ide, pois, às saídas dos caminhos, e convidai à festa de casamento tantos quantos achardes."
+],
+[
+10,
+"jesus",
+"Aqueles servos saíram pelos caminhos, e ajuntaram todos quantos acharam, tanto maus como bons; e a festa de casamento se encheu de convidados."
+],
+[
+11,
+"jesus",
+"Mas quando o rei entrou para ver os convidados, percebeu ali um homem que não estava vestido com roupa adequada para a festa de casamento."
+],
+[
+12,
+"jesus",
+"Então lhe perguntou: “Amigo, como entraste aqui sem ter roupa para a festa?” E ele emudeceu."
+],
+[
+13,
+"jesus",
+"Então o rei disse aos servos: “Amarrai-o nos pés e nas mãos, tomai-o, e lançai-o nas trevas de fora. Ali haverá pranto e o ranger de dentes”."
+],
+[
+14,
+"jesus",
+"Pois muitos são chamados, porém poucos escolhidos."
+],
+[
+15,
+"narrador",
+"Então os fariseus foram embora, e se reuniram para tramar como o apanhariam em cilada por algo que dissesse."
+],
+[
+16,
+"narrador",
+"Depois lhe enviaram seus discípulos, juntamente com os apoiadores de Herodes, e perguntaram:"
+],
+[
+16,
+"fariseus",
+"Mestre, bem sabemos que tu és verdadeiro, e que com verdade ensinas o caminho de Deus, e que não te importas com a opinião de ninguém, porque não dás atenção à aparência humana."
+],
+[
+17,
+"fariseus",
+"Dize-nos, pois, o que te parece: é lícito dar tributo a César, ou não?"
+],
+[
+18,
+"narrador",
+"Mas Jesus, entendendo a sua malícia, disse:"
+],
+[
+18,
+"jesus",
+"Por que me tentais, hipócritas?"
+],
+[
+19,
+"jesus",
+"Mostrai-me a moeda do tributo.E"
+],
+[
+19,
+"narrador",
+"eles lhe trouxeram um denário."
+],
+[
+20,
+"narrador",
+"E ele lhes perguntou:"
+],
+[
+20,
+"jesus",
+"De quem é esta imagem, e a inscrição?"
+],
+[
+21,
+"narrador",
+"Eles lhe responderam:"
+],
+[
+21,
+"fariseus",
+"De César."
+],
+[
+21,
+"narrador",
+"Então ele lhes disse:"
+],
+[
+21,
+"jesus",
+"Dai, pois, a César o que é de César, e a Deus o que é de Deus."
+],
+[
+22,
+"narrador",
+"Quando ouviram isso, eles ficaram admirados; então o deixaram e se retiraram."
+],
+[
+23,
+"narrador",
+"Naquele mesmo dia chegaram a ele os saduceus, que dizem não haver ressurreição, e perguntaram-lhe,"
+],
+[
+24,
+"narrador",
+"dizendo:"
+],
+[
+24,
+"saduceus",
+"Mestre, Moisés disse: Se um homem morrer sem ter filhos, seu irmão se casará com sua mulher, e gerará descendência ao seu irmão."
+],
+[
+25,
+"saduceus",
+"Ora, havia entre nós sete irmãos. O primeiro se casou, e depois morreu; e sem ter tido filhos, deixou sua mulher ao seu irmão."
+],
+[
+26,
+"saduceus",
+"E da mesma maneira também foi com o segundo, o terceiro, até os sete."
+],
+[
+27,
+"saduceus",
+"Por último, depois de todos, a mulher também morreu."
+],
+[
+28,
+"saduceus",
+"Assim, na ressurreição, a mulher será de qual dos sete? Pois todos a tiveram."
+],
+[
+29,
+"narrador",
+"Jesus, porém, lhes respondeu:"
+],
+[
+29,
+"jesus",
+"Errais, por não conhecerdes as Escrituras, nem o poder de Deus."
+],
+[
+30,
+"jesus",
+"Porque na ressurreição, nem se tomam, nem se dão em casamento; mas são como os anjos de Deus no céu."
+],
+[
+31,
+"jesus",
+"E sobre a ressurreição dos mortos, não lestes o que Deus vos falou:"
+],
+[
+32,
+"jesus",
+"Eu sou o Deus de Abraão, o Deus de Isaque, e o Deus de Jacó? Deus não é Deus dos mortos, mas sim dos vivos!"
+],
+[
+33,
+"narrador",
+"Quando as multidões ouviram [isto] ,ficaram admiradas de sua doutrina."
+],
+[
+34,
+"narrador",
+"E os fariseus, ao ouvirem que ele havia feito os saduceus se calarem, reuniram-se."
+],
+[
+35,
+"narrador",
+"E um deles, especialista da Lei, tentando-o, perguntou-lhe:"
+],
+[
+36,
+"especialista_lei",
+"Mestre, qual é o grande mandamento na Lei?"
+],
+[
+37,
+"narrador",
+"E Jesus lhe respondeu:"
+],
+[
+37,
+"jesus",
+"Amarás ao Senhor teu Deus com todo o teu coração, com toda a tua alma, e com todo o teu entendimento:"
+],
+[
+38,
+"jesus",
+"este é o primeiro e grande mandamento."
+],
+[
+39,
+"jesus",
+"E o segundo, semelhante a este, [é] : Amarás o teu próximo como a ti mesmo."
+],
+[
+40,
+"jesus",
+"Destes dois mandamentos dependem toda a Lei e os Profetas."
+],
+[
+41,
+"narrador",
+"E, estando os fariseus reunidos, Jesus lhes perguntou,"
+],
+[
+42,
+"narrador",
+"dizendo:"
+],
+[
+42,
+"jesus",
+"Que pensais vós acerca do Cristo? De quem ele é filho?"
+],
+[
+42,
+"narrador",
+"Eles lhe responderam:"
+],
+[
+42,
+"fariseus",
+"De Davi."
+],
+[
+43,
+"narrador",
+"[Jesus] lhes disse:"
+],
+[
+43,
+"jesus",
+"Como, pois, Davi, em espírito, o chama Senhor, dizendo:"
+],
+[
+44,
+"jesus",
+"Disse o Senhor a meu Senhor: “Senta-te à minha direita, até que eu ponha os teus inimigos como estrado de teus pés”."
+],
+[
+45,
+"jesus",
+"Ora, se Davi o chama Senhor, como é seu filho?"
+],
+[
+46,
+"narrador",
+"E ninguém podia lhe responder palavra; nem ninguém ousou desde aquele dia a mais lhe perguntar."
+]
+]
+}

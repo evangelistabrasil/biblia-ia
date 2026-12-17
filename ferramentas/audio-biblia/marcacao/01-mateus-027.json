@@ -1,0 +1,512 @@
+{
+"livro": "Mateus",
+"cap": 27,
+"novos": {
+"chefes_sacerdotes": {
+"nome": "Os chefes dos sacerdotes",
+"genero": "M"
+},
+"mulher_pilatos": {
+"nome": "A mulher de Pilatos",
+"genero": "F"
+},
+"soldados": {
+"nome": "Os soldados",
+"genero": "M"
+},
+"transeuntes": {
+"nome": "Os que passavam",
+"genero": "M"
+},
+"presentes": {
+"nome": "Alguns dos que ali estavam",
+"genero": "M"
+},
+"centuriao": {
+"nome": "O centurião",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Vinda a manhã, todos os chefes dos sacerdotes e anciãos do povo juntamente se aconselharam contra Jesus, para o matarem."
+],
+[
+2,
+"narrador",
+"E o levaram amarrado, e o entregaram a Pôncio Pilatos, o governador."
+],
+[
+3,
+"narrador",
+"Então Judas, o que o havia traído, ao ver que [Jesus] já estava condenado, devolveu, sentindo remorso, as trinta [moedas] de prata aos chefes dos sacerdotes e aos anciãos;"
+],
+[
+4,
+"narrador",
+"e disse:"
+],
+[
+4,
+"judas_iscariotes",
+"Pequei, traindo sangue inocente."
+],
+[
+4,
+"narrador",
+"Porém eles disseram:"
+],
+[
+4,
+"chefes_sacerdotes",
+"Que nos interessa? Isso é problema teu!"
+],
+[
+5,
+"narrador",
+"Então ele lançou as [moedas] de prata no templo, saiu, e foi enforcar-se."
+],
+[
+6,
+"narrador",
+"Os chefes dos sacerdotes tomaram as [moedas] de prata, e disseram:"
+],
+[
+6,
+"chefes_sacerdotes",
+"Não é lícito pô-las no tesouro das ofertas, pois isto é preço de sangue."
+],
+[
+7,
+"narrador",
+"Então juntamente se aconselharam, e compraram com elas o campo do oleiro, para ser cemitério dos estrangeiros."
+],
+[
+8,
+"narrador",
+"Por isso aquele campo tem sido chamado campo de sangue até hoje."
+],
+[
+9,
+"narrador",
+"Assim se cumpriu o que foi dito pelo profeta Jeremias, que disse: Tomaram as trinta [moedas] de prata, preço avaliado pelos filhos de Israel, o qual eles avaliaram;"
+],
+[
+10,
+"narrador",
+"e as deram pelo campo do oleiro, conforme o que o Senhor me mandou."
+],
+[
+11,
+"narrador",
+"Jesus esteve diante do governador, e o governador lhe perguntou:"
+],
+[
+11,
+"pilatos",
+"És tu o Rei dos Judeus?"
+],
+[
+11,
+"narrador",
+"E Jesus lhe respondeu:"
+],
+[
+11,
+"jesus",
+"Tu [o] dizes."
+],
+[
+12,
+"narrador",
+"E, sendo ele foi acusado pelos chefes dos sacerdotes e pelos anciãos, nada respondeu."
+],
+[
+13,
+"narrador",
+"Pilatos, então, lhe disse:"
+],
+[
+13,
+"pilatos",
+"Não ouves quantas coisas estão testemunhando contra ti?"
+],
+[
+14,
+"narrador",
+"Mas [Jesus] não lhe respondeu uma só palavra, de maneira que o governador ficou muito maravilhado."
+],
+[
+15,
+"narrador",
+"Na festa o governador costuma soltar um preso ao povo, qualquer um que quisessem."
+],
+[
+16,
+"narrador",
+"E tinham então um preso bem conhecido, chamado Barrabás."
+],
+[
+17,
+"narrador",
+"Quando, pois, se ajuntaram, Pilatos lhes perguntou:"
+],
+[
+17,
+"pilatos",
+"Qual quereis que vos solte? Barrabás, ou Jesus, que é chamado Cristo?"
+],
+[
+18,
+"narrador",
+"Pois ele sabia que foi por inveja que o entregaram."
+],
+[
+19,
+"narrador",
+"E, enquanto ele estava sentado no assento de juiz, sua mulher lhe enviou a seguinte mensagem:"
+],
+[
+19,
+"mulher_pilatos",
+"Nada [faças] com aquele justo, pois hoje sofri muito em sonhos por causa dele."
+],
+[
+20,
+"narrador",
+"Mas os chefes dos sacerdotes e os anciãos persuadiram as multidões a pedirem Barrabás, e a exigirem a morte de Jesus."
+],
+[
+21,
+"narrador",
+"O governador lhes perguntou:"
+],
+[
+21,
+"pilatos",
+"Qual destes dois quereis que vos solte?"
+],
+[
+21,
+"narrador",
+"E responderam:"
+],
+[
+21,
+"multidao",
+"Barrabás!"
+],
+[
+22,
+"narrador",
+"Pilatos lhes disse:"
+],
+[
+22,
+"pilatos",
+"Que, pois, farei de Jesus, que é chamado Cristo?"
+],
+[
+22,
+"narrador",
+"Todos lhe disseram:"
+],
+[
+22,
+"multidao",
+"Seja crucificado!"
+],
+[
+23,
+"narrador",
+"E o governador perguntou:"
+],
+[
+23,
+"pilatos",
+"Ora, que mal ele fez?"
+],
+[
+23,
+"narrador",
+"Porém gritavam mais:"
+],
+[
+23,
+"multidao",
+"Seja crucificado!"
+],
+[
+24,
+"narrador",
+"Quando, pois, Pilatos viu que nada adiantava, em vez disso se fazia mais tumulto, ele pegou água, lavou as mãos diante da multidão, e disse:"
+],
+[
+24,
+"pilatos",
+"Estou inocente do sangue deste justo. A responsabilidade é vossa."
+],
+[
+25,
+"narrador",
+"E todo o povo respondeu:"
+],
+[
+25,
+"multidao",
+"O sangue dele [venha] sobre nós, e sobre os nossos filhos."
+],
+[
+26,
+"narrador",
+"Então soltou-lhes Barrabás, enquanto que mandou açoitar Jesus, e o entregou para ser crucificado."
+],
+[
+27,
+"narrador",
+"Em seguida, os soldados do governador levaram Jesus consigo ao pretório, ajuntaram-se a ele toda a unidade miltar."
+],
+[
+28,
+"narrador",
+"Eles o despiram e o cobriram com um manto vermelho."
+],
+[
+29,
+"narrador",
+"E, depois de tecerem uma coroa de espinhos, puseram-na sobre a sua cabeça, e uma cana em sua mão direita. Em seguida, puseram-se de joelhos diante dele, zombando-o, e diziam:"
+],
+[
+29,
+"soldados",
+"Felicitações, Rei dos Judeus!"
+],
+[
+30,
+"narrador",
+"E cuspiram nele, tomaram a cana, e deram-lhe golpes na cabeça."
+],
+[
+31,
+"narrador",
+"Depois de terem o zombado, despiram-lhe a capa, vestiram-no com suas roupas, e o levaram para crucificar."
+],
+[
+32,
+"narrador",
+"Ao saírem, encontraram um homem de Cirene, por nome Simão; e obrigaram-no a levar sua cruz."
+],
+[
+33,
+"narrador",
+"E quando chegaram ao lugar chamado Gólgota, que significa “o lugar da caveira”,"
+],
+[
+34,
+"narrador",
+"deram-lhe de beber vinagre misturado com fel. E, depois de provar, não quis beber."
+],
+[
+35,
+"narrador",
+"E havendo-o crucificado, repartiram suas roupas, lançando sortes; para que se cumprisse o que foi dito pelo profeta: Repartiram entre si minhas roupas, e sobre minha túnica lançaram sortes."
+],
+[
+36,
+"narrador",
+"Então se sentaram, e ali o vigiavam."
+],
+[
+37,
+"narrador",
+"E puseram, por cima de sua cabeça, sua acusação escrita: ESTE É JESUS, O REI DOS JUDEUS."
+],
+[
+38,
+"narrador",
+"Então foram crucificados com ele dois criminosos, um à direita, e outro à esquerda."
+],
+[
+39,
+"narrador",
+"Os que passavam blasfemavam dele, balançando suas cabeças,"
+],
+[
+40,
+"narrador",
+"e dizendo:"
+],
+[
+40,
+"transeuntes",
+"Tu, que derrubas o Templo, e em três dias o reconstróis, salva a ti mesmo! Se és Filho de Deus, desce da cruz."
+],
+[
+41,
+"narrador",
+"E da mesma maneira também os chefes dos sacerdotes, com os escribas e os anciãos, escarnecendo [dele] ,diziam:"
+],
+[
+42,
+"chefes_sacerdotes",
+"Salvou outros, a si mesmo não pode salvar. Se é Rei de Israel, desça agora da cruz, e creremos nele."
+],
+[
+43,
+"chefes_sacerdotes",
+"Confiou em Deus, livre-o agora, se lhe quer bem; pois disse: “Sou Filho de Deus”."
+],
+[
+44,
+"narrador",
+"E os ladrões que estavam crucificados com ele também lhe insultavam."
+],
+[
+45,
+"narrador",
+"Desde a hora sexta houve trevas sobre toda a terra até a hora nona."
+],
+[
+46,
+"narrador",
+"E perto da hora nona, Jesus gritou em alta voz:"
+],
+[
+46,
+"jesus",
+"Eli, Eli, lamá sabactâni?,"
+],
+[
+46,
+"narrador",
+"Isto é: Deus meu, Deus meu, porque me desamparaste?"
+],
+[
+47,
+"narrador",
+"E alguns dos que ali estavam, quando ouviram, disseram:"
+],
+[
+47,
+"presentes",
+"Ele está chamando Elias."
+],
+[
+48,
+"narrador",
+"Logo um deles correu e tomou uma esponja. Então a encheu de vinagre, colocou-a em uma cana, e lhe dava de beber."
+],
+[
+49,
+"narrador",
+"Porém os outros disseram:"
+],
+[
+49,
+"presentes",
+"Deixa, vejamos se Elias vem livrá-lo."
+],
+[
+50,
+"narrador",
+"Jesus gritou outra vez em alta voz, e entregou o espírito."
+],
+[
+51,
+"narrador",
+"E eis que o véu do Templo se rasgou em dois, de cima até embaixo, a terra tremeu, e as pedras se fenderam."
+],
+[
+52,
+"narrador",
+"Os sepulcros se abriram, e muitos corpos de santos que tinham morrido foram ressuscitados."
+],
+[
+53,
+"narrador",
+"E, depois de ressuscitarem, saíram dos sepulcros, vieram à santa cidade, e apareceram a muitos."
+],
+[
+54,
+"narrador",
+"E o centurião, e os que com ele vigiavam Jesus, ao verem o terremoto e as coisas que haviam sucedido, tiveram muito medo, e disseram:"
+],
+[
+54,
+"centuriao",
+"Verdadeiramente ele era Filho de Deus."
+],
+[
+55,
+"narrador",
+"Muitas mulheres, que desde a Galileia haviam seguido Jesus, e o serviam, estavam ali, olhando de longe."
+],
+[
+56,
+"narrador",
+"Entre elas estavam Maria Madalena, e Maria mãe de Tiago e de José, e a mãe dos filhos de Zebedeu."
+],
+[
+57,
+"narrador",
+"E chegado o entardecer, veio um homem rico de Arimateia, por nome José, que também era discípulo de Jesus."
+],
+[
+58,
+"narrador",
+"Ele chegou a Pilatos, e pediu o corpo de Jesus. Então Pilatos mandou que o corpo [lhe] fosse entregue."
+],
+[
+59,
+"narrador",
+"José tomou o corpo, e o envolveu em um lençol limpo, de linho fino,"
+],
+[
+60,
+"narrador",
+"e o pôs em seu sepulcro novo, que tinha escavado numa rocha; em seguida rolou uma grande pedra à porta do sepulcro, e foi embora."
+],
+[
+61,
+"narrador",
+"E ali estavam Maria Madalena e a outra Maria, sentadas de frente ao sepulcro."
+],
+[
+62,
+"narrador",
+"No dia seguinte, que é o depois da preparação, os chefes dos sacerdotes, e os fariseus se reuniram com Pilatos,"
+],
+[
+63,
+"narrador",
+"e disseram:"
+],
+[
+63,
+"chefes_sacerdotes",
+"Senhor, nos lembramos que aquele enganador, enquanto ainda vivia, disse: “Depois de três dias serei ressuscitado”."
+],
+[
+64,
+"chefes_sacerdotes",
+"Portanto, manda que o sepulcro esteja em segurança até o terceiro dia, para que não aconteça dos seus discípulos virem de noite, e o furtem, e digam ao povo que ele ressuscitou dos mortos; e [assim] o último engano será pior que o primeiro."
+],
+[
+65,
+"narrador",
+"Pilatos lhes disse:"
+],
+[
+65,
+"pilatos",
+"Vós tendes uma guarda. Ide fazer segurança como o entendeis."
+],
+[
+66,
+"narrador",
+"E eles se foram, e fizeram segurança no sepulcro com a guarda, selando a pedra."
+]
+]
+}

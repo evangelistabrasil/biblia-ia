@@ -1,0 +1,321 @@
+{
+"livro": "Lucas",
+"cap": 19,
+"novos": {
+"zaqueu": {
+"nome": "Zaqueu",
+"genero": "M"
+},
+"donos_do_potro": {
+"nome": "Os donos do potro",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E [Jesus] entrou e foi passando por Jericó."
+],
+[
+2,
+"narrador",
+"E eis que havia ali um homem, chamado pelo nome de Zaqueu, e este era chefe dos publicanos, e era rico."
+],
+[
+3,
+"narrador",
+"E procurava ver quem era Jesus, e não podia, por causa da multidão, pois era pequeno de altura."
+],
+[
+4,
+"narrador",
+"E correndo com antecedência, subiu em uma árvore de frutos que parecem figos, para o ver; porque ele passaria por ali."
+],
+[
+5,
+"narrador",
+"E quando Jesus chegou a aquele lugar, olhando para cima, o viu, e disse-lhe:"
+],
+[
+5,
+"jesus",
+"Zaqueu, apressa-te, e desce; porque hoje é necessário que eu fique em tua casa."
+],
+[
+6,
+"narrador",
+"E apressando-se, desceu, e o recebeu com alegria."
+],
+[
+7,
+"narrador",
+"E todos, vendo [isto] , murmuravam, dizendo:"
+],
+[
+7,
+"multidao",
+"Ele entrou para se hospedar com um homem pecador."
+],
+[
+8,
+"narrador",
+"E Zaqueu, levantando-se, disse ao Senhor:"
+],
+[
+8,
+"zaqueu",
+"Senhor, eis que dou a metade de meus bens aos pobres; e se eu consegui algo enganando a alguém, eu [o] devolvo quatro vezes mais."
+],
+[
+9,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+9,
+"jesus",
+"Hoje houve salvação nesta casa, porque ele também é filho de Abraão."
+],
+[
+10,
+"jesus",
+"Porque o Filho do homem veio para buscar, e para salvar o que tinha se perdido."
+],
+[
+11,
+"narrador",
+"E ouvindo eles estas coisas, [Jesus] prosseguiu, e disse uma parábola, porque estava perto de Jerusalém, e pensavam que logo o Reino seria manifesto."
+],
+[
+12,
+"narrador",
+"Disse, pois:"
+],
+[
+12,
+"jesus",
+"Um certo homem nobre partiu para uma terra distante."
+],
+[
+13,
+"jesus",
+"E chamando dez servos seus, deu-lhes dez minas, e disse-lhes: Investi até que eu venha;"
+],
+[
+14,
+"jesus",
+"E seus cidadãos o odiavam; e mandaram representantes depois dele, dizendo: Não queremos que este reine sobre nós."
+],
+[
+15,
+"jesus",
+"E aconteceu que, quando ele voltou, tendo tomado o reino, disse que lhe chamassem a aqueles servos, a quem tinha dado o dinheiro, para saber o que cada um tinha ganho fazendo investimentos."
+],
+[
+16,
+"jesus",
+"E veio o primeiro, dizendo: Senhor, tua mina rendeu outras dez minas."
+],
+[
+17,
+"jesus",
+"E ele lhe disse: Ótimo, bom servo! Por teres sido fiel no pouco, terás autoridade sobre dez cidades."
+],
+[
+18,
+"jesus",
+"E veio o segundo, dizendo: Senhor, tua mina rendeu cinco minas."
+],
+[
+19,
+"jesus",
+"E disse também a este: E tu [governarás] cinco cidades."
+],
+[
+20,
+"jesus",
+"E veio outro, dizendo: Eis aqui tua mina, que guardei em um lenço."
+],
+[
+21,
+"jesus",
+"Porque tive medo de ti, que és um homem rigoroso, que tomas o que não puseste, e colhes o que não semeaste."
+],
+[
+22,
+"jesus",
+"Porém ele lhe disse: Servo mau, por tua boca eu te julgarei; tu sabias que eu era um homem rigoroso, que tomo o que não pus, e que colho o que não semeei;"
+],
+[
+23,
+"jesus",
+"Por que, então, não puseste meu dinheiro no banco; e quando eu viesse, o receberia de volta com juros?"
+],
+[
+24,
+"jesus",
+"E disse aos que estavam com ele: Tirai-lhe a mina, e dai-a ao que tem as dez minas."
+],
+[
+25,
+"jesus",
+"E eles lhe disseram: Senhor, ele [já] tem dez minas."
+],
+[
+26,
+"jesus",
+"[O senhor respondeu:] Porque eu vos digo, que todo aquele que tiver, lhe será dado; mas ao que não tiver, até o que tem, lhe será tirado."
+],
+[
+27,
+"jesus",
+"Porém a aqueles meus inimigos, que não quiseram que eu reinasse sobre eles, trazei [- os] aqui, e matai [-os] diante de mim."
+],
+[
+28,
+"narrador",
+"E dito isto, ele foi caminhando adiante, subindo para Jerusalém."
+],
+[
+29,
+"narrador",
+"E aconteceu que, chegando perto de Betfagé, e de Betânia, ao monte chamado das Oliveiras, mandou a dois de seus discípulos,"
+],
+[
+30,
+"narrador",
+"Dizendo:"
+],
+[
+30,
+"jesus",
+"Ide à aldeia que está em frente; onde, ao entrardes, achareis um potro atado, em que ninguém jamais se sentou; soltai-o, e trazei [-o] ."
+],
+[
+31,
+"jesus",
+"E se alguém vos perguntar: Por que [o] soltais? Direis assim a ele: Porque o Senhor precisa dele."
+],
+[
+32,
+"narrador",
+"E indo os que tinham sido mandados, acharam como lhes disse:"
+],
+[
+33,
+"narrador",
+"E soltando o potro, seus donos lhe disseram:"
+],
+[
+33,
+"donos_do_potro",
+"Por que soltais o potro?"
+],
+[
+34,
+"narrador",
+"E eles disseram:"
+],
+[
+34,
+"discipulos",
+"O Senhor precisa dele."
+],
+[
+35,
+"narrador",
+"E o trouxeram a Jesus; e lançando suas roupas sobre o potro, puseram Jesus montado nele."
+],
+[
+36,
+"narrador",
+"E indo ele andando, estendiam suas roupas pelo caminho."
+],
+[
+37,
+"narrador",
+"E quando já chegava perto da descida do monte das Oliveiras, toda a multidão de discípulos, com alegria começou a louvar a Deus em alta voz, por todas as maravilhas que tinham visto,"
+],
+[
+38,
+"narrador",
+"Dizendo:"
+],
+[
+38,
+"discipulos",
+"Bendito o Rei que vem em nome do Senhor; paz no céu, e glória nas alturas."
+],
+[
+39,
+"narrador",
+"E alguns dos fariseus da multidão lhe disseram:"
+],
+[
+39,
+"fariseus",
+"Mestre, repreende a teus discípulos."
+],
+[
+40,
+"narrador",
+"E respondendo ele, disse-lhes:"
+],
+[
+40,
+"jesus",
+"Digo-vos, que se estes se calarem, as pedras clamariam."
+],
+[
+41,
+"narrador",
+"E quando já estava chegando, viu a cidade, e chorou por causa dela,"
+],
+[
+42,
+"narrador",
+"Dizendo:"
+],
+[
+42,
+"jesus",
+"Ah, se tu também conhecesses, pelo menos neste teu dia, aquilo que lhe traria paz! Mas agora [isto] está escondido de teus olhos."
+],
+[
+43,
+"jesus",
+"Porque dias virão sobre ti, em que teus inimigos lhe cercarão com barricadas, e ao redor te sitiarão, e lhe pressionarão por todos os lados."
+],
+[
+44,
+"jesus",
+"E derrubarão a ti, e a teus filhos; e não deixarão em ti pedra sobre pedra, porque não conheceste o tempo em que foste visitada."
+],
+[
+45,
+"narrador",
+"E entrando no Templo, começou a expulsar a todos os que vendiam e compravam ali,"
+],
+[
+46,
+"narrador",
+"Dizendo-lhes:"
+],
+[
+46,
+"jesus",
+"Está escrito: Minha casa é casa de oração; Mas vós a tendes feito um esconderijo de ladrões."
+],
+[
+47,
+"narrador",
+"E ensinava diariamente no Templo; e os chefes dos sacerdotes, e os escribas, e os chefes do povo, procuravam matá-lo."
+],
+[
+48,
+"narrador",
+"E não achavam como fazer, porque todo o povo o ouvia com muita atenção."
+]
+]
+}

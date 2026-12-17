@@ -1,0 +1,344 @@
+{
+"livro": "Lucas",
+"cap": 20,
+"novos": {
+"chefes_sacerdotes": {
+"nome": "Os chefes dos sacerdotes e os escribas",
+"genero": "M"
+},
+"espioes": {
+"nome": "Os espiões",
+"genero": "M"
+},
+"saduceus": {
+"nome": "Os saduceus",
+"genero": "M"
+},
+"escribas": {
+"nome": "Os escribas",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E aconteceu, num daqueles dias que, enquanto ele estava ensinando ao povo no Templo, e anunciando o Evangelho, vieram até ele os chefes dos sacerdotes, e os escribas com os anciãos."
+],
+[
+2,
+"narrador",
+"E falaram-lhe, dizendo:"
+],
+[
+2,
+"chefes_sacerdotes",
+"Dize-nos, com que autoridade fazes estas coisas? Ou quem é o que te deu esta autoridade?"
+],
+[
+3,
+"narrador",
+"E respondendo ele, disse-lhes:"
+],
+[
+3,
+"jesus",
+"Também eu vos perguntarei algo, e dizei-me:"
+],
+[
+4,
+"jesus",
+"O batismo de João era do céu, ou dos homens?"
+],
+[
+5,
+"narrador",
+"E eles discutiam entre si, dizendo:"
+],
+[
+5,
+"chefes_sacerdotes",
+"Se dissermos: Do céu, ele nos dirá: Por que, então, vós não [o] crestes?"
+],
+[
+6,
+"chefes_sacerdotes",
+"E se dissermos: Dos homens, todo o povo nos apedrejará; pois estão convencidos de que João era profeta."
+],
+[
+7,
+"narrador",
+"E responderam que não sabiam de onde [era] ."
+],
+[
+8,
+"narrador",
+"E Jesus lhes disse:"
+],
+[
+8,
+"jesus",
+"Nem eu vos direi com que autoridade eu faço estas coisas."
+],
+[
+9,
+"narrador",
+"E começou a dizer ao povo esta parábola:"
+],
+[
+9,
+"jesus",
+"Um certo homem plantou uma vinha, e a arrendou a [uns] lavradores, e viajou para outro país por muito tempo."
+],
+[
+10,
+"jesus",
+"E certo tempo [depois] mandou um servo aos lavradores, para que lhe dessem do fruto da vinha; mas os lavradores, espancando-o, mandaram [-no] sem coisa alguma."
+],
+[
+11,
+"jesus",
+"E voltou a mandar outro servo; mas eles, espancando e humilhando também [a ele] ,o mandaram sem nada."
+],
+[
+12,
+"jesus",
+"E voltou a mandar ao terceiro; mas eles, ferindo também a este, [o] expulsaram."
+],
+[
+13,
+"jesus",
+"E o senhor da vinha disse: Que farei? Mandarei a meu filho amado; talvez quando o verem, [o] respeitarão."
+],
+[
+14,
+"jesus",
+"Mas os lavradores, vendo-o, discutiram entre si, dizendo: Este é o herdeiro; vamos matá-lo, para que a herança venha a ser nossa."
+],
+[
+15,
+"jesus",
+"E expulsando-o da vinha, [o] mataram. O que, então, lhes fará o senhor da vinha?"
+],
+[
+16,
+"jesus",
+"Virá, e destruirá a estes lavradores, e dará a vinha a outros.E"
+],
+[
+16,
+"narrador",
+"eles, ouvindo isto, disseram:"
+],
+[
+16,
+"multidao",
+"Que [isto] nunca aconteça!"
+],
+[
+17,
+"narrador",
+"Mas [Jesus] ,olhando para eles, disse:"
+],
+[
+17,
+"jesus",
+"Por que, então, isto está escrito: A pedra que os construtores rejeitaram, essa foi posta como a principal da esquina?"
+],
+[
+18,
+"jesus",
+"Todo aquele que cair sobre aquela pedra, se quebrará em pedaços; e aquele sobre quem ela cair, se fará pó."
+],
+[
+19,
+"narrador",
+"E os chefes dos sacerdotes e os escribas queriam detê-lo naquela mesma hora, mas temiam ao povo; porque entenderam que foi contra eles que ele tinha dito a parábola."
+],
+[
+20,
+"narrador",
+"E, observando-o, mandaram espiões, que fingissem ser justos, para o pegarem por meio de algo que ele dissesse, e o entregarem ao poder e autoridade do governador."
+],
+[
+21,
+"narrador",
+"E perguntaram-lhe, dizendo:"
+],
+[
+21,
+"espioes",
+"Mestre, nós sabemos que falas e ensinas corretamente, e que não te importas com as aparências, mas na verdade tu ensinas o caminho de Deus."
+],
+[
+22,
+"espioes",
+"É lícito para nós dar tributo a César, ou não?"
+],
+[
+23,
+"narrador",
+"E ele, entendendo a astúcia deles, disse-lhes:"
+],
+[
+23,
+"jesus",
+"Por que me tentais?"
+],
+[
+24,
+"jesus",
+"Mostrai-me uma moeda; ela tem a imagem e a inscrição de quem?E"
+],
+[
+24,
+"narrador",
+"eles, respondendo, disseram:"
+],
+[
+24,
+"espioes",
+"De César."
+],
+[
+25,
+"narrador",
+"Então lhes disse:"
+],
+[
+25,
+"jesus",
+"Dai pois a César o que [é] de César, e a Deus o que [é] de Deus."
+],
+[
+26,
+"narrador",
+"E não puderam lhe pegar em algo que ele tenha dito diante do povo; e maravilhados de sua resposta, calaram-se."
+],
+[
+27,
+"narrador",
+"E chegando-se alguns dos saduceus, que negam haver a ressurreição, perguntaram-lhe,"
+],
+[
+28,
+"narrador",
+"Dizendo:"
+],
+[
+28,
+"saduceus",
+"Mestre, Moisés nos escreveu, que se o irmão de alguém morrer, tendo mulher, e morrer sem filhos, o irmão deve tomar a mulher, e gerar descendência a seu irmão."
+],
+[
+29,
+"saduceus",
+"Houve, pois, sete irmãos, e o primeiro tomou mulher, e morreu sem filhos."
+],
+[
+30,
+"saduceus",
+"E o segundo a tomou; e [também] este morreu sem filhos."
+],
+[
+31,
+"saduceus",
+"E o terceiro a tomou, e assim também os sete, e não deixaram filhos, e morreram."
+],
+[
+32,
+"saduceus",
+"E por fim, depois de todos, morreu também a mulher."
+],
+[
+33,
+"saduceus",
+"Na ressurreição, pois, ela será mulher de qual deles? Pois os sete a tiveram por mulher."
+],
+[
+34,
+"narrador",
+"E respondendo Jesus, disse-lhes:"
+],
+[
+34,
+"jesus",
+"Os filhos destes tempos se casam, e se dão em casamento."
+],
+[
+35,
+"jesus",
+"Mas os que forem considerados dignos de alcançarem aqueles tempos futuros, e da ressurreição dos mortos, nem se casarão, nem se darão em casamento."
+],
+[
+36,
+"jesus",
+"Porque já não podem mais morrer; pois são iguais aos anjos; e são filhos de Deus, pois são filhos da ressurreição."
+],
+[
+37,
+"jesus",
+"E até Moisés mostrou, junto à sarça, que os mortos ressuscitam, quando ele chama ao Senhor de Deus de Abraão, e Deus de Isaque, e Deus de Jacó."
+],
+[
+38,
+"jesus",
+"Ora, ele não é Deus de mortos, mas de vivos; pois todos vivem por causa dele."
+],
+[
+39,
+"narrador",
+"E alguns dos escribas, respondendo, disseram:"
+],
+[
+39,
+"escribas",
+"Mestre, bem disseste."
+],
+[
+40,
+"narrador",
+"E não ousavam lhe perguntar mais nada."
+],
+[
+41,
+"narrador",
+"E ele lhes disse:"
+],
+[
+41,
+"jesus",
+"Como dizem que o Cristo é filho de Davi?"
+],
+[
+42,
+"jesus",
+"Pois o próprio Davi diz no livro dos Salmos: Disse o Senhor a meu Senhor: Senta-te à minha direita,"
+],
+[
+43,
+"jesus",
+"Até que eu ponha teus inimigos por escabelo de teus pés."
+],
+[
+44,
+"jesus",
+"Se Davi o chama de Senhor, como, então, é seu filho?"
+],
+[
+45,
+"narrador",
+"Enquanto todo o povo estava ouvindo, ele disse a seus discípulos:"
+],
+[
+46,
+"jesus",
+"Tomai cuidado com os escribas, que querem andar roupas compridas, e amam as saudações nas praças, e as primeiras cadeiras nas sinagogas, e os primeiros assentos nos jantares."
+],
+[
+47,
+"jesus",
+"Que devoram as casas das viúvas, e fingem fazer longas orações. Estes receberão mais grave condenação."
+]
+]
+}

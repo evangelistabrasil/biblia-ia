@@ -1,0 +1,271 @@
+{
+"livro": "João",
+"cap": 10,
+"novos": {
+"judeus": {
+"nome": "Os judeus",
+"genero": "M"
+},
+"outros_judeus": {
+"nome": "Outros judeus",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"jesus",
+"Em verdade, em verdade vos digo, que aquele que no curral das ovelhas não entra pela porta, mas sobe por outra parte, é ladrão, e assaltante."
+],
+[
+2,
+"jesus",
+"Mas aquele que entra pela porta é o pastor de ovelhas."
+],
+[
+3,
+"jesus",
+"A este o porteiro abre, e as ovelhas ouvem sua voz, e a suas ovelhas chama nome por nome, e as leva fora."
+],
+[
+4,
+"jesus",
+"E quando tira fora suas ovelhas, vai adiante delas, e as ovelhas o seguem, porque conhecem sua voz."
+],
+[
+5,
+"jesus",
+"Mas ao estranho em maneira nenhuma seguirão, ao invés disso dele fugirão; porque não conhecem a voz dos estranhos."
+],
+[
+6,
+"narrador",
+"Esta parábola Jesus lhes disse; porém eles não entenderam que era o que lhes falava."
+],
+[
+7,
+"narrador",
+"Voltou pois Jesus a lhes dizer:"
+],
+[
+7,
+"jesus",
+"Em verdade, em verdade vos digo, que sou a porta das ovelhas."
+],
+[
+8,
+"jesus",
+"Todos quantos vieram antes de mim, são ladrões e assaltantes; mas as ovelhas não os ouviram."
+],
+[
+9,
+"jesus",
+"Eu sou a porta; se alguém entrar por mim, será salvo; e entrará, e sairá, e achará pasto."
+],
+[
+10,
+"jesus",
+"O ladrão não vem, senão para roubar, matar, e destruir; eu vim para que tenham vida, e [a] tenham em abundância."
+],
+[
+11,
+"jesus",
+"Eu sou o bom Pastor; o bom Pastor dá sua vida pelas ovelhas."
+],
+[
+12,
+"jesus",
+"Mas o contratado a dinheiro, e que não é o pastor, a quem as ovelhas não pertencem, vê o lobo vir, deixa as ovelhas, e foge; o lobo as captura, e dispersa as ovelhas."
+],
+[
+13,
+"jesus",
+"E o contratado foge, porque é contratado, e não tem cuidado das ovelhas."
+],
+[
+14,
+"jesus",
+"Eu sou o bom Pastor, e conheço as minhas, e pelas minhas sou conhecido."
+],
+[
+15,
+"jesus",
+"Como o Pai me conhece, assim também também eu conheço o Pai; e dou a minha vida pelas ovelhas."
+],
+[
+16,
+"jesus",
+"Ainda tenho outras ovelhas que não são deste curral; a estas também me convém trazer, e ouvirão minha voz, e haverá um rebanho, [e] um pastor."
+],
+[
+17,
+"jesus",
+"Por isso o Pai me ama, porque dou a minha vida para tomá-la de volta."
+],
+[
+18,
+"jesus",
+"Ninguém a tira de mim, mas eu de mim mesmo a dou; tenho poder para a dar, e tenho poder para tomá-la de volta. Este mandamento recebi de meu Pai."
+],
+[
+19,
+"narrador",
+"Voltou, pois, a haver divisão entre os judeus, por causa dessas palavras."
+],
+[
+20,
+"narrador",
+"E muitos deles diziam:"
+],
+[
+20,
+"judeus",
+"Ele tem demônio, e está fora de si; para que o ouvis?"
+],
+[
+21,
+"narrador",
+"Outros diziam:"
+],
+[
+21,
+"outros_judeus",
+"Estas palavras não são de um endemoninhado; por acaso pode um demônio dar vista aos cegos?"
+],
+[
+22,
+"narrador",
+"E era a festa da renovação [do Templo] em Jerusalém, e era inverno."
+],
+[
+23,
+"narrador",
+"E andava Jesus passeando no Templo, na entrada de Salomão."
+],
+[
+24,
+"narrador",
+"Rodearam-no, então, os Judeus, e lhe disseram:"
+],
+[
+24,
+"judeus",
+"Até quando farás nossa alma em dúvida? Se tu és o Cristo, dize-nos abertamente."
+],
+[
+25,
+"narrador",
+"Respondeu-lhes Jesus:"
+],
+[
+25,
+"jesus",
+"Já vos tenho dito, e não credes. As obras que eu faço em nome de meu Pai, essas testemunham de mim."
+],
+[
+26,
+"jesus",
+"Mas vós não credes, porque não sois de minhas ovelhas, como já vos tenho dito."
+],
+[
+27,
+"jesus",
+"Minhas ovelhas ouvem minha voz, e eu as conheço, e elas me seguem."
+],
+[
+28,
+"jesus",
+"E eu lhes dou a vida eterna, e para sempre não perecerão, e ninguém as arrancará de minha mão."
+],
+[
+29,
+"jesus",
+"Meu Pai, que [as] deu para mim, é maior que todos; e ninguém pode arrancá-las da mão de meu Pai."
+],
+[
+30,
+"jesus",
+"Eu e o Pai somos um."
+],
+[
+31,
+"narrador",
+"Voltaram pois os Judeus a tomar pedras para o apedrejarem."
+],
+[
+32,
+"narrador",
+"Respondeu-lhes Jesus:"
+],
+[
+32,
+"jesus",
+"Muitas boas obras de meu Pai vos tenho mostrado; por qual obra destas me apedrejais?"
+],
+[
+33,
+"narrador",
+"Responderam-lhe os judeus dizendo:"
+],
+[
+33,
+"judeus",
+"Por boa obra não te apedrejamos, mas pela blasfêmia; e porque sendo tu homem, a ti mesmo te fazes Deus."
+],
+[
+34,
+"narrador",
+"Respondeu-lhes Jesus:"
+],
+[
+34,
+"jesus",
+"Não está escrito em vossa Lei: Eu disse: Sois deuses?"
+],
+[
+35,
+"jesus",
+"Pois se [a Lei] chamou deuses a aqueles, para quem a palavra de Deus foi feita, (e a Escritura não pode ser quebrada);"
+],
+[
+36,
+"jesus",
+"[A mim] ,a quem o Pai santificou, e ao mundo enviou, dizeis vós: Blasfemas; porque disse: Sou Filho de Deus?"
+],
+[
+37,
+"jesus",
+"Se não faço as obras de meu Pai, não creiais em mim."
+],
+[
+38,
+"jesus",
+"Porém se eu as faço, e não credes em mim, crede nas obras; para que conheçais e creiais que o Pai está em mim, e eu nele."
+],
+[
+39,
+"narrador",
+"Então procuravam outra vez prendê-lo; e ele saiu de suas mãos."
+],
+[
+40,
+"narrador",
+"E voltou a ir para o outro lado do Jordão, ao lugar onde João primeiro batizava; e ficou ali."
+],
+[
+41,
+"narrador",
+"E muitos vinham a ele, e diziam:"
+],
+[
+41,
+"multidao",
+"Em verdade que nenhum sinal fez João; mas tudo quanto João disse deste era verdade."
+],
+[
+42,
+"narrador",
+"E muitos ali creram nele."
+]
+]
+}

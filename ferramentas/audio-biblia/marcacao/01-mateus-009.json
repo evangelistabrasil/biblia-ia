@@ -1,0 +1,348 @@
+{
+"livro": "Mateus",
+"cap": 9,
+"novos": {
+"escribas": {
+"nome": "Os escribas",
+"genero": "M"
+},
+"discipulos_joao": {
+"nome": "Os discípulos de João",
+"genero": "M"
+},
+"chefe_sinagoga": {
+"nome": "O chefe da sinagoga",
+"genero": "M"
+},
+"mulher_enferma": {
+"nome": "A mulher enferma",
+"genero": "F"
+},
+"dois_cegos": {
+"nome": "Os dois cegos",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Então ele entrou no barco, passou para a outra margem, e veio à sua própria cidade."
+],
+[
+2,
+"narrador",
+"E eis que lhe trouxeram um paralítico, deitado em um leito. Quando Jesus viu a fé deles, disse ao paralítico:"
+],
+[
+2,
+"jesus",
+"Tem bom ânimo, filho! Teus pecados são perdoados."
+],
+[
+3,
+"narrador",
+"E eis que alguns dos escribas disseram entre si:"
+],
+[
+3,
+"escribas",
+"Ele blasfema."
+],
+[
+4,
+"narrador",
+"Mas Jesus, conhecendo seus pensamentos, disse:"
+],
+[
+4,
+"jesus",
+"“Por que pensais o mal em vossos corações?"
+],
+[
+5,
+"jesus",
+"Pois o que é mais fácil? Dizer: ‘Teus pecados estão perdoados’, ou dizer: ‘Levanta-te, e anda’?"
+],
+[
+6,
+"jesus",
+"Ora, para que saibais que o Filho do homem tem autoridade na terra para perdoar pecados”,"
+],
+[
+6,
+"narrador",
+"(Ele, então, disse ao paralítico):"
+],
+[
+6,
+"jesus",
+"Levanta-te, toma o teu leito, e vai para tua casa."
+],
+[
+7,
+"narrador",
+"E este se levantou e foi para sua casa."
+],
+[
+8,
+"narrador",
+"Quando as multidões viram [isto] , ficaram maravilhadas, e glorificaram a Deus, que tinha dado tal autoridade aos homens."
+],
+[
+9,
+"narrador",
+"E Jesus, ao passar dali, viu um homem sentado na coletoria de impostos, chamado Mateus; e disse-lhe:"
+],
+[
+9,
+"jesus",
+"Segue-me."
+],
+[
+9,
+"narrador",
+"Então este se levantou e o seguiu."
+],
+[
+10,
+"narrador",
+"E aconteceu que, enquanto [Jesus] estava reclinado à mesa na casa [de Mateus] , eis que muitos publicanos e pecadores vieram e se reclinaram à mesa juntamente com Jesus e seus discípulos."
+],
+[
+11,
+"narrador",
+"E quando os fariseus viram [isto] , perguntaram aos seus discípulos:"
+],
+[
+11,
+"fariseus",
+"Por que o vosso Mestre come com publicanos e pecadores?"
+],
+[
+12,
+"narrador",
+"Porém Jesus ouviu, e respondeu-lhes:"
+],
+[
+12,
+"jesus",
+"Os que têm saúde não precisam de médico, mas sim os que estão doentes."
+],
+[
+13,
+"jesus",
+"Mas ide aprender o que significa: ‘Quero misericórdia, e não sacrifício’. Porque eu não vim chamar os justos, mas sim, os pecadores, ao arrependimento."
+],
+[
+14,
+"narrador",
+"Então os discípulos de João vieram a ele, e perguntaram:"
+],
+[
+14,
+"discipulos_joao",
+"Por que nós e os fariseus jejuamos muitas vezes, mas os teus discípulos não jejuam?"
+],
+[
+15,
+"narrador",
+"E Jesus lhes respondeu:"
+],
+[
+15,
+"jesus",
+"Podem, por acaso, os convidados do casamento andar tristes enquanto o noivo está com eles? Mas dias virão, quando o noivo lhes for tirado, e então jejuarão."
+],
+[
+16,
+"jesus",
+"E ninguém põe remendo de pano novo em roupa velha; porque tal remendo rasga a roupa, e o rompimento se torna pior."
+],
+[
+17,
+"jesus",
+"Nem põem vinho novo em odres velhos; pois senão os odres se rompem, o vinho se derrama, e os odres se perdem; mas põem o vinho novo em odres novos, e ambos juntamente se conservam."
+],
+[
+18,
+"narrador",
+"Enquanto ele lhes dizia estas coisas, eis que um chefe [de sinagoga] veio prostrar-se diante dele, e disse:"
+],
+[
+18,
+"chefe_sinagoga",
+"Minha filha faleceu ainda agora; mas vem, e põe tua mão sobre ela, e ela viverá."
+],
+[
+19,
+"narrador",
+"Então Jesus se levantou e o seguiu com seus discípulos."
+],
+[
+20,
+"narrador",
+"(Eis, porém, que uma mulher enferma de um fluxo de sangue havia doze anos veio por detrás [dele] , e tocou a borda de sua roupa;"
+],
+[
+21,
+"narrador",
+"Porque dizia consigo mesma:"
+],
+[
+21,
+"mulher_enferma",
+"Se eu tão-somente tocar a roupa dele, serei curada."
+],
+[
+22,
+"narrador",
+"Jesus se virou e a viu. Então disse:"
+],
+[
+22,
+"jesus",
+"Tem bom ânimo, filha, a tua fé te sarou."
+],
+[
+22,
+"narrador",
+"E desde aquela hora a mulher ficou com saúde.)"
+],
+[
+23,
+"narrador",
+"Quando Jesus chegou à casa daquele chefe, viu os tocadores de flauta e a multidão que fazia alvoroço,"
+],
+[
+24,
+"narrador",
+"E disse-lhes:"
+],
+[
+24,
+"jesus",
+"Retirai-vos, porque a menina não está morta, mas sim dormindo."
+],
+[
+24,
+"narrador",
+"E riram dele."
+],
+[
+25,
+"narrador",
+"Mas quando a multidão foi expulsa, ele entrou, pegou a mão dela, e a menina se levantou."
+],
+[
+26,
+"narrador",
+"E esta notícia se espalhou por toda aquela terra."
+],
+[
+27,
+"narrador",
+"E saindo Jesus dali, dois cegos o seguiram, gritando:"
+],
+[
+27,
+"dois_cegos",
+"Tem compaixão de nós, Filho de Davi!"
+],
+[
+28,
+"narrador",
+"E quando ele entrou em casa, os cegos vieram a ele. Jesus lhes perguntou:"
+],
+[
+28,
+"jesus",
+"Credes que posso fazer isto?"
+],
+[
+28,
+"narrador",
+"Eles lhe responderam:"
+],
+[
+28,
+"dois_cegos",
+"Sim, Senhor."
+],
+[
+29,
+"narrador",
+"Então tocou os olhos deles, dizendo:"
+],
+[
+29,
+"jesus",
+"Seja feito convosco conforme a vossa fé."
+],
+[
+30,
+"narrador",
+"E os olhos deles se abriram. Então Jesus os advertiu severamente, dizendo:"
+],
+[
+30,
+"jesus",
+"Tende o cuidado de que ninguém saiba disso."
+],
+[
+31,
+"narrador",
+"Porém eles saíram e divulgaram a notícia acerca dele por toda aquela terra."
+],
+[
+32,
+"narrador",
+"Enquanto eles saíam, eis que lhe trouxeram um homem mudo e endemoninhado."
+],
+[
+33,
+"narrador",
+"Quando o demônio foi expulso, o mudo passou a falar. Então as multidões ficaram maravilhadas, e disseram:"
+],
+[
+33,
+"multidao",
+"Nunca se viu algo assim em Israel!"
+],
+[
+34,
+"narrador",
+"Mas os fariseus diziam:"
+],
+[
+34,
+"fariseus",
+"É pelo chefe dos demônios que ele expulsa os demônios."
+],
+[
+35,
+"narrador",
+"Jesus percorria todas as cidades e aldeias, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando toda enfermidade e toda doença entre o povo."
+],
+[
+36,
+"narrador",
+"Quando ele viu as multidões, teve compaixão delas, porque andavam cansadas e desamparadas, como ovelhas que não têm pastor."
+],
+[
+37,
+"narrador",
+"Então disse aos seus discípulos:"
+],
+[
+37,
+"jesus",
+"Em verdade a colheita é grande, porém os trabalhadores são poucos."
+],
+[
+38,
+"jesus",
+"Portanto rogai ao Senhor da colheita que envie trabalhadores à sua colheita."
+]
+]
+}

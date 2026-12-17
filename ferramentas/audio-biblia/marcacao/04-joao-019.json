@@ -1,0 +1,365 @@
+{
+"livro": "João",
+"cap": 19,
+"novos": {
+"soldados": {
+"nome": "Os soldados",
+"genero": "M"
+},
+"chefes_sacerdotes": {
+"nome": "Os chefes dos sacerdotes",
+"genero": "M"
+},
+"judeus": {
+"nome": "Os judeus",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Então Pilatos tomou a Jesus, e [o] açoitou."
+],
+[
+2,
+"narrador",
+"E trançando os soldados uma coroa de espinhos, puseram-na sobre sua cabeça, e o vestiram de uma roupa vermelha."
+],
+[
+3,
+"narrador",
+"E diziam:"
+],
+[
+3,
+"soldados",
+"Tenhas alegria, Rei dos Judeus!"
+],
+[
+3,
+"narrador",
+"E davam-lhe bofetadas."
+],
+[
+4,
+"narrador",
+"Saiu pois Pilatos outra vez fora, e disse-lhes:"
+],
+[
+4,
+"pilatos",
+"Eis que eu o trago para fora [até] vós, para que saibais que nenhum crime acho nele."
+],
+[
+5,
+"narrador",
+"Jesus foi pois trazido para fora, levando a coroa de espinhos, e a roupa vermelha-roxa. E [Pilatos] disse-lhes:"
+],
+[
+5,
+"pilatos",
+"Eis aqui o homem."
+],
+[
+6,
+"narrador",
+"Quando então os chefes dos sacerdotes e os trabalhadores o viram, eles clamaram, dizendo:"
+],
+[
+6,
+"chefes_sacerdotes",
+"Crucifica [-o] ! Crucifica [-o] !"
+],
+[
+6,
+"narrador",
+"Disse-lhes Pilatos:"
+],
+[
+6,
+"pilatos",
+"Tomai-o vós, e crucificai [-o] ; porque eu nenhum crime acho nele."
+],
+[
+7,
+"narrador",
+"Responderam-lhe os Judeus:"
+],
+[
+7,
+"judeus",
+"Nós temos Lei, e segundo nossa Lei ele deve morrer, porque se fez Filho de Deus."
+],
+[
+8,
+"narrador",
+"Quando pois Pilatos ouviu esta palavra, ficou mais atemorizado."
+],
+[
+9,
+"narrador",
+"E entrou outra vez no tribunal, e disse a Jesus:"
+],
+[
+9,
+"pilatos",
+"De onde és tu?"
+],
+[
+9,
+"narrador",
+"Mas Jesus não lhe deu resposta."
+],
+[
+10,
+"narrador",
+"Disse-lhe pois Pilatos:"
+],
+[
+10,
+"pilatos",
+"Não falas comigo? Não sabes que tenho poder para te crucificar, e tenho poder para te soltar?"
+],
+[
+11,
+"narrador",
+"Respondeu Jesus:"
+],
+[
+11,
+"jesus",
+"Nenhum poder terias contra mim, se não te fosse dado de cima; portanto o que me entregou a ti tem maior pecado."
+],
+[
+12,
+"narrador",
+"Desde então Pilatos procurava soltá-lo; mas os Judeus clamavam, dizendo:"
+],
+[
+12,
+"judeus",
+"Se soltas a este, não és amigo de César; qualquer que se faz Rei, contradiz a César."
+],
+[
+13,
+"narrador",
+"Então Pilatos, ouvindo este dito, levou fora a Jesus, e sentou-se no tribunal, no lugar chamado Litóstrotos, [ou pavimento] ,e em hebraico Gabatá."
+],
+[
+14,
+"narrador",
+"E era a preparação da páscoa, e quase à hora sexta, e disse aos Judeus:"
+],
+[
+14,
+"pilatos",
+"Eis aqui vosso Rei!"
+],
+[
+15,
+"narrador",
+"Mas eles bradaram:"
+],
+[
+15,
+"judeus",
+"Tira, tira, crucifica-o!"
+],
+[
+15,
+"narrador",
+"Disse-lhes Pilatos: Crucificarei a vosso Rei?Responderam os chefes dos sacerdotes:"
+],
+[
+15,
+"chefes_sacerdotes",
+"Não temos [outro] rei, a não ser César."
+],
+[
+16,
+"narrador",
+"Então o entregou a eles, para que fosse crucificado. E tomaram a Jesus, e levaram [-no] ."
+],
+[
+17,
+"narrador",
+"E levando ele sua cruz, saiu para o [lugar] chamado a Caveira, que em hebraico se chama Gólgota."
+],
+[
+18,
+"narrador",
+"Onde o crucificaram, e com ele outros dois, um de cada lado, e a Jesus no meio."
+],
+[
+19,
+"narrador",
+"E Pilatos também escreveu um título, e o pôs encima da cruz, e estava [nele] escrito: JESUS NAZARENO, REI DOS JUDEUS."
+],
+[
+20,
+"narrador",
+"Leram pois muitos dos Judeus este título; porque o lugar onde Jesus estava crucificado era perto da cidade; e estava escrito em hebraico, em grego, [e] em latim."
+],
+[
+21,
+"narrador",
+"Diziam pois os chefes dos sacerdotes dos judeus a Pilatos:"
+],
+[
+21,
+"chefes_sacerdotes",
+"Não escrevas: Rei dos Judeus, mas que disse: Sou Rei dos Judeus."
+],
+[
+22,
+"narrador",
+"Respondeu Pilatos:"
+],
+[
+22,
+"pilatos",
+"O que escrevi, escrevi."
+],
+[
+23,
+"narrador",
+"Havendo pois os soldados crucificado a Jesus, tomaram suas roupas, e fizeram quatro partes, para cada soldado uma parte, e a túnica. E era a túnica sem costura, toda tecida desde cima [até baixo] ."
+],
+[
+24,
+"narrador",
+"Disseram pois uns aos outros:"
+],
+[
+24,
+"soldados",
+"Não a partamos, mas lancemos sortes sobre ela, de quem será;"
+],
+[
+24,
+"narrador",
+"para que se cumprisse a Escritura, que diz: Entre si partiram minhas roupas, e sobre minha veste lançaram sortes. Os soldados, pois, fizeram isto."
+],
+[
+25,
+"narrador",
+"E estavam junto à cruz de Jesus, sua mãe, e a irmã de sua mãe, Maria [mulher] de Cleofas, e Maria Madalena."
+],
+[
+26,
+"narrador",
+"E vendo Jesus a [sua] mãe, e ao discípulo a quem amava, que ali estava, disse a sua mãe:"
+],
+[
+26,
+"jesus",
+"Mulher, eis aí teu filho."
+],
+[
+27,
+"narrador",
+"Depois disse ao discípulo:"
+],
+[
+27,
+"jesus",
+"Eis aí tua mãe."
+],
+[
+27,
+"narrador",
+"E desde aquela hora o discípulo a recebeu em sua [casa] ."
+],
+[
+28,
+"narrador",
+"Depois disto, sabendo Jesus que já todas as coisas estavam feitas, para que a Escritura se cumprisse, ele disse:"
+],
+[
+28,
+"jesus",
+"Tenho sede."
+],
+[
+29,
+"narrador",
+"Estava pois ali um vaso cheio de vinagre, e encheram uma esponja de vinagre, e envolvendo-a com hissopo, levaram-na a sua boca."
+],
+[
+30,
+"narrador",
+"Quando pois Jesus tomou o vinagre, disse:"
+],
+[
+30,
+"jesus",
+"Está consumado;"
+],
+[
+30,
+"narrador",
+"e abaixando a cabeça, deu o Espírito."
+],
+[
+31,
+"narrador",
+"Os Judeus pois, para que os corpos não ficassem no sábado na cruz, pois era a preparação (porque era o grande dia do Sábado), suplicaram a Pilatos que as pernas deles fossem quebradas, e fossem tirados."
+],
+[
+32,
+"narrador",
+"Vieram pois os soldados, e na verdade quebraram as pernas do primeiro, e do outro, que fora crucificado com ele."
+],
+[
+33,
+"narrador",
+"Mas vindo a Jesus, [e] vendo-o já morto, não quebraram as suas pernas."
+],
+[
+34,
+"narrador",
+"Mas um dos soldados lhe furou com uma lança o lado, e logo saiu sangue e água."
+],
+[
+35,
+"narrador",
+"E o que viu isto, o testemunhou; e seu testemunho é verdadeiro, e sabe que é verdade o que diz, para que vós também creiais."
+],
+[
+36,
+"narrador",
+"Porque estas coisas aconteceram para que se cumprisse a Escritura [que diz] : Osso dele não será quebrado."
+],
+[
+37,
+"narrador",
+"E além disso, outra Escritura diz: Verão [aquele] a quem perfuraram."
+],
+[
+38,
+"narrador",
+"E depois José de Arimateia, (que era discípulo de Jesus, porém oculto por medo dos Judeus) suplicou a Pilatos que pudesse tirar o corpo de Jesus; e Pilatos permitiu. Veio pois e tirou o corpo de Jesus."
+],
+[
+39,
+"narrador",
+"E veio também Nicodemos, (aquele que antes de noite tinha vindo a Jesus) trazendo um composto de mirra e aloés, de quase cem arráteis."
+],
+[
+40,
+"narrador",
+"Tomaram pois o corpo de Jesus, e o envolveram em lençóis com as especiarias, como é costume dos judeus sepultarem."
+],
+[
+41,
+"narrador",
+"E havia um jardim naquele lugar onde fora crucificado; e no jardim [havia] um sepulcro novo, em que ainda nunca alguém havia sido posto."
+],
+[
+42,
+"narrador",
+"Ali pois (por causa da preparação [da páscoa] dos Judeus, e porque aquele sepulcro estava perto) puseram a Jesus."
+]
+]
+}

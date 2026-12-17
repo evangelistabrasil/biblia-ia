@@ -1,0 +1,481 @@
+{
+"livro": "João",
+"cap": 11,
+"novos": {
+"maria_de_betania": {
+"nome": "Maria de Betânia, irmã de Lázaro",
+"genero": "F"
+},
+"irmas_de_lazaro": {
+"nome": "As irmãs de Lázaro",
+"genero": "F"
+},
+"tome": {
+"nome": "Tomé",
+"genero": "M"
+},
+"judeus": {
+"nome": "Os judeus",
+"genero": "M"
+},
+"sacerdotes_e_fariseus": {
+"nome": "Os sacerdotes e os fariseus",
+"genero": "M"
+},
+"caifas": {
+"nome": "Caifás, o sumo sacerdote",
+"genero": "M"
+},
+"povo": {
+"nome": "O povo no Templo",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E estava doente um certo Lázaro, de Betânia, a aldeia de Maria e de sua irmã Marta."
+],
+[
+2,
+"narrador",
+"(E era Maria a que ungiu ao Senhor com o óleo, e com seus cabelos lhe limpou os pés; [a que] cujo irmão Lázaro era o que estava doente)."
+],
+[
+3,
+"narrador",
+"Enviaram pois suas irmãs [uma mensagem] a ele, dizendo:"
+],
+[
+3,
+"irmas_de_lazaro",
+"Senhor, eis que aquele a quem [tu] amas está doente."
+],
+[
+4,
+"narrador",
+"E ouvindo Jesus, disse:"
+],
+[
+4,
+"jesus",
+"Esta doença não é para morte, mas para glória de Deus; para que o Filho de Deus seja por ela glorificado."
+],
+[
+5,
+"narrador",
+"E Jesus amava a Marta, e a sua irmã, e a Lázaro."
+],
+[
+6,
+"narrador",
+"Quando, pois, ele ouviu que estava doente, ficou ainda dois dias no lugar onde estava."
+],
+[
+7,
+"narrador",
+"Então depois disto voltou a dizer aos discípulos:"
+],
+[
+7,
+"jesus",
+"Vamos outra vez à Judeia."
+],
+[
+8,
+"narrador",
+"Disseram-lhe os discípulos:"
+],
+[
+8,
+"discipulos",
+"Rabi, ainda agora os Judeus procuravam te apedrejar; e tu voltas novamente para lá?"
+],
+[
+9,
+"narrador",
+"Respondeu Jesus:"
+],
+[
+9,
+"jesus",
+"Não há doze horas no dia? Se alguém anda de dia, não tropeça, porque vê a luz deste mundo."
+],
+[
+10,
+"jesus",
+"Mas se alguém anda de noite, tropeça; porque nele não há luz."
+],
+[
+11,
+"narrador",
+"Ele falou estas coisas; e depois disto, disse-lhes:"
+],
+[
+11,
+"jesus",
+"Lázaro, nosso amigo, dorme; mas vou para despertá-lo do sono."
+],
+[
+12,
+"narrador",
+"Disseram pois seus discípulos:"
+],
+[
+12,
+"discipulos",
+"Senhor, se [ele] dorme, será salvo."
+],
+[
+13,
+"narrador",
+"Mas Jesus dizia [isto] de sua morte; porém eles pensavam que falava do repouso do sono."
+],
+[
+14,
+"narrador",
+"Então pois lhes disse Jesus claramente:"
+],
+[
+14,
+"jesus",
+"Lázaro está morto."
+],
+[
+15,
+"jesus",
+"E me alegro, por causa de vós, que eu não estivesse lá, para que creiais; porém vamos até ele."
+],
+[
+16,
+"narrador",
+"Disse pois Tomé, chamado o Dídimo, aos colegas discípulos:"
+],
+[
+16,
+"tome",
+"Vamos nós também, para que com ele morramos."
+],
+[
+17,
+"narrador",
+"Vindo pois Jesus, encontrou que já havia quatro dias que estava na sepultura."
+],
+[
+18,
+"narrador",
+"(E Betânia era como quase quinze estádios de Jerusalém)."
+],
+[
+19,
+"narrador",
+"E muitos dos judeus tinham vindo até Marta e Maria, para consolá-las por seu irmão."
+],
+[
+20,
+"narrador",
+"Ouvindo pois Marta que Jesus vinha, saiu-lhe ao encontro; mas Maria ficou sentada em casa."
+],
+[
+21,
+"narrador",
+"Disse pois Marta a Jesus:"
+],
+[
+21,
+"marta",
+"Senhor, se tu estivesses aqui, meu irmão não teria morrido."
+],
+[
+22,
+"marta",
+"Porém também sei agora, que tudo quanto pedires a Deus, Deus o dará a ti."
+],
+[
+23,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+23,
+"jesus",
+"Teu irmão ressuscitará."
+],
+[
+24,
+"narrador",
+"Marta lhe disse:"
+],
+[
+24,
+"marta",
+"Eu sei que ele ressuscitará, na ressurreição, no último dia."
+],
+[
+25,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+25,
+"jesus",
+"Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, viverá."
+],
+[
+26,
+"jesus",
+"E todo aquele que vive, e crê em mim, para sempre não morrerá. Crês nisto?"
+],
+[
+27,
+"narrador",
+"Disse-lhe ela:"
+],
+[
+27,
+"marta",
+"Sim, Senhor; já cri que tu és o Cristo, o Filho de Deus, que viria ao mundo."
+],
+[
+28,
+"narrador",
+"E dito isto, [ela] se foi, e chamou em segredo a Maria, sua irmã, dizendo:"
+],
+[
+28,
+"marta",
+"Aqui está o Mestre, e ele te chama."
+],
+[
+29,
+"narrador",
+"Ouvindo ela [isto] ,logo se levantou, e foi até ele."
+],
+[
+30,
+"narrador",
+"(Porque Jesus ainda não havia chegado à aldeia; mas estava no lugar onde Marta lhe saíra ao encontro)."
+],
+[
+31,
+"narrador",
+"Vendo pois os judeus que com ela estavam em casa, e a consolavam, que Maria com pressa se levantara, e saíra, seguiram-na, dizendo:"
+],
+[
+31,
+"judeus",
+"Ela vai para a sepultura, para chorar lá."
+],
+[
+32,
+"narrador",
+"Vindo pois Maria aonde Jesus estava, e vendo-o, caiu a seus pés, dizendo-lhe:"
+],
+[
+32,
+"maria_de_betania",
+"Senhor, se tu estivesses aqui, meu irmão não teria morrido."
+],
+[
+33,
+"narrador",
+"Quando Jesus a viu chorar, e aos judeus, que vinham chorando com ela, comoveu-se em espírito, e ficou perturbado."
+],
+[
+34,
+"narrador",
+"E disse:"
+],
+[
+34,
+"jesus",
+"Onde o pusestes?"
+],
+[
+34,
+"narrador",
+"Disseram-lhe:"
+],
+[
+34,
+"judeus",
+"Senhor, vem, e vê."
+],
+[
+35,
+"narrador",
+"Jesus chorou."
+],
+[
+36,
+"narrador",
+"Disseram pois os Judeus:"
+],
+[
+36,
+"judeus",
+"Vede como ele o amava!"
+],
+[
+37,
+"narrador",
+"E alguns deles disseram:"
+],
+[
+37,
+"judeus",
+"Não podia este, que abriu os olhos ao cego, ter feito também que este não morresse?"
+],
+[
+38,
+"narrador",
+"Comovendo-se pois Jesus outra vez em si mesmo, veio à sepultura; e era [esta] uma caverna, e estava uma pedra posta sobre ela."
+],
+[
+39,
+"narrador",
+"Disse Jesus:"
+],
+[
+39,
+"jesus",
+"Tirai a pedra."
+],
+[
+39,
+"narrador",
+"Marta, a irmã do morto, disse-lhe:"
+],
+[
+39,
+"marta",
+"Senhor, já cheira mal, porque já é de quatro dias."
+],
+[
+40,
+"narrador",
+"Jesus disse-lhe:"
+],
+[
+40,
+"jesus",
+"Não te disse, que se creres, verás a glória de Deus?"
+],
+[
+41,
+"narrador",
+"Tiraram, pois, a pedra de onde o morto jazia. E Jesus levantou os olhos para cima, e disse:"
+],
+[
+41,
+"jesus",
+"Pai, graças te dou, porque me tens ouvido."
+],
+[
+42,
+"jesus",
+"Porém eu bem sabia que sempre me ouves; mas por causa da multidão, que está ao redor, [assim] disse; para que creiam que tu me enviaste."
+],
+[
+43,
+"narrador",
+"E havendo dito isto, clamou com grande voz:"
+],
+[
+43,
+"jesus",
+"Lázaro, sai fora."
+],
+[
+44,
+"narrador",
+"E o que estava morto saiu, [com] as mãos e os pés atados, e seu rosto envolto em um lenço. Disse-lhes Jesus:"
+],
+[
+44,
+"jesus",
+"Desatai-o, e deixai-o ir."
+],
+[
+45,
+"narrador",
+"Pelo que, muitos dos Judeus, que tinham vindo a Maria, e haviam visto o que Jesus fizera, creram nele."
+],
+[
+46,
+"narrador",
+"Mas alguns deles foram aos fariseus, e lhes disseram o que Jesus havia feito."
+],
+[
+47,
+"narrador",
+"Então os sacerdotes e os fariseus juntaram o supremo conselho, e disseram:"
+],
+[
+47,
+"sacerdotes_e_fariseus",
+"Que faremos? Porque este homem faz muitos sinais."
+],
+[
+48,
+"sacerdotes_e_fariseus",
+"Se assim o deixamos, todos crerão nele, e virão os romanos, e nos tomarão tanto o lugar quanto a nação."
+],
+[
+49,
+"narrador",
+"E Caifás, um deles, que era sumo sacerdote daquele ano, lhes disse:"
+],
+[
+49,
+"caifas",
+"Vós nada sabeis;"
+],
+[
+50,
+"caifas",
+"Nem considerais que nos convém, que um homem morra pelo povo, e toda a nação não pereça."
+],
+[
+51,
+"narrador",
+"E ele não disse isto de si mesmo; mas que, como era o sumo sacerdote daquele ano, profetizou que Jesus morreria pelo povo."
+],
+[
+52,
+"narrador",
+"E não somente por aquele povo, mas também para que juntasse em um aos filhos de Deus, que estavam dispersos."
+],
+[
+53,
+"narrador",
+"Então desde aquele dia se aconselhavam juntos para o matarem."
+],
+[
+54,
+"narrador",
+"De maneira que Jesus já não andava mais abertamente entre os judeus, mas foi-se dali para a terra junto ao deserto, a uma cidade chamada Efraim; e ali andava com seus discípulos."
+],
+[
+55,
+"narrador",
+"E estava perto a páscoa dos judeus, e muitos daquela terra subiram a Jerusalém antes da páscoa, para se purificarem."
+],
+[
+56,
+"narrador",
+"Buscavam pois a Jesus, e diziam uns aos outros estando no Templo:"
+],
+[
+56,
+"povo",
+"Que vos parece? Que ele não virá à festa?"
+],
+[
+57,
+"narrador",
+"E os sacerdotes e os fariseus tinham dado ordem de que, se alguém soubesse onde ele estava, o denunciasse, para que o pudessem prender."
+]
+]
+}

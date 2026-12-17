@@ -1,0 +1,583 @@
+{
+"livro": "Lucas",
+"cap": 22,
+"novos": {
+"serva": {
+"nome": "A serva",
+"genero": "F"
+},
+"homem_acusador": {
+"nome": "Um homem que acusa Pedro",
+"genero": "M"
+},
+"outro_acusador": {
+"nome": "Outro homem que acusa Pedro",
+"genero": "M"
+},
+"guardas": {
+"nome": "Os homens que prenderam Jesus",
+"genero": "M"
+},
+"conselho": {
+"nome": "O supremo conselho (anciãos, chefes dos sacerdotes e escribas)",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Estava perto a festa dos pães sem fermento, chamada de páscoa."
+],
+[
+2,
+"narrador",
+"E os chefes dos sacerdotes, e os escribas procuravam um meio de o matar, pois eles temiam ao povo."
+],
+[
+3,
+"narrador",
+"E Satanás entrou no Judas que era chamado Iscariotes, que era um dos doze."
+],
+[
+4,
+"narrador",
+"E foi, e falou com os chefes dos sacerdotes e os oficiais, sobre como [o] entregaria para eles."
+],
+[
+5,
+"narrador",
+"E [estes] se alegraram, e concordaram em lhe dar dinheiro."
+],
+[
+6,
+"narrador",
+"E [lhes] prometeu, e buscava oportunidade para o entregar quando não houvesse uma multidão."
+],
+[
+7,
+"narrador",
+"E veio o dia dos [pães] sem fermento, em que se devia fazer o sacrifício da páscoa."
+],
+[
+8,
+"narrador",
+"E [Jesus] mandou a Pedro, e a João, dizendo:"
+],
+[
+8,
+"jesus",
+"Ide, preparai-nos a páscoa, para que [a] comamos."
+],
+[
+9,
+"narrador",
+"E eles lhe disseram:"
+],
+[
+9,
+"discipulos",
+"Onde queres que [a] preparemos?"
+],
+[
+10,
+"narrador",
+"E ele lhes disse:"
+],
+[
+10,
+"jesus",
+"Eis que, quando entrardes na cidade, um homem com um vaso de água vos encontrará; segui-o até a casa onde ele entrar."
+],
+[
+11,
+"jesus",
+"E direis ao dono da casa: O Mestre te diz: Onde está o salão onde comerei a páscoa com meus discípulos?"
+],
+[
+12,
+"jesus",
+"Então ele vos mostrará um grande salão já arrumado; preparai-a ali."
+],
+[
+13,
+"narrador",
+"E indo eles, acharam como lhes tinha dito; e prepararam a páscoa."
+],
+[
+14,
+"narrador",
+"E vinda a hora, sentou-se [à mesa] ,e com ele os doze apóstolos."
+],
+[
+15,
+"narrador",
+"E disse-lhes:"
+],
+[
+15,
+"jesus",
+"Muito desejei comer convosco esta páscoa, antes que eu sofra."
+],
+[
+16,
+"jesus",
+"Porque eu vos digo, que dela não mais comerei, até que [isto] se cumpra no Reino de Deus."
+],
+[
+17,
+"narrador",
+"E tomando o copo, e tendo agradecido [a Deus] ,disse:"
+],
+[
+17,
+"jesus",
+"Tomai-o, e reparti [-o] entre vós."
+],
+[
+18,
+"jesus",
+"Porque vos digo, que do fruto da videira eu não beberei, até que o Reino de Deus venha."
+],
+[
+19,
+"narrador",
+"E tomando o pão, e tendo agradecido [a Deus] ,partiu-o, e o deu a eles, dizendo:"
+],
+[
+19,
+"jesus",
+"Isto é o meu corpo, que é dado por vós; fazei isto em memória de mim."
+],
+[
+20,
+"narrador",
+"De modo semelhante também com o copo, depois da ceia, disse:"
+],
+[
+20,
+"jesus",
+"Este copo [é] o Novo Testamento em meu sangue, que é derramado por vós."
+],
+[
+21,
+"jesus",
+"Porém eis que a mão do que me trai [está] comigo à mesa."
+],
+[
+22,
+"jesus",
+"E realmente o Filho do homem vai conforme o que está determinado; mas ai daquele homem por quem é traído!"
+],
+[
+23,
+"narrador",
+"E começaram a perguntar entre si, qual deles seria o que faria isto."
+],
+[
+24,
+"narrador",
+"E houve também uma briga entre eles, sobre qual deles era considerado o maior."
+],
+[
+25,
+"narrador",
+"E [Jesus] lhes disse:"
+],
+[
+25,
+"jesus",
+"Os reis dos gentios os dominam, e os que exercem autoridade sobre eles são chamados de benfeitores;"
+],
+[
+26,
+"jesus",
+"Mas não [seja] assim entre vós; antes o maior de vós seja como o menor; e o que lidera, como o que serve."
+],
+[
+27,
+"jesus",
+"Porque qual é maior? O que se senta [à mesa] ,ou o que serve? Por acaso não é o que se senta [à mesa] ? Porém eu estou entre vós como aquele que serve."
+],
+[
+28,
+"jesus",
+"E vós sois os que tendes permanecido comigo em minhas tentações."
+],
+[
+29,
+"jesus",
+"E eu vos determino um Reino, assim como meu pai o determinou a mim."
+],
+[
+30,
+"jesus",
+"Para que em meu Reino, comais e bebais à minha mesa; e vos senteis sobre tronos, julgando as doze tribos de Israel."
+],
+[
+31,
+"narrador",
+"Disse também o Senhor:"
+],
+[
+31,
+"jesus",
+"Simão, Simão; eis que Satanás vos pediu, para [vos] peneirar como trigo;"
+],
+[
+32,
+"jesus",
+"Mas eu roguei por ti, que tua fé não se acabe; e quando tu te converteres, fortaleça teus irmãos."
+],
+[
+33,
+"narrador",
+"E ele lhe disse:"
+],
+[
+33,
+"pedro",
+"Senhor, estou preparado para ir contigo até à prisão, e à morte."
+],
+[
+34,
+"narrador",
+"Mas ele disse:"
+],
+[
+34,
+"jesus",
+"Pedro, eu te digo que hoje o galo não cantará, antes que me negues três vezes que me conheces."
+],
+[
+35,
+"narrador",
+"E disse a eles:"
+],
+[
+35,
+"jesus",
+"Quando vos mandei sem bolsa, e sem sacola, e sem sandálias, por acaso algo vos faltou?E"
+],
+[
+35,
+"narrador",
+"disseram:"
+],
+[
+35,
+"discipulos",
+"Nada."
+],
+[
+36,
+"narrador",
+"Então, ele lhes disse:"
+],
+[
+36,
+"jesus",
+"Mas agora, quem tem bolsa, tome-a, como também a sacola; e o que não tem espada, venda sua roupa, e compre uma."
+],
+[
+37,
+"jesus",
+"Porque eu vos digo, que ainda é necessário que se cumpra em mim aquilo que está escrito: E ele foi contado com os malfeitores. Porque aquilo que é sobre mim tem que se cumprir."
+],
+[
+38,
+"narrador",
+"E eles disseram:"
+],
+[
+38,
+"discipulos",
+"Senhor, eis aqui duas espadas.E"
+],
+[
+38,
+"narrador",
+"ele lhes disse:"
+],
+[
+38,
+"jesus",
+"É o suficiente."
+],
+[
+39,
+"narrador",
+"E saindo, foi, como de costume, para o monte das Oliveiras; e os seus discípulos também o seguiram."
+],
+[
+40,
+"narrador",
+"E quando chegou a aquele lugar, disse-lhes:"
+],
+[
+40,
+"jesus",
+"Orai para que não entreis em tentação."
+],
+[
+41,
+"narrador",
+"E se afastou deles, [à distância] de um tiro de pedra. E pondo-se de joelhos, orava,"
+],
+[
+42,
+"narrador",
+"Dizendo:"
+],
+[
+42,
+"jesus",
+"Pai, se tu quiseres, passa este copo de mim; porém não se faça minha vontade, mas a tua."
+],
+[
+43,
+"narrador",
+"E apareceu-lhe um anjo do céu, que o fortalecia."
+],
+[
+44,
+"narrador",
+"E estando em angústia, orava mais intensamente. E seu suor se fez como gotas de sangue, que desciam até o chão."
+],
+[
+45,
+"narrador",
+"E ele, levantando-se da oração, veio a seus discípulos, e os achou dormindo por causa da tristeza."
+],
+[
+46,
+"narrador",
+"E disse-lhes:"
+],
+[
+46,
+"jesus",
+"Por que estais dormindo? Levantai-vos, e orai, para que não entreis em tentação."
+],
+[
+47,
+"narrador",
+"E enquanto ele ainda estava falando, eis que uma multidão [chegou] ; e um dos doze, o que se chamava Judas, ia adiante deles, e se aproximou de Jesus, para o beijar."
+],
+[
+48,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+48,
+"jesus",
+"Judas, com um beijo trais ao Filho do homem?"
+],
+[
+49,
+"narrador",
+"E os que estavam com ele, vendo o que iria acontecer, disseram-lhe:"
+],
+[
+49,
+"discipulos",
+"Senhor, feriremos com a espada?"
+],
+[
+50,
+"narrador",
+"E um deles feriu a um servo do chefe dos sacerdotes, e cortou-lhe a orelha direita."
+],
+[
+51,
+"narrador",
+"E respondendo Jesus, disse:"
+],
+[
+51,
+"jesus",
+"Para com isto!"
+],
+[
+51,
+"narrador",
+"E tocando-lhe a orelha, o curou."
+],
+[
+52,
+"narrador",
+"E disse Jesus aos chefes dos sacerdotes, e aos oficiais do Templo, e aos anciãos, que tinham vindo contra ele:"
+],
+[
+52,
+"jesus",
+"Como [se eu fosse] ladrão, saístes com espadas e bastões?"
+],
+[
+53,
+"jesus",
+"Estando eu convosco todo dia no Templo, contra mim não me prendestes; mas esta é a vossa hora, e [sob] a autoridade das trevas."
+],
+[
+54,
+"narrador",
+"E prendendo-o, [o] trouxeram e o puseram na casa do sumo sacerdote. E Pedro [o] seguia de longe."
+],
+[
+55,
+"narrador",
+"E acenderam fogo no meio do pátio, e sentaram-se juntos, e Pedro se sentou entre eles."
+],
+[
+56,
+"narrador",
+"E uma serva, vendo-o sentado junto ao fogo, fixando o olhos nele, disse:"
+],
+[
+56,
+"serva",
+"Este também estava com ele."
+],
+[
+57,
+"narrador",
+"Porém ele o negou, dizendo:"
+],
+[
+57,
+"pedro",
+"Mulher, eu não o conheço."
+],
+[
+58,
+"narrador",
+"E pouco depois, outro o viu, e disse:"
+],
+[
+58,
+"homem_acusador",
+"Também tu és um deles."
+],
+[
+59,
+"narrador",
+"E quando já tinha passado quase uma hora, outro afirmava, dizendo:"
+],
+[
+59,
+"outro_acusador",
+"Verdadeiramente também este estava com ele, porque também é galileu."
+],
+[
+60,
+"narrador",
+"E Pedro disse:"
+],
+[
+60,
+"pedro",
+"Homem, não sei o que dizes.E"
+],
+[
+60,
+"narrador",
+"logo, estando ele ainda falando, cantou o galo."
+],
+[
+61,
+"narrador",
+"E o Senhor, virando-se, olhou para Pedro; e Pedro se lembrou da palavra do Senhor, como lhe tinha dito: Antes que o galo cante, tu me negarás três vezes."
+],
+[
+62,
+"narrador",
+"E Pedro, saindo, chorou amargamente."
+],
+[
+63,
+"narrador",
+"E os homens que tinham prendido a Jesus zombavam dele, ferindo-o;"
+],
+[
+64,
+"narrador",
+"E cobrindo-o, feriam-no no rosto; e perguntavam-lhe, dizendo:"
+],
+[
+64,
+"guardas",
+"Profetiza, quem é o que te feriu?"
+],
+[
+65,
+"narrador",
+"E diziam muitas outras coisas contra ele, insultando-o."
+],
+[
+66,
+"narrador",
+"E quando já era de dia, juntaram-se os anciãos do povo, e os chefes dos sacerdotes, e os escribas, e o trouxeram ao supremo conselho,"
+],
+[
+67,
+"narrador",
+"dizendo,"
+],
+[
+67,
+"conselho",
+"Tu és o Cristo? Dize-nos."
+],
+[
+67,
+"narrador",
+"E ele lhes disse:"
+],
+[
+67,
+"jesus",
+"Se eu vos disser, não o crereis."
+],
+[
+68,
+"jesus",
+"E também se eu perguntar, não me respondereis, nem [me] soltareis."
+],
+[
+69,
+"jesus",
+"A partir de agora o Filho do homem se sentará à direita do poder de Deus."
+],
+[
+70,
+"narrador",
+"E todos disseram:"
+],
+[
+70,
+"conselho",
+"Então tu és o Filho de Deus?E"
+],
+[
+70,
+"narrador",
+"ele lhes disse:"
+],
+[
+70,
+"jesus",
+"Vós dizeis que eu sou."
+],
+[
+71,
+"narrador",
+"E eles disseram:"
+],
+[
+71,
+"conselho",
+"Para que precisamos de mais testemunho? Pois nós mesmos o ouvimos de sua boca."
+]
+]
+}

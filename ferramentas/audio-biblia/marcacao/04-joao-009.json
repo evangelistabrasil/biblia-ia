@@ -1,0 +1,435 @@
+{
+"livro": "João",
+"cap": 9,
+"novos": {
+"cego": {
+"nome": "O homem que era cego",
+"genero": "M"
+},
+"vizinhos": {
+"nome": "Os vizinhos",
+"genero": "M"
+},
+"pais_do_cego": {
+"nome": "Os pais do cego",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E indo [Jesus] passando, viu a um homem cego desde o nascimento."
+],
+[
+2,
+"narrador",
+"E seus discípulos lhe perguntaram, dizendo:"
+],
+[
+2,
+"discipulos",
+"Rabi, quem pecou? Este, ou seus pais, para que nascesse cego?"
+],
+[
+3,
+"narrador",
+"Respondeu Jesus:"
+],
+[
+3,
+"jesus",
+"Nem este pecou, nem seus pais; mas sim para que as obras de Deus nele se manifestem."
+],
+[
+4,
+"jesus",
+"A mim me convém trabalhar as obras daquele que me enviou, enquanto é dia; a noite vem, quando ninguém pode trabalhar."
+],
+[
+5,
+"jesus",
+"Enquanto estiver no mundo, eu sou a luz do mundo."
+],
+[
+6,
+"narrador",
+"Dito isto, cuspiu em terra, e fez lama do cuspe, e untou com aquela lama os olhos do cego."
+],
+[
+7,
+"narrador",
+"E disse-lhe:"
+],
+[
+7,
+"jesus",
+"Vai, lava-te no tanque de Siloé"
+],
+[
+7,
+"narrador",
+"(que se traduz Enviado). Foi pois, e lavou-se; e voltou vendo."
+],
+[
+8,
+"narrador",
+"Então os vizinhos, e os que de antes o viram que era cego, diziam:"
+],
+[
+8,
+"vizinhos",
+"Não é este aquele que estava sentado, e mendigava?"
+],
+[
+9,
+"narrador",
+"Outros diziam:"
+],
+[
+9,
+"vizinhos",
+"É este."
+],
+[
+9,
+"narrador",
+"E outros:"
+],
+[
+9,
+"vizinhos",
+"Parece-se com ele."
+],
+[
+9,
+"narrador",
+"Ele dizia:"
+],
+[
+9,
+"cego",
+"Sou eu."
+],
+[
+10,
+"narrador",
+"Então lhe diziam:"
+],
+[
+10,
+"vizinhos",
+"Como teus olhos se abriram?"
+],
+[
+11,
+"narrador",
+"Respondeu ele, e disse:"
+],
+[
+11,
+"cego",
+"Aquele homem chamado Jesus fez lama, untou meus olhos, e me disse: Vai ao tanque de Siloé, e lava-te. E fui, e me lavei, e vi."
+],
+[
+12,
+"narrador",
+"Disseram-lhe, pois:"
+],
+[
+12,
+"vizinhos",
+"Onde ele está?"
+],
+[
+12,
+"narrador",
+"Disse ele:"
+],
+[
+12,
+"cego",
+"Não sei."
+],
+[
+13,
+"narrador",
+"Levaram aos Fariseus o ex-cego."
+],
+[
+14,
+"narrador",
+"E era sábado, quando Jesus fez a lama, e abriu os olhos dele."
+],
+[
+15,
+"narrador",
+"Então voltaram também os Fariseus a perguntar-lhe como vira, e ele lhes disse:"
+],
+[
+15,
+"cego",
+"Pôs lama sobre os meus olhos, e me lavei, e vejo."
+],
+[
+16,
+"narrador",
+"Então que alguns dos Fariseus diziam:"
+],
+[
+16,
+"fariseus",
+"Este homem não é de Deus, pois não guarda o sábado."
+],
+[
+16,
+"narrador",
+"Outros diziam:"
+],
+[
+16,
+"fariseus",
+"Como pode um homem pecador fazer tais sinais?"
+],
+[
+16,
+"narrador",
+"E havia divisão entre eles."
+],
+[
+17,
+"narrador",
+"Voltaram a dizer ao cego:"
+],
+[
+17,
+"fariseus",
+"Tu que dizes dele, que abriu teus olhos?"
+],
+[
+17,
+"narrador",
+"E ele disse:"
+],
+[
+17,
+"cego",
+"Que é profeta."
+],
+[
+18,
+"narrador",
+"Portanto os judeus não criam nele, de que houvesse sido cego, e [passasse a] ver, até que chamaram aos pais dos que [passou a] ver."
+],
+[
+19,
+"narrador",
+"E perguntaram-lhes, dizendo:"
+],
+[
+19,
+"fariseus",
+"É este vosso filho, aquele que dizeis que nasceu cego? Como pois agora vê?"
+],
+[
+20,
+"narrador",
+"Responderam-lhes seus pais, e disseram:"
+],
+[
+20,
+"pais_do_cego",
+"Sabemos que este é nosso filho, e que nasceu cego;"
+],
+[
+21,
+"pais_do_cego",
+"Mas como agora ele vê, não sabemos; ou, quem lhe abriu os olhos, não sabemos; ele tem idade [suficiente] ,perguntai a ele, ele falará por si mesmo."
+],
+[
+22,
+"narrador",
+"Isto disseram seus pais, pois temiam aos judeus. Porque já os Judeus tinham combinado, que se alguém confessasse que ele era o Cristo, seria expulso da sinagoga."
+],
+[
+23,
+"narrador",
+"Por isso disseram seus pais:"
+],
+[
+23,
+"pais_do_cego",
+"Ele tem idade [suficiente] ,perguntai a ele."
+],
+[
+24,
+"narrador",
+"Chamaram pois segunda vez ao homem que era cego, e disseram-lhe:"
+],
+[
+24,
+"fariseus",
+"Dá glória a Deus; nós sabemos que esse homem é pecador."
+],
+[
+25,
+"narrador",
+"Respondeu pois ele, e disse:"
+],
+[
+25,
+"cego",
+"Se é pecador, não o sei; uma coisa sei, que havendo eu sido cego, agora vejo."
+],
+[
+26,
+"narrador",
+"E voltaram a lhe dizer:"
+],
+[
+26,
+"fariseus",
+"O que ele te fez? Como ele abriu os teus olhos?"
+],
+[
+27,
+"narrador",
+"Ele lhes respondeu:"
+],
+[
+27,
+"cego",
+"Eu já vos disse, e ainda não o ouvistes; para que quereis voltar a ouvir? Por acaso vós também quereis ser discípulos dele?"
+],
+[
+28,
+"narrador",
+"Então lhe insultaram, e disseram:"
+],
+[
+28,
+"fariseus",
+"Tu sejas discípulo dele; mas nós somos discípulos de Moisés."
+],
+[
+29,
+"fariseus",
+"Bem sabemos nós que Deus falou a Moisés; mas este nem de onde é, não sabemos."
+],
+[
+30,
+"narrador",
+"Aquele homem respondeu, e disse-lhes:"
+],
+[
+30,
+"cego",
+"Porque nisto está a maravilha: que vós não sabeis de onde ele é; e a mim abriu meus olhos!"
+],
+[
+31,
+"cego",
+"E bem sabemos que Deus não dá ouvidos aos pecadores; mas se alguém é temente a Deus, e faz sua vontade, a este dá ouvidos."
+],
+[
+32,
+"cego",
+"Desde o princípio dos tempos nunca se ouviu de que alguém que tenha aberto os olhos de um que tenha nascido cego."
+],
+[
+33,
+"cego",
+"Se este não fosse vindo de Deus, nada poderia fazer."
+],
+[
+34,
+"narrador",
+"Eles responderam, e lhe disseram:"
+],
+[
+34,
+"fariseus",
+"Tu és todo nascido em pecados, e nos ensina?"
+],
+[
+34,
+"narrador",
+"E o lançaram fora."
+],
+[
+35,
+"narrador",
+"Ouviu Jesus que o haviam lançado fora, e achando-o, disse-lhe:"
+],
+[
+35,
+"jesus",
+"Crês tu no Filho de Deus?"
+],
+[
+36,
+"narrador",
+"Respondeu ele, e disse:"
+],
+[
+36,
+"cego",
+"Quem é, Senhor, para que nele creia?"
+],
+[
+37,
+"narrador",
+"E disse-lhe Jesus:"
+],
+[
+37,
+"jesus",
+"Tu já o tens visto; e este é o que fala contigo."
+],
+[
+38,
+"narrador",
+"E ele disse:"
+],
+[
+38,
+"cego",
+"Creio, Senhor;"
+],
+[
+38,
+"narrador",
+"E adorou-o."
+],
+[
+39,
+"narrador",
+"E disse Jesus:"
+],
+[
+39,
+"jesus",
+"Eu vim a este mundo para juízo, para os que não veem, vejam; e os que veem, ceguem."
+],
+[
+40,
+"narrador",
+"E ouviram isto [alguns] dos fariseus, que estavam com ele; e lhe disseram:"
+],
+[
+40,
+"fariseus",
+"Também nós somos cegos?"
+],
+[
+41,
+"narrador",
+"Disse-lhes Jesus:"
+],
+[
+41,
+"jesus",
+"Se fôsseis cegos, não teríeis pecado; mas agora dizeis: Vemos; portanto vosso pecado permanece."
+]
+]
+}

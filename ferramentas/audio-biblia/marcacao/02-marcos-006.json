@@ -1,0 +1,430 @@
+{
+"livro": "Marcos",
+"cap": 6,
+"novos": {
+"herodes": {
+"nome": "O rei Herodes",
+"genero": "M"
+},
+"herodias": {
+"nome": "Herodias",
+"genero": "F"
+},
+"filha_de_herodias": {
+"nome": "A filha de Herodias",
+"genero": "F"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"[Jesus] partiu-se dali, veio à sua terra, e seus discípulos o seguiram."
+],
+[
+2,
+"narrador",
+"E chegando o sábado, começou a ensinar na sinagoga; e muitos, quando o ouviram, espantavam-se, dizendo:"
+],
+[
+2,
+"multidao",
+"De onde lhe [vem] estas coisas? E que sabedoria é esta que lhe foi dada? E tais maravilhas feitas por suas mãos?"
+],
+[
+3,
+"multidao",
+"Não é este o carpinteiro, filho de Maria, e irmão de Tiago, de José, de Judas, e de Simão? E não estão aqui as suas irmãs conosco?"
+],
+[
+3,
+"narrador",
+"E ofenderam-se nele."
+],
+[
+4,
+"narrador",
+"E Jesus lhes dizia:"
+],
+[
+4,
+"jesus",
+"Todo profeta tem honra, menos em sua terra, entre os parentes, e em sua própria casa."
+],
+[
+5,
+"narrador",
+"Ele não pôde ali fazer milagre algum, a não ser somente para uns poucos enfermos, sobre os quais pôs as mãos e os curou."
+],
+[
+6,
+"narrador",
+"E ficou admirado da incredulidade deles. Ele percorreu as aldeias do redor, ensinando."
+],
+[
+7,
+"narrador",
+"E chamou a si os doze, e começou a enviar de dois em dois; e deu-lhes poder sobre os espíritos imundos."
+],
+[
+8,
+"narrador",
+"E mandou-lhes que não tomassem nada para o caminho, a não ser somente um bordão; nem bolsa, nem pão, nem dinheiro no cinto;"
+],
+[
+9,
+"narrador",
+"mas que calçassem sandálias, e não se vestissem de duas túnicas."
+],
+[
+10,
+"narrador",
+"E dizia-lhes:"
+],
+[
+10,
+"jesus",
+"Onde quer que entrardes em alguma casa, ficai ali até que dali saiais."
+],
+[
+11,
+"jesus",
+"E todos os que não vos receberem, nem vos ouvirem, quando sairdes dali, sacudi o pó que estiver debaixo de vossos pés, em testemunho contra eles Em verdade vos digo, que mais tolerável será a [os de] Sodoma ou Gomorra no dia do juízo, do que a [os d] aquela cidade."
+],
+[
+12,
+"narrador",
+"Eles, então, se foram, e pregaram que [as pessoas] se arrependessem."
+],
+[
+13,
+"narrador",
+"Eles expulsaram muitos demônios, e a muitos enfermos ungiram com azeite, e os curaram."
+],
+[
+14,
+"narrador",
+"O rei Herodes ouviu falar disso (porque o nome de [Jesus] já era notório). E dizia:"
+],
+[
+14,
+"herodes",
+"João Batista ressuscitou dos mortos, e por isso estas maravilhas operam nele."
+],
+[
+15,
+"narrador",
+"Outros diziam:"
+],
+[
+15,
+"multidao",
+"É Elias;"
+],
+[
+15,
+"narrador",
+"e outros diziam:"
+],
+[
+15,
+"multidao",
+"É profeta, ou como algum dos profetas."
+],
+[
+16,
+"narrador",
+"Quando, porém, Herodes ouviu falar disso, falou:"
+],
+[
+16,
+"herodes",
+"Ele é João, de quem cortei a cabeça. Ele ressuscitou dos mortos."
+],
+[
+17,
+"narrador",
+"Pois o próprio Herodes havia mandado prender João, e acorrentá-lo na prisão, por causa de Herodias, mulher do seu irmão Filipe, porque havia se casado com ela."
+],
+[
+18,
+"narrador",
+"Pois João dizia a Herodes:"
+],
+[
+18,
+"joao_batista",
+"Não te é lícito possuir a mulher do teu irmão."
+],
+[
+19,
+"narrador",
+"Assim Herodias o odiava, e queria matá-lo, mas não podia,"
+],
+[
+20,
+"narrador",
+"pois Herodes temia João, sabendo que era um homem justo e santo, e o estimava. E quando o ouvia, fazia muitas coisas, o ouvia de boa vontade."
+],
+[
+21,
+"narrador",
+"Mas veio um dia oportuno, em que Herodes, no dia do seu aniversário, dava uma ceia aos grandes de sua corte, aos comandantes militares, e aos principais da Galileia."
+],
+[
+22,
+"narrador",
+"Então a filha dessa Herodias entrou dançando, e agradou a Herodes e aos que estavam sentados com ele. O rei disse à garota:"
+],
+[
+22,
+"herodes",
+"Pede-me quanto quiseres, que eu darei a ti."
+],
+[
+23,
+"narrador",
+"E jurou a ela:"
+],
+[
+23,
+"herodes",
+"Tudo o que me pedirdes te darei, até a metade do meu reino."
+],
+[
+24,
+"narrador",
+"Então ela saiu, e perguntou à sua mãe:"
+],
+[
+24,
+"filha_de_herodias",
+"Que pedirei?"
+],
+[
+24,
+"narrador",
+"E ela respondeu:"
+],
+[
+24,
+"herodias",
+"A cabeça de João Batista."
+],
+[
+25,
+"narrador",
+"E entrando ela logo apressadamente ao rei, pediu, dizendo:"
+],
+[
+25,
+"filha_de_herodias",
+"Quero que imediatamente me dês num prato a cabeça de João Batista."
+],
+[
+26,
+"narrador",
+"E o rei entristeceu-se muito; [mas] , por causa dos juramentos, e dos que estavam juntamente à mesa, não quis recusar a ela."
+],
+[
+27,
+"narrador",
+"Então logo o rei enviou o executor com a ordem de trazer ali sua cabeça. Ele, foi, e o decapitou na prisão."
+],
+[
+28,
+"narrador",
+"Em seguida, trouxe a sua cabeça num prato, e o deu à garota; e a garota a deu à sua mãe."
+],
+[
+29,
+"narrador",
+"Quando os discípulos dele ouviram isso, vieram, pegaram o seu cadáver, e o puseram num sepulcro."
+],
+[
+30,
+"narrador",
+"Os apóstolos juntaram-se [de volta] a Jesus, e contaram-lhe tudo, tanto o que haviam feito, como o que haviam ensinado."
+],
+[
+31,
+"narrador",
+"E ele lhes disse:"
+],
+[
+31,
+"jesus",
+"Vinde vós à parte a um lugar deserto, e descansai um pouco;"
+],
+[
+31,
+"narrador",
+"pois havia muitos que iam e vinham, e não tinham tempo para comer."
+],
+[
+32,
+"narrador",
+"E foram-se num barco a um lugar deserto à parte."
+],
+[
+33,
+"narrador",
+"Mas as multidões os viram ir, e muitos o reconheceram. Então correram para lá a pé de todas as cidades, chegaram antes deles, e vieram para perto dele."
+],
+[
+34,
+"narrador",
+"Quando Jesus saiu [do barco] , viu uma grande multidão, e teve compaixão deles porque eram como ovelhas que não têm pastor. Assim, começou a lhes ensinar muitas coisas."
+],
+[
+35,
+"narrador",
+"E quando já era tarde, os seus discípulos vieram a ele, e disseram:"
+],
+[
+35,
+"discipulos",
+"O lugar é deserto, e a hora já é tarde."
+],
+[
+36,
+"discipulos",
+"Despede-os, para eles irem aos campos e aldeias circunvizinhos, e comprarem pão para si; pois não têm o que comer."
+],
+[
+37,
+"narrador",
+"Mas ele respondeu:"
+],
+[
+37,
+"jesus",
+"Dai-lhes vós mesmos de comer."
+],
+[
+37,
+"narrador",
+"E eles lhe responderam:"
+],
+[
+37,
+"discipulos",
+"Iremos, e compraremos duzentos denários de pão, para lhes darmos de comer?"
+],
+[
+38,
+"narrador",
+"E ele lhes disse:"
+],
+[
+38,
+"jesus",
+"Quantos pães tendes? Ide ver."
+],
+[
+38,
+"narrador",
+"Quando souberam, disseram:"
+],
+[
+38,
+"discipulos",
+"Cinco, e dois peixes."
+],
+[
+39,
+"narrador",
+"E mandou-lhes que fizessem sentar a todos em grupos sobre a grama verde."
+],
+[
+40,
+"narrador",
+"E sentaram-se repartidos de cem em cem, e de cinquenta em cinquenta."
+],
+[
+41,
+"narrador",
+"Ele tomou os cinco pães e os dois peixes, levantou os olhos ao céu, abençoou, e partiu os pães, e os deu aos seus discípulos, para que os pusessem diante deles. E os dois peixes repartiu com todos."
+],
+[
+42,
+"narrador",
+"Todos comeram e se saciaram."
+],
+[
+43,
+"narrador",
+"E dos pedaços de pão e dos peixes levantaram doze cestos cheios."
+],
+[
+44,
+"narrador",
+"Os que comeram os pães eram quase cinco mil homens."
+],
+[
+45,
+"narrador",
+"Logo depois, ordenou seus discípulos a subirem no barco, e ir adiante para o outro lado, em Betsaida, enquanto ele despedia a multidão."
+],
+[
+46,
+"narrador",
+"E, depois de os despedir, foi ao monte para orar."
+],
+[
+47,
+"narrador",
+"Ao anoitecer, o barco estava no meio do mar, e [Jesus] sozinho em terra."
+],
+[
+48,
+"narrador",
+"E viu que se cansavam muito remando, porque o vento lhes era contrário. Então, perto da quarta vigília da noite, veio a eles andando sobre o mar, e queria passar por eles."
+],
+[
+49,
+"narrador",
+"Mas quando eles o viram andando sobre o mar, pensaram que era uma fantasma, e gritaram,"
+],
+[
+50,
+"narrador",
+"pois todos o viam, e ficaram perturbados. Então logo falou com eles, dizendo:"
+],
+[
+50,
+"jesus",
+"Tende coragem! Sou eu, não tenhais medo."
+],
+[
+51,
+"narrador",
+"E subiu a eles no barco, e o vento se aquietou. Eles ficaram muito espantados e maravilhados entre si,"
+],
+[
+52,
+"narrador",
+"pois não haviam entendido o que tinha acontecido com os pães, porque o coração deles estava endurecido."
+],
+[
+53,
+"narrador",
+"Eles terminaram de atravessar o mar, chegaram à terra de Genesaré, e ali aportaram."
+],
+[
+54,
+"narrador",
+"Quando eles saíram do barco, logo [as pessoas] o reconheceram."
+],
+[
+55,
+"narrador",
+"Então gente de toda a região em redor veio correndo, e começaram a trazer em camas os doentes, aonde quer que ouviam que ele estava."
+],
+[
+56,
+"narrador",
+"E aonde quer que ele entrava, em povoados, cidades, ou aldeias, colocavam os enfermos nas praças, e rogavam-lhe que ao menos tocassem a borda de sua roupa; e todos os que o tocavam ficavam sarados."
+]
+]
+}

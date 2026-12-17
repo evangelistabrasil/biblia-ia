@@ -1,0 +1,436 @@
+{
+"livro": "Lucas",
+"cap": 8,
+"novos": {
+"mensageiro": {
+"nome": "Mensageiro",
+"genero": "M"
+},
+"servo_jairo": {
+"nome": "Um da casa de Jairo",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"E aconteceu depois disso, que [Jesus] andava de cidade em cidade, e de aldeia em aldeia, pregando e anunciando o evangelho do reino de Deus; e com ele os doze,"
+],
+[
+2,
+"narrador",
+"e algumas mulheres que haviam sido curadas de espíritos malignos e de enfermidades: Maria, chamada Madalena, da qual saíram sete demônios;"
+],
+[
+3,
+"narrador",
+"e Joana, a mulher de Cuza, mordomo de Herodes; e Susana, e muitas outras, que o serviam com seus bens."
+],
+[
+4,
+"narrador",
+"E quando se ajuntou uma multidão, e vindo a ele de todas as cidades, disse por parábola:"
+],
+[
+5,
+"jesus",
+"Saiu um semeador a semear sua semente; e quando semeava, caiu uma [parte] junto ao caminho, e foi pisada, e as aves do céu a comeram."
+],
+[
+6,
+"jesus",
+"E outra [parte] caiu sobre a pedra; e nascida, secou-se, porque não tinha umidade."
+],
+[
+7,
+"jesus",
+"E outra [parte] caiu entre espinhos, e nascendo com ela, os espinhos a sufocaram."
+],
+[
+8,
+"jesus",
+"E outra [parte] caiu em boa terra, e nascida, produziu fruto a cem por um."
+],
+[
+8,
+"narrador",
+"Depois que disse coisas, exclamava:"
+],
+[
+8,
+"jesus",
+"Quem tem ouvidos para ouvir, ouça."
+],
+[
+9,
+"narrador",
+"E os seus discípulos lhe perguntaram:"
+],
+[
+9,
+"discipulos",
+"Que parábola é esta?"
+],
+[
+10,
+"narrador",
+"Ele disse:"
+],
+[
+10,
+"jesus",
+"A vós é dado conhecer os mistérios do reino de Deus; mas aos outros por parábolas, para que vendo, não vejam; e ouvindo, não entendam."
+],
+[
+11,
+"jesus",
+"Esta é, pois, a parábola: a semente é a palavra de Deus."
+],
+[
+12,
+"jesus",
+"Os que estão junto ao caminho são os que ouvem; depois vem o diabo, e tira-lhes do coração a palavra, para que não creiam nem se salvem."
+],
+[
+13,
+"jesus",
+"E os que estão sobre a pedra são os que, quando ouvem, recebem a palavra com alegria, mas esses não têm raiz, pois creem por algum tempo, mas no tempo da tentação se desviam."
+],
+[
+14,
+"jesus",
+"E o que caiu entre espinhos são os que ouviram, e indo, sufocam-se com as preocupações, e riquezas, e prazeres da vida, e não produzem bom fruto."
+],
+[
+15,
+"jesus",
+"E o que caiu em boa terra, estes são os que, ouvindo a palavra, conservam-na num coração honesto e bom, e dão fruto que permanece."
+],
+[
+16,
+"jesus",
+"E ninguém, quando acende uma lâmpada, cobre-a com algum vaso, ou a põe debaixo da cama; em vez disso põe na luminária, para que os que entram vejam a luz."
+],
+[
+17,
+"jesus",
+"Porque não há coisa oculta que não venha a se manifestar; nem coisa escondida que não venha a ser conhecida, e chegada à luz."
+],
+[
+18,
+"jesus",
+"Portanto, prestai atenção a como ouvis; pois àquele que tiver lhe será dado; e àquele que não tiver, até o que lhe parece ter, dele será tirado."
+],
+[
+19,
+"narrador",
+"E vieram a ele sua mãe e seus irmãos, mas não conseguiam chegar a ele por causa da multidão."
+],
+[
+20,
+"narrador",
+"E foi-lhe anunciado, dizendo:"
+],
+[
+20,
+"mensageiro",
+"“Tua mãe e teus irmãos estão fora, e querem te ver”."
+],
+[
+21,
+"narrador",
+"Porém, ele lhes respondeu:"
+],
+[
+21,
+"jesus",
+"“Minha mãe e meus irmãos são aqueles que ouvem a palavra de Deus e a praticam”."
+],
+[
+22,
+"narrador",
+"E aconteceu, num daqueles dias, que [Jesus] entrou em um barco com seus discípulos, e disse-lhes:"
+],
+[
+22,
+"jesus",
+"“Passemos para o outro lado do lago”."
+],
+[
+22,
+"narrador",
+"E partiram."
+],
+[
+23,
+"narrador",
+"E enquanto navegavam, [Jesus] adormeceu; então desceu uma tempestade de vento no lago, e enchiam-se [de água] , e estavam em perigo."
+],
+[
+24,
+"narrador",
+"Então se aproximaram dele e o despertaram, dizendo:"
+],
+[
+24,
+"discipulos",
+"“Mestre, Mestre, estamos perecendo!”"
+],
+[
+24,
+"narrador",
+"E ele se levantou, repreendeu o vento e as ondas da água; e pararam, e fez-se bonança."
+],
+[
+25,
+"narrador",
+"E disse-lhes:"
+],
+[
+25,
+"jesus",
+"“Onde está a vossa fé?”"
+],
+[
+25,
+"narrador",
+"Mas eles, temendo, admiravam-se, e diziam uns aos outros:"
+],
+[
+25,
+"discipulos",
+"“Quem é este, que manda até aos ventos, e à água, e lhe obedecem?”"
+],
+[
+26,
+"narrador",
+"E navegaram para a terra dos gadarenos, que é do lado oposto à Galileia."
+],
+[
+27,
+"narrador",
+"E quando ele desceu à terra, veio da cidade ao seu encontro um homem, que havia muito tempo que tinha demônios, e não andava vestido, nem habitava em casa nenhuma, mas sim, nos sepulcros."
+],
+[
+28,
+"narrador",
+"Ele viu Jesus, então exclamou, prostrou-se diante dele, e disse com grande voz:"
+],
+[
+28,
+"demonio",
+"“O que eu tenho contigo, Jesus, Filho do Deus Altíssimo? Rogo-te que não me atormentes.”"
+],
+[
+29,
+"narrador",
+"Porque ele havia mandado ao espírito imundo que saísse daquele homem; pois muitas vezes apoderava-se dele. E o mantinham preso com cadeias e grilhões; porém ele quebrava o que lhe prendia, e era conduzido pelo demônio aos desertos."
+],
+[
+30,
+"narrador",
+"E Jesus lhe perguntou:"
+],
+[
+30,
+"jesus",
+"“Qual é teu nome?”"
+],
+[
+30,
+"narrador",
+"E ele disse:"
+],
+[
+30,
+"demonio",
+"“Legião”"
+],
+[
+30,
+"narrador",
+"(porque muitos demônios tinham entrado nele)."
+],
+[
+31,
+"narrador",
+"E rogavam-lhe que não os mandasse ir para o abismo."
+],
+[
+32,
+"narrador",
+"E havia ali uma manada de muitos porcos, que pastavam no monte; e rogaram-lhe que lhes concedesse entrar neles; e ele lhes concedeu."
+],
+[
+33,
+"narrador",
+"Os demônios saíram daquele homem e entraram nos porcos; e a manada se lançou de um precipício no lago e se afogou."
+],
+[
+34,
+"narrador",
+"Quando os que cuidavam [dos porcos] viram o que havia acontecido, fugiram; então foram anunciar na cidade e nos campos."
+],
+[
+35,
+"narrador",
+"E saíram para ver o acontecido, e vieram até Jesus; e acharam ao homem de quem os demônios tinham saído, vestido e em pleno juízo, sentado aos pés de Jesus; e temeram."
+],
+[
+36,
+"narrador",
+"E os que tinham visto contaram-lhes também como aquele endemoninhado havia sido liberto."
+],
+[
+37,
+"narrador",
+"E toda o povo da terra dos gadarenos ao redor lhe rogou que se retirasse deles; porque foram tomados por grande temor. Então ele entrou no barco e voltou."
+],
+[
+38,
+"narrador",
+"E aquele homem, de quem os demônios tinham saído, rogou-lhe para que lhe permitisse estar com ele; mas Jesus o despediu, dizendo:"
+],
+[
+39,
+"jesus",
+"“Volta para tua casa, e conta como foram grandes as coisas que Deus te fez”."
+],
+[
+39,
+"narrador",
+"Ele se foi, e pregou por toda a cidade, como foram grandes as coisas que Jesus lhe tinha feito."
+],
+[
+40,
+"narrador",
+"E aconteceu que, quando Jesus voltou, a multidão o recebeu; porque todos o estavam esperando."
+],
+[
+41,
+"narrador",
+"E eis que chegou um homem, cujo nome era Jairo, e era chefe da sinagoga. Então ele se prostrou aos pés de Jesus e rogou-lhe que entrasse em sua casa;"
+],
+[
+42,
+"narrador",
+"porque tinha uma filha única, com doze anos de idade, que estava a ponto de morrer. E enquanto ele ia, as multidões o apertavam."
+],
+[
+43,
+"narrador",
+"E uma mulher que tinha um fluxo de sangue, havia doze anos, e já tinha gastado todos os seus pertences com médicos, e não pôde ser curada por nenhum."
+],
+[
+44,
+"narrador",
+"Ela se aproximou [de Jesus] por detrás, e tocou a borda de sua roupa; e logo o fluxo de seu sangue parou."
+],
+[
+45,
+"narrador",
+"E Jesus disse:"
+],
+[
+45,
+"jesus",
+"“Quem me tocou?”"
+],
+[
+45,
+"narrador",
+"Enquanto todos negavam, disse Pedro e os que com ele estavam:"
+],
+[
+45,
+"pedro",
+"Mestre, as multidões te apertam e empurram, e dizes: Quem me tocou?"
+],
+[
+46,
+"narrador",
+"Jesus disse:"
+],
+[
+46,
+"jesus",
+"“Alguém me tocou, pois sei que poder saiu de mim”."
+],
+[
+47,
+"narrador",
+"Então a mulher, vendo que não podia se esconder, veio tremendo, prostrou-se diante dele, e declarou-lhe diante de todo o povo a causa por que o havia tocado, e como logo havia sarado."
+],
+[
+48,
+"narrador",
+"E ele lhe disse:"
+],
+[
+48,
+"jesus",
+"“Tem bom ânimo, filha; a tua fé te sarou; vai em paz”."
+],
+[
+49,
+"narrador",
+"Estando ele ainda falando, veio um da [casa] do chefe da sinagoga, que lhe disse:"
+],
+[
+49,
+"servo_jairo",
+"“Tua filha já está morta, não incomodes o Mestre.”"
+],
+[
+50,
+"narrador",
+"Porém quando Jesus o ouviu, respondeu-lhe:"
+],
+[
+50,
+"jesus",
+"“Não temas; crê somente, e ela será curada”."
+],
+[
+51,
+"narrador",
+"E quando entrou na casa, a ninguém deixou entrar, a não ser a Pedro, Tiago, João, e ao pai e à mãe da menina."
+],
+[
+52,
+"narrador",
+"E todos choravam e lamentavam por ela; mas ele disse:"
+],
+[
+52,
+"jesus",
+"“Não choreis; ela não está morta, mas dorme”."
+],
+[
+53,
+"narrador",
+"E riam dele, porque sabiam que estava morta."
+],
+[
+54,
+"narrador",
+"Porém ele, depois de expulsá-los todos, segurou a mão dela e clamou:"
+],
+[
+54,
+"jesus",
+"“Levanta-te, menina”."
+],
+[
+55,
+"narrador",
+"Então seu espírito voltou, e ela logo se levantou; e [Jesus] mandou que dessem de comer a ela."
+],
+[
+56,
+"narrador",
+"E seus pais ficaram maravilhados, mas ele lhes mandou que a ninguém dissessem o que havia acontecido."
+]
+]
+}

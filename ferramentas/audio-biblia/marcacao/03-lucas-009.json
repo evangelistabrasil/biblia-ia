@@ -1,0 +1,507 @@
+{
+"livro": "Lucas",
+"cap": 9,
+"novos": {
+"herodes": {
+"nome": "Herodes, o tetrarca",
+"genero": "M"
+},
+"pai_do_menino": {
+"nome": "O pai do menino",
+"genero": "M"
+},
+"tiago_e_joao": {
+"nome": "Tiago e João",
+"genero": "M"
+},
+"homem_1": {
+"nome": "Um homem no caminho",
+"genero": "M"
+},
+"homem_2": {
+"nome": "Outro homem",
+"genero": "M"
+},
+"homem_3": {
+"nome": "Mais outro homem",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"[Jesus] convocou seus doze discípulos, e lhes deu poder e autoridade sobre todos os demônios, e para curarem enfermidades."
+],
+[
+2,
+"narrador",
+"E os enviou para pregar o reino de Deus e para curar os enfermos."
+],
+[
+3,
+"narrador",
+"E disse-lhes:"
+],
+[
+3,
+"jesus",
+"“Não tomeis nada convosco para o caminho: nem vara, nem bolsa, nem pão, nem dinheiro, nem tenhais duas túnicas cada um."
+],
+[
+4,
+"jesus",
+"E em qualquer casa que entrardes, ficai ali, e dali saí."
+],
+[
+5,
+"jesus",
+"E a todo os que não vos receberem, quando sairdes daquela cidade, sacudi até o pó dos vossos pés, em testemunho contra eles”."
+],
+[
+6,
+"narrador",
+"Então eles partiram, e percorreram todas as aldeias, anunciando o Evangelho, e curando em todos os lugares."
+],
+[
+7,
+"narrador",
+"E o tetrarca Herodes ouvia falar todas as coisas que ele fazia; e estava perplexo, porque alguns diziam que João tinha ressuscitado dos mortos;"
+],
+[
+8,
+"narrador",
+"e outros, que Elias havia aparecido; e outros, que algum profeta dos antigos havia ressuscitado."
+],
+[
+9,
+"narrador",
+"E Herodes disse:"
+],
+[
+9,
+"herodes",
+"“A João mandei degolar; quem, pois, é este, de quem tais coisas ouço?”"
+],
+[
+9,
+"narrador",
+"E procurava vê-lo."
+],
+[
+10,
+"narrador",
+"E quando os apóstolos, voltaram, contaram [a Jesus] todas as coisas que tinham feito. Então ele os tomou consigo, e retirou-se à parte a um lugar deserto de uma cidade chamada Betsaida."
+],
+[
+11,
+"narrador",
+"E quando as multidões souberam, seguiram-no. Ele as recebeu, e lhes falava do Reino de Deus, e curava aos que precisavam de cura."
+],
+[
+12,
+"narrador",
+"E o dia já começava a declinar. Então os doze se aproximaram dele, e lhe disseram:"
+],
+[
+12,
+"discipulos",
+"“Despede a multidão, para irem aos lugares e aldeias ao redor, se agasalhem, e achem o que comer; porque aqui estamos em lugar deserto”."
+],
+[
+13,
+"narrador",
+"Mas ele lhes disse:"
+],
+[
+13,
+"jesus",
+"“Dai-lhes vós de comer”."
+],
+[
+13,
+"narrador",
+"E eles disseram:"
+],
+[
+13,
+"discipulos",
+"“Não temos mais que cinco pães e dois peixes; a não ser se formos nós mesmos comprar de comer para todo este povo”."
+],
+[
+14,
+"narrador",
+"Porque havia ali quase cinco mil homens. Então disse aos seus discípulos:"
+],
+[
+14,
+"jesus",
+"“Fazei-os se sentarem em grupos de cinquenta em cinquenta”."
+],
+[
+15,
+"narrador",
+"E assim procederam, fazendo todos se sentarem."
+],
+[
+16,
+"narrador",
+"Então ele tomou os cinco pães e os dois peixes e, olhando para o céu, abençoou-os e partiu-os, e os deu a seus discípulos, para [os] porem diante da multidão."
+],
+[
+17,
+"narrador",
+"E todos comeram, e saciaram-se; e levantaram doze cestos de pedaços que sobraram."
+],
+[
+18,
+"narrador",
+"E aconteceu que, quando ele estava orando só, e seus discípulos estavam com ele, que ele lhes perguntou:"
+],
+[
+18,
+"jesus",
+"“Quem as multidões dizem que eu sou?”"
+],
+[
+19,
+"narrador",
+"E eles responderam:"
+],
+[
+19,
+"discipulos",
+"“[Uns] , João Batista; outros, Elias; e outros, que algum dos profetas antigos ressuscitou”."
+],
+[
+20,
+"narrador",
+"E disse-lhes:"
+],
+[
+20,
+"jesus",
+"“E vós, quem dizeis que eu sou?”"
+],
+[
+20,
+"narrador",
+"E Pedro respondeu:"
+],
+[
+20,
+"pedro",
+"“O Cristo de Deus”."
+],
+[
+21,
+"narrador",
+"Então ele os alertou, e mandou-lhes que não dissessem a ninguém,"
+],
+[
+22,
+"narrador",
+"dizendo:"
+],
+[
+22,
+"jesus",
+"“É necessário que o Filho do homem sofra muitas coisas; que seja rejeitado pelos anciãos, pelos chefes dos sacerdotes, e pelos escribas; que seja morto, e que seja ressuscitado ao terceiro dia”."
+],
+[
+23,
+"narrador",
+"E dizia a todos:"
+],
+[
+23,
+"jesus",
+"“Se alguém quer vir após mim, negue-se a si mesmo, tome cada dia sua cruz, e siga- me."
+],
+[
+24,
+"jesus",
+"Pois quem quiser salvar sua vida a perderá; porém quem, por minha causa, perder a sua vida, esse a salvará."
+],
+[
+25,
+"jesus",
+"Porque, que aproveita para alguém ganhar o mundo todo, e perder ou prejudicar a si mesmo?"
+],
+[
+26,
+"jesus",
+"Pois quem se envergonhar de mim e das minhas palavras, dele o Filho do homem se envergonhará, quando vier na sua glória, e na do Pai, e dos santos anjos."
+],
+[
+27,
+"jesus",
+"E em verdade vos digo que, dentre os que aqui estão, há alguns que não experimentarão a morte, até que vejam o Reino de Deus”."
+],
+[
+28,
+"narrador",
+"E aconteceu que, quase oito dias depois dessas palavras, ele tomou consigo a Pedro, João, e a Jacó, e subiu ao monte para orar."
+],
+[
+29,
+"narrador",
+"E ele, enquanto estava orando, a aparência do seu rosto se transfigurou, e sua roupa [ficou] branca e brilhante."
+],
+[
+30,
+"narrador",
+"E eis que estavam falando com ele dois homens, que eram Moisés e Elias,"
+],
+[
+31,
+"narrador",
+"os quais apareceram com glória, e falavam de sua partida, que estava para se cumprir em Jerusalém."
+],
+[
+32,
+"narrador",
+"Pedro e os que estavam com ele estavam cheios de sono; e quando despertaram, viram a glória dele, e aqueles dois homens que estavam com ele."
+],
+[
+33,
+"narrador",
+"E aconteceu que, quando eles estavam saíndo da presença dele, Pedro disse a Jesus:"
+],
+[
+33,
+"pedro",
+"“Mestre, é bom estarmos nós aqui. Façamos três tendas, uma para ti, uma para Moisés, e uma para Elias”,"
+],
+[
+33,
+"narrador",
+"não sabendo o que dizia."
+],
+[
+34,
+"narrador",
+"E enquanto ele dizia isso, veio uma nuvem que os cobriu com a sua sombra; e, quando entraram na nuvem, temeram."
+],
+[
+35,
+"narrador",
+"E veio uma voz da nuvem, que dizia:"
+],
+[
+35,
+"deus",
+"“Este é o meu Filho amado; a ele ouvi”."
+],
+[
+36,
+"narrador",
+"E, depois de terminada aquela voz, Jesus se encontrava só; e eles se calaram, e por aqueles dias não contaram a ninguém nada do que tinham visto."
+],
+[
+37,
+"narrador",
+"E aconteceu no dia seguinte que, descendo eles do monte, uma grande multidão lhe saiu ao encontro."
+],
+[
+38,
+"narrador",
+"E eis que um homem da multidão clamou:"
+],
+[
+38,
+"pai_do_menino",
+"“Mestre, rogo-te que vejas a meu filho, que é o único que tenho,"
+],
+[
+39,
+"pai_do_menino",
+"e eis que um espírito o toma, e de repente grita, e o convulsiona até espumar, e somente sai dele quando o maltrata severamente."
+],
+[
+40,
+"pai_do_menino",
+"E roguei aos teus discípulos que o exupulsassem, mas não conseguiram”."
+],
+[
+41,
+"narrador",
+"E Jesus respondeu:"
+],
+[
+41,
+"jesus",
+"“Ó geração incrédula e perversa! Até quando estarei ainda convosco, e vos suportarei? Traze aqui teu filho”."
+],
+[
+42,
+"narrador",
+"E quando ainda vinha chegando, o demônio o derrubou, e o convulsionou. Porém Jesus repreendeu o espírito imundo, curou ao menino, e o devolveu ao seu pai."
+],
+[
+43,
+"narrador",
+"E todos ficaram perplexos com a grandeza de Deus. E enquanto todos se maravilhavam de tudo o que Jesus fazia, disse aos seus discípulos:"
+],
+[
+44,
+"jesus",
+"“Ponde vós em vossos ouvidos estas palavras: que o Filho do homem será entregue nas mãos dos homens”."
+],
+[
+45,
+"narrador",
+"Mas eles não entendiam essa palavra, e era-lhes encoberta, para que não a compreendessem; e temiam perguntar-lhe sobre essa palavra."
+],
+[
+46,
+"narrador",
+"E levantou-se entre eles uma discussão sobre qual deles seria o maior."
+],
+[
+47,
+"narrador",
+"Mas Jesus, conhecendo o pensamento de seus corações, pegou uma criança, e a pôs junto a si."
+],
+[
+48,
+"narrador",
+"Então disse-lhes:"
+],
+[
+48,
+"jesus",
+"“Quem receber esta criança em meu nome, a mim me recebe; e quem receber a mim, recebe o que me enviou; porque aquele que entre todos vós for o menor, esse será grande”."
+],
+[
+49,
+"narrador",
+"João respondeu:"
+],
+[
+49,
+"joao",
+"“Mestre, vimos um que em teu nome expulsava os demônios, e nós o proibimos, porque não segue conosco”."
+],
+[
+50,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+50,
+"jesus",
+"“Não o proibais, porque quem não é contra nós, é por nós”."
+],
+[
+51,
+"narrador",
+"E aconteceu que, quando completaram-se os dias em que ele viria a ser recebido no alto, ele se determinou a ir para Jerusalém."
+],
+[
+52,
+"narrador",
+"E mandou mensageiros adiante de si; e eles se foram, e entraram numa aldeia de samaritanos, para lhe fazerem os preparativos."
+],
+[
+53,
+"narrador",
+"Mas não o receberam, porque seu rosto demonstrava que ele ia para Jerusalém."
+],
+[
+54,
+"narrador",
+"Quando seus discípulos, Tiago e João, viram [isso] , disseram:"
+],
+[
+54,
+"tiago_e_joao",
+"“Senhor, queres que digamos que desça fogo do céu e os consuma, como Elias também fez?”"
+],
+[
+55,
+"narrador",
+"Porém ele se virou, repreendeu-os, e disse:"
+],
+[
+55,
+"jesus",
+"Vós não sabeis de que espírito sois."
+],
+[
+56,
+"jesus",
+"Porque o Filho do homem não veio para destruir as almas dos seres humanos, mas sim para salvá-las.E foram para outra aldeia."
+],
+[
+57,
+"narrador",
+"E aconteceu que, enquanto eles iam pelo caminho, alguém lhe disse:"
+],
+[
+57,
+"homem_1",
+"“Senhor, eu te seguirei para onde quer que fores”."
+],
+[
+58,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+58,
+"jesus",
+"“As raposas têm tocas, e as aves do céu, ninhos; mas o Filho do homem não tem onde deitar a cabeça”."
+],
+[
+59,
+"narrador",
+"E disse a outro:"
+],
+[
+59,
+"jesus",
+"“Segue-me”."
+],
+[
+59,
+"narrador",
+"Porém ele disse:"
+],
+[
+59,
+"homem_2",
+"“Senhor, deixa-me que primeiro eu vá, e eu enterre meu pai”."
+],
+[
+60,
+"narrador",
+"Mas Jesus lhe disse:"
+],
+[
+60,
+"jesus",
+"“Deixa os mortos enterrarem os seus próprios mortos; tu, porém, vai, e anuncia o reino de Deus”."
+],
+[
+61,
+"narrador",
+"E outro também disse:"
+],
+[
+61,
+"homem_3",
+"“Senhor, eu te seguirei; mas deixa-me primeiro despedir dos que estão em minha casa”."
+],
+[
+62,
+"narrador",
+"E Jesus lhe disse:"
+],
+[
+62,
+"jesus",
+"“Ninguém que colocar a sua mão no arado e olhar para trás é apto para o reino de Deus”."
+]
+]
+}
