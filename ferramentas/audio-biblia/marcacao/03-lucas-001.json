@@ -1,0 +1,501 @@
+{
+"livro": "Lucas",
+"cap": 1,
+"novos": {
+"zacarias": {
+"nome": "Zacarias",
+"genero": "M"
+},
+"parentes": {
+"nome": "Os vizinhos e parentes",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Como muitos empreenderam pôr em ordem o relato das coisas que entre nós se cumpriram,"
+],
+[
+2,
+"narrador",
+"conforme os que [as] viram que desde o princípio, e foram servidores das palavra, nos transmitiram,"
+],
+[
+3,
+"narrador",
+"pareceu-me bom que também eu, que tenho me informado com exatidão desde o princípio, escrevesse-as em ordem a ti, caríssimo Teófilo,"
+],
+[
+4,
+"narrador",
+"para que conheças a certeza das coisas de que foste ensinado."
+],
+[
+5,
+"narrador",
+"Houve nos dias de Herodes, rei da Judeia, um sacerdote chamado Zacarias, da ordem de Abias; sua mulher das filhas de Arão, e o seu nome era Isabel."
+],
+[
+6,
+"narrador",
+"E ambos eram justos diante de Deus; andavam sem repreensão em todos os mandamentos e preceitos do Senhor."
+],
+[
+7,
+"narrador",
+"Mas não tinham filho, porque Isabel era estéril, e ambos tinham idade avançada."
+],
+[
+8,
+"narrador",
+"E aconteceu que, quando ele fazia o trabalho sacerdotal diante de Deus, na ordem da sua turma,"
+],
+[
+9,
+"narrador",
+"conforme o costume do sacerdócio, foi sorteado a entrar no santuário do Senhor para oferecer o incenso."
+],
+[
+10,
+"narrador",
+"E toda a multidão do povo estava fora orando, à hora do incenso."
+],
+[
+11,
+"narrador",
+"Então um anjo do Senhor lhe apareceu em pé, à direita do altar do incenso."
+],
+[
+12,
+"narrador",
+"Quando Zacarias [o] viu, perturbou-se, e o medo o tomou."
+],
+[
+13,
+"narrador",
+"Mas o anjo lhe disse:"
+],
+[
+13,
+"anjo",
+"Zacarias, não temas, pois a tua oração foi ouvida. E Isabel, tua mulher, dará à luz um filho, e lhe porás o nome de João."
+],
+[
+14,
+"anjo",
+"E terás prazer e alegria, e muitos se alegrarão do seu nascimento;"
+],
+[
+15,
+"anjo",
+"pois ele será grande diante do Senhor, e não beberá vinho nem bebida alcoólica, e será cheio do Espírito Santo, já desde o ventre da sua mãe."
+],
+[
+16,
+"anjo",
+"E converterá muitos dos filhos de Israel ao Senhor seu Deus."
+],
+[
+17,
+"anjo",
+"E irá adiante dele no espírito e virtude de Elias, para converter os corações dos pais aos filhos, e os rebeldes à prudência dos justos; a fim de preparar um povo pronto ao Senhor."
+],
+[
+18,
+"narrador",
+"Então Zacarias disse ao anjo:"
+],
+[
+18,
+"zacarias",
+"Como terei certeza disso? Pois sou velho, e a minha mulher de idade avançada."
+],
+[
+19,
+"narrador",
+"O anjo lhe respondeu:"
+],
+[
+19,
+"anjo",
+"Eu sou Gabriel, que fico presente diante de Deus, e fui enviado para te falar e te dar estas boas notícias."
+],
+[
+20,
+"anjo",
+"Eis que ficarás mudo, e não poderás falar até o dia em que essas coisas aconteçam, porque não creste nas minhas palavras, que se cumprirão no devido tempo."
+],
+[
+21,
+"narrador",
+"E o povo estava esperando Zacarias, e se surpreenderam de que ele demorava no santuário."
+],
+[
+22,
+"narrador",
+"Quando ele saiu, não conseguia lhes falar; e entenderam que havia tido alguma visão no santuário. Ele lhes fazia gestos, e continuou mudo."
+],
+[
+23,
+"narrador",
+"E sucedeu que, terminados os dias do seu serviço, voltou à sua casa."
+],
+[
+24,
+"narrador",
+"E depois daqueles dias Isabel, sua mulher, Isabel, engravidou-se, e por cinco meses se escondeu, dizendo:"
+],
+[
+25,
+"isabel",
+"Pois isto o Senhor me fez nos dias em que ele [me] observou, para acabar a minha humilhação entre as pessoas."
+],
+[
+26,
+"narrador",
+"E no sexto mês o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré,"
+],
+[
+27,
+"narrador",
+"a uma virgem prometida em casamento com um homem chamado José, da descendência de Davi; e o nome da virgem era Maria."
+],
+[
+28,
+"narrador",
+"O anjo entrou onde ela estava, e disse:"
+],
+[
+28,
+"anjo",
+"Alegra-te, agraciada; o Senhor [é] contigo, bendita [és] tu entre as mulheres."
+],
+[
+29,
+"narrador",
+"Quando ela [o] viu, perturbou-se muito por suas palavras, e se perguntava que saudação seria esta."
+],
+[
+30,
+"narrador",
+"Então o anjo lhe disse:"
+],
+[
+30,
+"anjo",
+"Maria, não temas, porque encontraste graça diante de Deus."
+],
+[
+31,
+"anjo",
+"E eis que em teu ventre conceberás, darás à luz um filho, e chamarás o seu nome de Jesus."
+],
+[
+32,
+"anjo",
+"Ele será grande, e será chamado Filho do Altíssimo; e o Senhor Deus lhe dará o trono de Davi, seu ancestral."
+],
+[
+33,
+"anjo",
+"E reinará eternamente na casa de Jacó; o seu reino não terá fim."
+],
+[
+34,
+"narrador",
+"Maria disse ao anjo:"
+],
+[
+34,
+"maria",
+"Como será isso? Pois não conheço intimamente homem algum."
+],
+[
+35,
+"narrador",
+"O anjo lhe respondeu:"
+],
+[
+35,
+"anjo",
+"O Espírito Santo virá sobre ti, e o poder do Altíssimo te cobrirá com a sua sombra. Por isso o Santo que nascerá de ti será chamado Filho de Deus."
+],
+[
+36,
+"anjo",
+"E eis que Isabel, tua prima, também está grávida de um filho na sua velhice; e este é o sexto mês para a que era chamada de estéril."
+],
+[
+37,
+"anjo",
+"Pois para Deus nada será impossível."
+],
+[
+38,
+"narrador",
+"Então Maria disse:"
+],
+[
+38,
+"maria",
+"Eis aqui a serva do Senhor; cumpra-se em mim conforme a tua palavra."
+],
+[
+38,
+"narrador",
+"E o anjo ausentou-se dela."
+],
+[
+39,
+"narrador",
+"E naqueles dias, Maria levantou-se, e foi apressada à região montanhosa, a uma cidade de Judá."
+],
+[
+40,
+"narrador",
+"Ela entrou na casa de Zacarias, e cumprimentou Isabel."
+],
+[
+41,
+"narrador",
+"E aconteceu que, quando Isabel ouviu o cumprimento de Maria, a criança saltou no seu ventre, e Isabel foi cheia do Espírito Santo."
+],
+[
+42,
+"narrador",
+"Então exclamou em alta voz:"
+],
+[
+42,
+"isabel",
+"Bendita [és] tu entre as mulheres, e bendito [é] o fruto do teu ventre!"
+],
+[
+43,
+"isabel",
+"Como me acontece isto, que a mãe de meu Senhor venha a mim?"
+],
+[
+44,
+"isabel",
+"Pois eis que, quando a voz do teu cumprimento chegou aos meus ouvidos, a criança saltou de alegria no meu ventre."
+],
+[
+45,
+"isabel",
+"E bendita é a que creu, pois as coisas que da parte do Senhor lhe foram ditas se cumprirão."
+],
+[
+46,
+"narrador",
+"Então Maria disse:"
+],
+[
+46,
+"maria",
+"A minha alma engrandece ao Senhor,"
+],
+[
+47,
+"maria",
+"e o meu espírito se alegra em Deus meu Salvador."
+],
+[
+48,
+"maria",
+"Porque ele observou a humilde condição da sua serva; pois eis que desde agora todas as gerações me chamarão bendita."
+],
+[
+49,
+"maria",
+"Pois o Poderoso me fez grandes coisas; e santo [é] o seu nome."
+],
+[
+50,
+"maria",
+"E a sua misericórdia é de geração em geração sobre os que o temem."
+],
+[
+51,
+"maria",
+"Com o seu braço manifestou poder; dispersou os soberbos no pensamento dos seus corações."
+],
+[
+52,
+"maria",
+"Derrubou os poderosos dos tronos, e elevou os humildes."
+],
+[
+53,
+"maria",
+"Encheu de bens aos famintos, e despediu vazios os ricos."
+],
+[
+54,
+"maria",
+"Auxiliou ao seu servo Israel, lembrando-se da [sua] misericórdia,"
+],
+[
+55,
+"maria",
+"como falou aos nossos ancestrais, a Abraão, e à sua descendência, para sempre."
+],
+[
+56,
+"narrador",
+"Maria esteve com ela por quase três meses; então voltou para sua casa."
+],
+[
+57,
+"narrador",
+"E completou-se à Isabel o tempo de dar à luz, e teve um filho."
+],
+[
+58,
+"narrador",
+"Os seus vizinhos e parentes ouviram que o Senhor havia feito a ela grande misericórdia, e alegraram-se com ela."
+],
+[
+59,
+"narrador",
+"E aconteceu que ao oitavo dia vieram circuncidar o menino, e o chamavam Zacarias, do nome do seu pai."
+],
+[
+60,
+"narrador",
+"E sua mãe respondeu:"
+],
+[
+60,
+"isabel",
+"Não, porém será chamado João."
+],
+[
+61,
+"narrador",
+"E disseram-lhe:"
+],
+[
+61,
+"parentes",
+"Ninguém há entre os teus parentes que se chame deste nome."
+],
+[
+62,
+"narrador",
+"E perguntaram por gestos ao seu pai como queria que lhe chamassem."
+],
+[
+63,
+"narrador",
+"Ele pediu uma tábua, e escreveu:"
+],
+[
+63,
+"zacarias",
+"O seu nome é João."
+],
+[
+63,
+"narrador",
+"E todos se surpeenderam."
+],
+[
+64,
+"narrador",
+"E logo a sua boca se abriu, e a sua língua se [soltou] ; e voltou a falar, louvando a Deus."
+],
+[
+65,
+"narrador",
+"E veio temor sobre todos os seus vizinhos; e em toda a região montanhosa da Judeia todas essas coisas foram divulgadas."
+],
+[
+66,
+"narrador",
+"E todos os que ouviam, guardavam em seus corações, dizendo:"
+],
+[
+66,
+"multidao",
+"Quem será este menino?"
+],
+[
+66,
+"narrador",
+"E a mão do Senhor estava com ele."
+],
+[
+67,
+"narrador",
+"E Zacarias, seu pai, foi cheio do Espírito Santo, e profetizou, dizendo:"
+],
+[
+68,
+"zacarias",
+"Bendito [seja] o Senhor Deus de Israel, porque visitou e redimiu o seu povo."
+],
+[
+69,
+"zacarias",
+"E nos levantou uma poderosa salvação na casa de seu servo Davi,"
+],
+[
+70,
+"zacarias",
+"como falou pela boca dos seus santos profetas, desde o princípio do mundo;"
+],
+[
+71,
+"zacarias",
+"Que [nos] livraria dos nossos inimigos e da mão de todos os que nos odeiam,"
+],
+[
+72,
+"zacarias",
+"para manifestar misericórdia aos nossos ancestrais, e se lembrar do seu santo pacto,"
+],
+[
+73,
+"zacarias",
+"do juramento que fez a Abraão, nosso ancestral;"
+],
+[
+74,
+"zacarias",
+"de nos conceder que, libertos da mão dos nossos inimigos, o serviríamos sem temor,"
+],
+[
+75,
+"zacarias",
+"em santidade e justiça diante dele, todos os dias da nossa vida."
+],
+[
+76,
+"zacarias",
+"E tu, menino, serás chamado profeta do Altíssimo; porque irás adiante da face do Senhor, para preparar os seus caminhos,"
+],
+[
+77,
+"zacarias",
+"para dar a seu povo conhecimento da salvação, na remissão de seus pecados;"
+],
+[
+78,
+"zacarias",
+"por causa da profunda misericórdia do nosso Deus, pela qual o raiar da manhã nos visitou;"
+],
+[
+79,
+"zacarias",
+"para iluminar os que estão sentados nas trevas e sombra de morte; a fim de guiar os nossos pés pelo caminho da paz."
+],
+[
+80,
+"narrador",
+"E o menino crescia e se fortalecia em espírito. E esteve nos desertos até o dia em que se mostrou a Israel."
+]
+]
+}
