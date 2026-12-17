@@ -1,0 +1,429 @@
+{
+"livro": "João",
+"cap": 4,
+"novos": {
+"samaritana": {
+"nome": "A mulher samaritana",
+"genero": "F"
+},
+"samaritanos": {
+"nome": "Os samaritanos",
+"genero": "M"
+},
+"nobre": {
+"nome": "O nobre",
+"genero": "M"
+},
+"servos": {
+"nome": "Os servos",
+"genero": "M"
+}
+},
+"trechos": [
+[
+1,
+"narrador",
+"Quando, pois, o Senhor entendeu que os fariseus ouviram que Jesus fazia e batizava mais discípulos que João"
+],
+[
+2,
+"narrador",
+"(ainda que Jesus mesmo não batizava, mas sim seus discípulos),"
+],
+[
+3,
+"narrador",
+"Ele deixou a Judeia, e foi outra vez para a Galileia."
+],
+[
+4,
+"narrador",
+"E foi necessário passar por Samaria."
+],
+[
+5,
+"narrador",
+"Veio pois a uma cidade de Samaria, chamada Sicar, junto à propriedade que Jacó deu a seu filho José."
+],
+[
+6,
+"narrador",
+"E ali estava a fonte de Jacó. Então Jesus, cansado do caminho, sentou-se assim junto à fonte; era isto quase à hora sexta."
+],
+[
+7,
+"narrador",
+"Veio uma mulher de Samaria para tirar água; Disse-lhe Jesus:"
+],
+[
+7,
+"jesus",
+"Dá-me de beber."
+],
+[
+8,
+"narrador",
+"(Porque seus discípulos haviam ido à cidade para a comprar de comer)."
+],
+[
+9,
+"narrador",
+"Disse-lhe pois a mulher samaritana:"
+],
+[
+9,
+"samaritana",
+"Como, sendo tu judeu, me pedes de beber, que sou mulher samaritana?"
+],
+[
+9,
+"narrador",
+"(Porque os judeus não se comunicam com o samaritanos.)"
+],
+[
+10,
+"narrador",
+"Respondeu Jesus, e disse-lhe:"
+],
+[
+10,
+"jesus",
+"Se tu conhecesses o dom de Deus, e quem é o que te diz: Dá-me de beber, tu lhe pedirias, e ele te daria água viva."
+],
+[
+11,
+"narrador",
+"Disse a mulher:"
+],
+[
+11,
+"samaritana",
+"Senhor, tu não tens com que [a] tirar, e o poço é fundo; de onde pois tens a água viva?"
+],
+[
+12,
+"samaritana",
+"És tu maior que nosso pai Jacó, que nos deu o poço? E ele mesmo dele bebeu, e seus filhos, e seu gado?"
+],
+[
+13,
+"narrador",
+"Jesus respondeu, e disse-lhe:"
+],
+[
+13,
+"jesus",
+"Todo aquele que beber desta água voltará a ter sede;"
+],
+[
+14,
+"jesus",
+"Porém aquele que beber da água que eu lhe der, para sempre não terá sede, mas a água que eu lhe der se fará nele fonte de água, que salte para vida eterna."
+],
+[
+15,
+"narrador",
+"Disse-lhe a mulher:"
+],
+[
+15,
+"samaritana",
+"Senhor, dá-me desta água, para que eu não tenha [mais] sede, nem venha aqui para tirar."
+],
+[
+16,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+16,
+"jesus",
+"Vai, chama a teu marido, e vem cá."
+],
+[
+17,
+"narrador",
+"A mulher respondeu, e disse:"
+],
+[
+17,
+"samaritana",
+"Não tenho marido."
+],
+[
+17,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+17,
+"jesus",
+"Bem disseste: Marido não tenho."
+],
+[
+18,
+"jesus",
+"Porque cinco maridos tiveste, e o que agora tens não é teu marido; isto com verdade disseste."
+],
+[
+19,
+"narrador",
+"Disse-lhe a mulher:"
+],
+[
+19,
+"samaritana",
+"Senhor, vejo que és profeta."
+],
+[
+20,
+"samaritana",
+"Nossos pais adoraram neste monte, e vós dizeis que em Jerusalém é o lugar onde se deve adorar."
+],
+[
+21,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+21,
+"jesus",
+"Mulher, crê em mim, que a hora vem, quando nem neste monte, nem em Jerusalém, adorareis ao Pai."
+],
+[
+22,
+"jesus",
+"Vós adorais o que não sabeis; nós adoramos o que sabemos, porque a salvação vem dos judeus."
+],
+[
+23,
+"jesus",
+"Porém a hora vem, e agora é, quando os verdadeiros adoradores adorarão ao Pai em espírito e em verdade; porque também o Pai busca a tais que o adorem."
+],
+[
+24,
+"jesus",
+"Deus é Espírito, e os que o adoram devem adorá [-lo] em espírito e em verdade."
+],
+[
+25,
+"narrador",
+"Disse-lhe a mulher:"
+],
+[
+25,
+"samaritana",
+"Eu sei que o Messias vem (que se chama o Cristo); quando ele vier, todas as coisas nos anunciará."
+],
+[
+26,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+26,
+"jesus",
+"Eu sou o que contigo falo."
+],
+[
+27,
+"narrador",
+"E nisto vieram seus discípulos; e maravilharam-se de que falasse com uma mulher; mas ninguém [lhe] disse: Que perguntas? ou, O que falas com ela?"
+],
+[
+28,
+"narrador",
+"Deixou, pois, a mulher seu vaso de água, e foi à cidade, e disse ao povo:"
+],
+[
+29,
+"samaritana",
+"Vinde, vede um homem que me disse tudo quanto tenho feito; por acaso não é este o Cristo?"
+],
+[
+30,
+"narrador",
+"Saíram, pois, da cidade, e vieram a ele."
+],
+[
+31,
+"narrador",
+"E enquanto isso, os discípulos lhe pediam, dizendo:"
+],
+[
+31,
+"discipulos",
+"Rabi, come."
+],
+[
+32,
+"narrador",
+"Porém ele lhes disse:"
+],
+[
+32,
+"jesus",
+"Uma comida tenho que comer, que vós não sabeis."
+],
+[
+33,
+"narrador",
+"Diziam, pois, os discípulos uns aos outros:"
+],
+[
+33,
+"discipulos",
+"Por acaso alguém lhe trouxe de comer?"
+],
+[
+34,
+"narrador",
+"Disse-lhes Jesus:"
+],
+[
+34,
+"jesus",
+"Minha comida é fazer a vontade daquele que me enviou, e cumprir sua obra."
+],
+[
+35,
+"jesus",
+"Não dizeis vós, que ainda há quatro meses até que venha a ceifa? Eis que vos digo: Levantai vossos olhos, e vede as terras; porque já estão brancas para a ceifa."
+],
+[
+36,
+"jesus",
+"E o que ceifa, recebe recompensa, e junta fruto para vida eterna; para que ambos se alegrem, tanto o que semeia, quanto o que ceifa."
+],
+[
+37,
+"jesus",
+"Porque nisto é verdadeiro o ditado, que: Um é o que semeia, e outro o que ceifa."
+],
+[
+38,
+"jesus",
+"Eu vos enviei para ceifar onde vós não trabalhastes; outros trabalharam, e vós entrastes no trabalho deles."
+],
+[
+39,
+"narrador",
+"E muitos dos samaritanos daquela cidade creram nele pela palavra da mulher, que testemunhava, dizendo:"
+],
+[
+39,
+"samaritana",
+"Ele me disse tudo quanto eu tenho feito."
+],
+[
+40,
+"narrador",
+"Vindo pois os samaritanos a ele, suplicaram-lhe que ficasse com eles; e ele ficou ali dois dias."
+],
+[
+41,
+"narrador",
+"E creram ainda muitos mais pela palavra dele."
+],
+[
+42,
+"narrador",
+"E diziam à mulher:"
+],
+[
+42,
+"samaritanos",
+"Já não cremos por teu dito; porque nós mesmos temos [o] ouvido, e sabemos que verdadeiramente este é o Cristo, o Salvador do mundo."
+],
+[
+43,
+"narrador",
+"E depois de dois dias partiu dali, e foi-se para a Galileia."
+],
+[
+44,
+"narrador",
+"Porque o mesmo Jesus testemunhou que não tem o Profeta honra em sua própria terra."
+],
+[
+45,
+"narrador",
+"Vindo pois para a Galileia, os Galileus o receberam, havendo visto todas as coisas que fizera em Jerusalém no [dia] da festa, porque também eles foram ao [dia] da festa."
+],
+[
+46,
+"narrador",
+"Veio pois Jesus outra vez a Caná da Galileia, onde da água fizera vinho. E estava ali um nobre, cujo filho estava enfermo em Cafarnaum."
+],
+[
+47,
+"narrador",
+"Ouvindo este que Jesus vinha da Judeia para a Galileia, foi ter com ele, e suplicava-lhe que descesse, e curasse a seu filho, porque já estava à morte."
+],
+[
+48,
+"narrador",
+"Disse-lhe pois Jesus:"
+],
+[
+48,
+"jesus",
+"Se não virdes sinais e milagres não crereis."
+],
+[
+49,
+"narrador",
+"O nobre lhe disse:"
+],
+[
+49,
+"nobre",
+"Senhor, desce, antes que meu filho morra."
+],
+[
+50,
+"narrador",
+"Disse-lhe Jesus:"
+],
+[
+50,
+"jesus",
+"Vai, teu filho vive."
+],
+[
+50,
+"narrador",
+"E o homem creu na palavra que Jesus lhe disse, e se foi."
+],
+[
+51,
+"narrador",
+"E [estando] ele já descendo, seus servos lhe saíram ao encontro, e [lhe] anunciaram, dizendo:"
+],
+[
+51,
+"servos",
+"Teu filho vive."
+],
+[
+52,
+"narrador",
+"Perguntou-lhes pois, a que hora se achara melhor; e disseram-lhe:"
+],
+[
+52,
+"servos",
+"Ontem às sete horas a febre o deixou."
+],
+[
+53,
+"narrador",
+"Entendeu pois o pai, que aquela era a mesma hora em que Jesus lhe disse: Teu filho vive. E creu nele, e toda sua casa."
+],
+[
+54,
+"narrador",
+"Este segundo sinal Jesus voltou a fazer, quando ele veio d [a] Judeia a Galileia."
+]
+]
+}
