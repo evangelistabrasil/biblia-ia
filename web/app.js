@@ -389,7 +389,6 @@ function abrirCapitulo(id, destaque = null, salvarPos = true) {
   }
   h += `</div>`;
   $("#capitulo").innerHTML = h;
-  renderLateral(C.b);
   if (salvarPos && !estado.plano) { S.cap = id; salvar(); }
   if (salvarPos) registrarLeitura(id, destaque);
   atualizarNavCap();
@@ -397,16 +396,6 @@ function abrirCapitulo(id, destaque = null, salvarPos = true) {
     const el = $("#v" + VS[destaque]);
     requestAnimationFrame(() => { el.scrollIntoView({ block: "center" }); el.classList.add("destaque"); setTimeout(() => el.classList.remove("destaque"), 2500); });
   } else window.scrollTo(0, 0);
-}
-
-// Lista de capítulos ao lado do texto (só aparece no computador; no celular o CSS esconde)
-function renderLateral(b) {
-  const el = $("#lateral"); if (!el) return;
-  el.innerHTML = `<h3>${esc(B.livros[b].nome)}</h3><div class="grade caps">${B.livros[b].caps
-    .map((_, c) => `<button type="button" data-id="${capId[b][c]}" class="${capId[b][c] === estado.cap ? "atual" : ""}" aria-label="Capítulo ${c + 1}">${c + 1}</button>`).join("")}</div>` +
-    `<button type="button" class="trocar" data-livros="1">Trocar de livro</button>`;
-  const a = el.querySelector(".atual");
-  if (a && el.scrollHeight > el.clientHeight) el.scrollTop = a.offsetTop - el.clientHeight / 2;
 }
 
 function atualizarNavCap() {
@@ -1430,7 +1419,18 @@ function mostrarVdia() {
   vdiaVisivel();
   if (estado.view === "mais") renderVdiaMais();
 }
-function vdiaVisivel() { $("#vdia").hidden = !estado.vdia || S.vdiaVisto === estado.vdia.d || !!estado.plano; }
+// No computador o versículo do dia fica no botão da barra e abre como janelinha
+function vdiaPop(abrir) {
+  if (abrir && !estado.vdia) return;
+  document.body.classList.toggle("vdia-pop", !!abrir);
+  $("#btnVdia").setAttribute("aria-expanded", String(!!abrir));
+  if (abrir && estado.vdia) { S.vdiaVisto = estado.vdia.d; salvar(); $("#btnVdia").classList.remove("novo"); }
+}
+function vdiaVisivel() {
+  $("#vdia").hidden = !estado.vdia || S.vdiaVisto === estado.vdia.d || !!estado.plano;
+  $("#btnVdia").hidden = !estado.vdia;
+  $("#btnVdia").classList.toggle("novo", !!estado.vdia && S.vdiaVisto !== estado.vdia.d);
+}
 function renderVdiaMais() {
   const x = estado.vdia, el = $("#vdiaMais");
   if (!x) return;
@@ -1471,7 +1471,13 @@ function ligarEventos() {
     if (b.dataset.v === "buscar") setTimeout(() => !$("#q").value && $("#q").focus(), 50);
   }));
   // leitor
-  $("#btnRef").addEventListener("click", () => abrirSeletor());
+  // no computador, "Livros" abre a lista de livros e a referência abre os capítulos do livro atual
+  const noPC = () => matchMedia("(min-width:1100px) and (hover:hover) and (pointer:fine)").matches;
+  $("#btnRef").addEventListener("click", () => abrirSeletor(noPC() ? CAPS[estado.cap].b : null));
+  $("#btnLivros").addEventListener("click", () => abrirSeletor());
+  $("#btnVdia").addEventListener("click", (e) => { e.stopPropagation(); vdiaPop(!document.body.classList.contains("vdia-pop")); });
+  document.addEventListener("click", (e) => { if (document.body.classList.contains("vdia-pop") && !e.target.closest("#vdia")) vdiaPop(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") vdiaPop(false); });
   $("#selFechar").addEventListener("click", () => history.back());
   $("#selConteudo").addEventListener("click", (e) => {
     const bt = e.target.closest("button"); if (!bt) return;
@@ -1482,11 +1488,6 @@ function ligarEventos() {
       else abrirSeletor(b);
     } else if (bt.dataset.id !== undefined) { estado.plano = null; history.back(); abrirCapitulo(+bt.dataset.id); }
   });
-  $("#lateral").addEventListener("click", (e) => {
-    const bt = e.target.closest("button"); if (!bt) return;
-    if (bt.dataset.livros) return abrirSeletor();
-    if (bt.dataset.id !== undefined) { estado.plano = null; abrirCapitulo(+bt.dataset.id); }
-  });
   $("#ant").addEventListener("click", () => navegar(-1));
   $("#prox").addEventListener("click", () => navegar(1));
   $("#mic").addEventListener("click", falarBusca);
@@ -1494,6 +1495,7 @@ function ligarEventos() {
   $("#vdiaCompartilhar").addEventListener("click", () => { if (estado.vdia) compartilharVerso(estado.vdia.i); });
   window.addEventListener("hashchange", abrirLinkDeVersiculo);
   $("#vdiaLer").addEventListener("click", lerVdia);
+  ["#vdiaFechar", "#vdiaLer", "#vdiaCompartilhar"].forEach((q) => $(q).addEventListener("click", () => vdiaPop(false)));
   $("#vdiaFechar").addEventListener("click", () => { if (estado.vdia) { S.vdiaVisto = estado.vdia.d; salvar(); } vdiaVisivel(); });
   $("#vdiaMais").addEventListener("click", (e) => {
     if (e.target.id === "vdiaLerMais") lerVdia();
