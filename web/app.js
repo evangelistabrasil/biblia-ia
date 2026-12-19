@@ -445,7 +445,7 @@ function abrirSeletor(b = null) {
       `<details class="sobre"><summary>Sobre o texto</summary><pre>${esc(B.atribuicao)}</pre></details>`;
   } else {
     $("#selTitulo").textContent = B.livros[b].nome;
-    $("#selConteudo").innerHTML = `<p class="secao">Capítulos</p><div class="grade caps">${B.livros[b].caps
+    $("#selConteudo").innerHTML = `<button type="button" class="voltarLivros" data-livros="1">‹ Todos os livros</button><p class="secao">Capítulos</p><div class="grade caps">${B.livros[b].caps
       .map((_, c) => `<button type="button" data-id="${capId[b][c]}" class="${capId[b][c] === estado.cap ? "atual" : ""}">${c + 1}</button>`).join("")}</div>`;
   }
   $("#seletor").scrollTop = 0;
@@ -1482,6 +1482,7 @@ function ligarEventos() {
   $("#selConteudo").addEventListener("click", (e) => {
     const bt = e.target.closest("button"); if (!bt) return;
     if (bt.dataset.ordem) { S.ordem = bt.dataset.ordem; salvar(); return abrirSeletor(); }
+    if (bt.dataset.livros) return abrirSeletor();
     if (bt.dataset.b !== undefined) {
       const b = +bt.dataset.b;
       if (B.livros[b].caps.length === 1) { estado.plano = null; history.back(); abrirCapitulo(capId[b][0]); }
