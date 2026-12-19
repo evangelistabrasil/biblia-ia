@@ -17,7 +17,10 @@ cd ~/biblia-ia
 # 1) proteções: versão nova e mudanças de verdade
 git fetch -q --tags origin || true
 git rev-parse -q --verify "refs/tags/v$V" >/dev/null && pare "a versão v$V já existe. Use um número maior."
-mudou="$(git status --porcelain)$(git rev-list origin/main..HEAD 2>/dev/null || true)"
+# compara com a última versão publicada (tag v*), não só com o que falta enviar:
+# assim mudanças que já foram para o GitHub (ex.: feitas pelo Claude) também contam
+ULTIMA="$(git tag -l 'v*' --sort=-v:refname | head -n1)"
+mudou="$(git status --porcelain)$(git rev-list origin/main..HEAD 2>/dev/null || true)$([ -n "$ULTIMA" ] && git rev-list "$ULTIMA"..origin/main 2>/dev/null || true)"
 [ -n "$mudou" ] || { echo "Nada mudou no app desde a última versão publicada. Nada foi enviado."; exit 0; }
 
 echo "Vai publicar a versão $V"
