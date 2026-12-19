@@ -1475,6 +1475,7 @@ function ligarEventos() {
   const noPC = () => matchMedia("(min-width:1100px) and (hover:hover) and (pointer:fine)").matches;
   $("#btnRef").addEventListener("click", () => abrirSeletor(noPC() ? CAPS[estado.cap].b : null));
   $("#btnLivros").addEventListener("click", () => abrirSeletor());
+  document.querySelectorAll(".irBusca").forEach((b) => b.addEventListener("click", () => $("#abas button[data-v=buscar]").click()));
   $("#btnVdia").addEventListener("click", (e) => { e.stopPropagation(); vdiaPop(!document.body.classList.contains("vdia-pop")); });
   document.addEventListener("click", (e) => { if (document.body.classList.contains("vdia-pop") && !e.target.closest("#vdia")) vdiaPop(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") vdiaPop(false); });

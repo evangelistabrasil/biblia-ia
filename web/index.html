@@ -216,6 +216,12 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
   #btnVdia.novo::after{content:"";position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:#ffcf5a}
   #btnVdia[aria-expanded=true]{background:#f7ecdf;color:var(--capa)}
   .topo button:hover{filter:brightness(1.15)}
+  /* busca na barra de cima (no computador ela sai do rodapé) */
+  .irBusca{align-items:center;gap:10px;flex:0 1 360px;min-width:220px;background:#fffaf5;color:#6d5f61;border-radius:999px;padding:0 18px;font:500 15px var(--sans);margin-left:auto}
+  .irBusca svg{width:20px;height:20px;color:var(--capa);flex:none}
+  .irBusca:hover{filter:none;box-shadow:0 0 0 3px var(--ouro)}
+  #v-ler .irBusca{margin-left:16px}
+  #abas button[data-v=buscar]{display:none}
   /* leitura limpa: só o texto, largo e centralizado */
   #v-ler .wrap{max-width:1040px}
   #capitulo h2{font-size:38px;margin-top:34px}
@@ -253,6 +259,7 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
   <div class="topo"><div class="linha1">
     <button id="btnLivros" class="sodesk" type="button" aria-label="Escolher o livro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Livros</button>
     <button id="btnRef" type="button" aria-label="Escolher livro e capítulo">Gênesis 1</button>
+    <button class="irBusca sodesk" type="button" aria-label="Buscar na Bíblia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar na Bíblia…</span></button>
     <button id="btnVdia" class="sodesk" type="button" aria-expanded="false" aria-controls="vdia">✦ Versículo do dia</button>
     <button id="btnVersao" type="button" aria-label="Versão da Bíblia e tamanho da letra">ALM</button>
     <button id="btnOuvir" type="button" aria-label="Ouvir o capítulo em voz alta">▶ Ouvir</button>
@@ -304,13 +311,13 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
 
 <!-- ======================= PLANOS ======================= -->
 <section id="v-planos" hidden>
-  <div class="topo"><div class="linha1"><h1>Planos de leitura</h1></div></div>
+  <div class="topo"><div class="linha1"><h1>Planos de leitura</h1><button class="irBusca sodesk" type="button" aria-label="Buscar na Bíblia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar na Bíblia…</span></button></div></div>
   <div class="wrap" id="planosConteudo"></div>
 </section>
 
 <!-- ======================= MAIS ======================= -->
 <section id="v-mais" hidden>
-  <div class="topo"><div class="linha1"><h1>Mais</h1></div></div>
+  <div class="topo"><div class="linha1"><h1>Mais</h1><button class="irBusca sodesk" type="button" aria-label="Buscar na Bíblia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Buscar na Bíblia…</span></button></div></div>
   <div class="wrap">
     <div class="card" id="cardVdia">
       <h3>Versículo do dia</h3>
