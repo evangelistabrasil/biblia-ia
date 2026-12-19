@@ -372,6 +372,7 @@ function semelhantes(i, k = 20) {
 function abrirCapitulo(id, destaque = null, salvarPos = true) {
   id = Math.max(0, Math.min(CAPS.length - 1, id));
   if (!voz.avancando) pararAudio(); // o usuário trocou de capítulo: para a leitura em voz alta
+  sairSelecao();
   estado.cap = id;
   const C = CAPS[id], lv = B.livros[C.b];
   $("#btnRef").textContent = nomeCap(id);
@@ -494,6 +495,39 @@ function abrirFolha(i) {
   $("#fundo").hidden = $("#folha").hidden = false;
   history.pushState({ v: estado.view, ov: "folha" }, "");
 }
+// ---------- selecionar vários versículos (para compartilhar ou copiar juntos)
+const MV_MAX = 10;
+const mv = { ativo: false, is: new Set() };
+function mvAtualizar() {
+  const n = mv.is.size;
+  $("#mvQtd").textContent = n === 1 ? "1 versículo" : `${n} versículos`;
+  $("#mvRef").textContent = n ? refDeLista([...mv.is]) : "";
+  document.querySelectorAll("#capitulo .vs").forEach((p) => {
+    const on = mv.is.has(+p.dataset.i);
+    p.classList.toggle("sel", on); if (mv.ativo) p.setAttribute("aria-pressed", on); else p.removeAttribute("aria-pressed");
+  });
+}
+function entrarSelecao(i) {
+  mv.ativo = true; mv.is = new Set([i]);
+  $("#mvBarra").hidden = false; document.body.classList.add("selecionando");
+  mvAtualizar();
+  toast(`${matchMedia("(pointer:fine)").matches ? "Clique" : "Toque"} nos outros versículos para juntar`);
+}
+function sairSelecao() {
+  if (!mv.ativo) return;
+  mv.ativo = false; mv.is.clear();
+  $("#mvBarra").hidden = true; document.body.classList.remove("selecionando");
+  mvAtualizar();
+}
+function alternarSelecao(i) {
+  if (mv.is.has(i)) mv.is.delete(i);
+  else if (mv.is.size >= MV_MAX) return toast(`Dá para juntar até ${MV_MAX} versículos de uma vez`);
+  else mv.is.add(i);
+  if (!mv.is.size) return fecharSelecao();
+  mvAtualizar();
+}
+function fecharSelecao() { if (history.state?.ov === "mv") history.back(); else sairSelecao(); }
+
 function fecharOverlays() { $("#seletor").hidden = $("#folha").hidden = $("#folha2").hidden = $("#fundo").hidden = true; }
 
 async function copiar(texto) {
@@ -699,6 +733,7 @@ function concluirDiaPlano() {
 // ============================================================ navegação entre áreas
 function ir(v, push = true) {
   if (estado.view === v) return;
+  if (v !== "ler") sairSelecao();
   estado.view = v;
   for (const s of ["ler", "buscar", "planos", "mais"]) $("#v-" + s).hidden = s !== v;
   document.querySelectorAll("#abas button").forEach((b) => b.setAttribute("aria-current", b.dataset.v === v ? "page" : "false"));
@@ -712,6 +747,7 @@ window.addEventListener("popstate", (e) => {
   if (!$("#seletor").hidden && st.ov !== "seletor") $("#seletor").hidden = true;
   if (!$("#folha").hidden && st.ov !== "folha") { $("#folha").hidden = $("#fundo").hidden = true; }
   if (!$("#folha2").hidden && st.ov !== "folha2") { $("#folha2").hidden = $("#fundo").hidden = true; }
+  if (mv.ativo && st.ov !== "mv") sairSelecao();
   ir(st.v, false);
 });
 
@@ -1160,8 +1196,30 @@ function renderMais() {
 // do site. No Android abre o "compartilhar" do sistema (WhatsApp, status, Instagram...); no navegador
 // usa o compartilhar do celular ou, no computador, baixa a imagem e copia o texto.
 const SITE = CFG.site || "https://abibliaia.com/"; // site oficial (domínio próprio)
-const linkDoVerso = (i) => `${SITE}#v=${encodeURIComponent(refDe(i))}`;
-const textoLimpo = (i) => limpar(txtOu(i)).replace(/\s+([,;:.!?])/g, "$1").replace(/\s{2,}/g, " ").trim();
+// Aceita um versículo (número) ou vários do mesmo capítulo (lista), ex.: [i16, i17, i18]
+const listaVs = (x) => [...new Set([].concat(x))].sort((a, b) => a - b);
+const SOBRE = "⁰¹²³⁴⁵⁶⁷⁸⁹", sobrescrito = (n) => String(n).replace(/\d/g, (d) => SOBRE[d]);
+// "João 3:16" · "João 3:16-18" · "João 3:16-17, 20" (versículos que a versão junta ao vizinho não quebram a sequência)
+function refDeLista(x) {
+  const is = listaVs(x);
+  if (is.length === 1) return refDe(is[0]);
+  const juntos = (a, b) => { for (let k = a + 1; k < b; k++) if (txt(k) != null) return false; return true; };
+  const partes = []; let ini = is[0], ant = is[0];
+  for (const i of [...is.slice(1), null]) {
+    if (i !== null && juntos(ant, i)) { ant = i; continue; }
+    partes.push(VS[ini] === VS[ant] ? `${VS[ini]}` : `${VS[ini]}-${VS[ant]}`);
+    ini = ant = i;
+  }
+  return `${B.livros[LV[is[0]]].nome} ${CP[is[0]]}:${partes.join(", ")}`;
+}
+const linkDoVerso = (x) => {
+  const is = listaVs(x), a = is[0], z = is[is.length - 1];
+  const ref = a === z ? refDe(a) : `${B.livros[LV[a]].nome} ${CP[a]}:${VS[a]}-${VS[z]}`;
+  return `${SITE}#v=${encodeURIComponent(ref)}`;
+};
+const limpo1 = (i) => limpar(txtOu(i)).replace(/\s+([,;:.!?])/g, "$1").replace(/\s{2,}/g, " ").trim();
+// vários versículos: cada um com o número pequeno na frente (¹⁶ Porque Deus… ¹⁷ Porque…)
+const textoLimpo = (x) => { const is = listaVs(x); return is.length === 1 ? limpo1(is[0]) : is.map((i) => `${sobrescrito(VS[i])} ${limpo1(i)}`).join(" "); };
 
 let iconeCartao = null;
 function carregarIconeCartao() {
@@ -1189,20 +1247,58 @@ async function cartaoDoVerso(i) {
   g.strokeStyle = "rgba(217,180,106,.55)"; g.lineWidth = 3; g.strokeRect(40, 40, W - 80, H - 80);
   const icone = await carregarIconeCartao();
   if (icone) { g.save(); g.beginPath(); g.roundRect?.(W / 2 - 60, 90, 120, 120, 28); g.clip(); g.drawImage(icone, W / 2 - 60, 90, 120, 120); g.restore(); }
-  // texto do versículo: diminui a letra até caber
-  const texto = `“${textoLimpo(i)}”`, larg = 860, topo = 270, base = 1000;
+  // texto do versículo: diminui a letra até caber. Com vários versículos, o número de cada um sai pequeno e dourado
+  const is = listaVs(i), larg = 860, topo = 270, base = 1000;
+  const tk = [{ t: "“", cola: true }];
+  for (const v of is) {
+    if (is.length > 1) tk.push({ t: String(VS[v]), n: true });
+    for (const w of limpo1(v).split(/\s+/)) if (w) tk.push({ t: w });
+  }
+  tk[tk.length - 1] = { t: tk[tk.length - 1].t + "”" };
   let tam = 66, linhas, alt;
-  do {
-    g.font = `${tam}px ${serif}`;
-    linhas = quebrarLinhas(g, texto, larg); alt = linhas.length * tam * 1.38;
-    tam -= 2;
-  } while (alt > base - topo && tam > 26);
-  tam += 2;
-  g.fillStyle = "#f7ecdf"; g.textAlign = "center"; g.textBaseline = "middle";
+  const fN = () => `700 ${Math.round(tam * 0.55)}px system-ui, sans-serif`, fT = () => `${tam}px ${serif}`;
+  const larguraTk = (k) => { g.font = k.n ? fN() : fT(); return g.measureText(k.t).width; };
+  const esp = (k) => (k.cola ? 0 : k.n ? tam * 0.18 : (g.font = fT(), g.measureText(" ").width));
+  const quebrar = () => {
+    const out = []; let lin = [], w = 0;
+    const medir = (l) => l.reduce((s, k, n) => s + larguraTk(k) + (n ? esp(l[n - 1]) : 0), 0);
+    for (const k of tk) {
+      const wk = larguraTk(k), extra = lin.length ? esp(lin[lin.length - 1]) : 0;
+      if (lin.length && !k.n && w + extra + wk > larg) {
+        const leva = []; // número do versículo (ou aspas) desce junto com a palavra seguinte
+        while (lin.length > 1 && (lin[lin.length - 1].n || lin[lin.length - 1].cola)) leva.unshift(lin.pop());
+        if (lin.length && !(lin.length === 1 && (lin[0].n || lin[0].cola))) { out.push(lin); lin = [...leva, k]; w = medir(lin); continue; }
+        lin.push(...leva);
+      }
+      lin.push(k); w = medir(lin);
+    }
+    if (lin.length) out.push(lin);
+    return out;
+  };
+  do { linhas = quebrar(); alt = linhas.length * tam * 1.38; tam -= 2; } while (alt > base - topo && tam > 24);
+  tam += 2; linhas = quebrar(); alt = linhas.length * tam * 1.38;
+  const cabem = Math.floor((base - topo) / (tam * 1.38)); // texto muito longo: corta com "…" (o texto completo vai junto)
+  if (linhas.length > cabem) {
+    linhas = linhas.slice(0, cabem); const ult = linhas[cabem - 1];
+    while (ult.length > 1 && ult[ult.length - 1].n) ult.pop();
+    ult[ult.length - 1] = { t: ult[ult.length - 1].t.replace(/[,;:.]?$/, "") + " …”" }; alt = cabem * tam * 1.38;
+  }
+  const rtl = versaoAtual().idioma === "he" && txt(is[0]) != null, dir = rtl ? -1 : 1; // hebraico: da direita para a esquerda
+  g.textAlign = rtl ? "right" : "left"; g.textBaseline = "middle"; if (rtl) g.direction = "rtl";
   let y = topo + (base - topo - alt) / 2 + tam * 0.69;
-  for (const l of linhas) { g.fillText(l, W / 2, y); y += tam * 1.38; }
+  for (const lin of linhas) {
+    const ws = lin.map(larguraTk), total = ws.reduce((s, w, k) => s + w + (k ? esp(lin[k - 1]) : 0), 0);
+    let x = W / 2 - dir * total / 2;
+    lin.forEach((k, n) => {
+      if (n) x += dir * esp(lin[n - 1]);
+      g.font = k.n ? fN() : fT(); g.fillStyle = k.n ? "#e7c47a" : "#f7ecdf";
+      g.fillText(k.t, x, k.n ? y - tam * 0.22 : y); x += dir * ws[n];
+    });
+    y += tam * 1.38;
+  }
+  g.textAlign = "center"; g.direction = "ltr";
   g.font = `700 46px ${serif}`; g.fillStyle = "#e7c47a";
-  g.fillText(`${refDe(i)}`, W / 2, Math.min(y + 40, 1090));
+  g.fillText(`${refDeLista(i)}`, W / 2, Math.min(y + 40, 1090));
   g.font = `500 26px system-ui, sans-serif`; g.fillStyle = "rgba(247,236,223,.7)";
   g.fillText(versaoAtual().nome || versaoAtual().sigla, W / 2, Math.min(y + 92, 1140));
   // rodapé: nome do app e onde baixar
@@ -1213,23 +1309,23 @@ async function cartaoDoVerso(i) {
   return c;
 }
 function textoParaCompartilhar(i) {
-  return `“${textoLimpo(i)}”\n— ${refDe(i)} (${versaoAtual().sigla})\n\n📖 Bíblia IA: grátis, sem anúncios e funciona sem internet.\n${linkDoVerso(i)}`;
+  return `“${textoLimpo(i)}”\n— ${refDeLista(i)} (${versaoAtual().sigla})\n\n📖 Bíblia IA: grátis, sem anúncios e funciona sem internet.\n${linkDoVerso(i)}`;
 }
 
 async function compartilharVerso(i) {
-  const texto = textoParaCompartilhar(i), nome = `versiculo-${refDe(i).replace(/[^\p{L}\p{N}]+/gu, "-")}.png`;
+  const ref = refDeLista(i), texto = textoParaCompartilhar(i), nome = `versiculo-${ref.replace(/[^\p{L}\p{N}]+/gu, "-")}.png`;
   try {
     const canvas = await cartaoDoVerso(i);
     const P = window.Capacitor?.Plugins;
     if (NATIVO && P?.Share && P?.Filesystem) { // Android: grava a imagem no cache e abre o compartilhar
       const base64 = canvas.toDataURL("image/png").split(",")[1];
       const { uri } = await P.Filesystem.writeFile({ path: "versiculo.png", data: base64, directory: "CACHE" });
-      await P.Share.share({ title: refDe(i), text: texto, files: [uri], dialogTitle: "Compartilhar versículo" });
+      await P.Share.share({ title: ref, text: texto, files: [uri], dialogTitle: listaVs(i).length > 1 ? "Compartilhar versículos" : "Compartilhar versículo" });
       return;
     }
     const blob = await new Promise((ok) => canvas.toBlob(ok, "image/png"));
     const arq = new File([blob], nome, { type: "image/png" });
-    if (navigator.canShare?.({ files: [arq] })) { await navigator.share({ files: [arq], text: texto, title: refDe(i) }); return; }
+    if (navigator.canShare?.({ files: [arq] })) { await navigator.share({ files: [arq], text: texto, title: ref }); return; }
     // computador: baixa a imagem e copia o texto com o link
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome;
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
@@ -1251,6 +1347,10 @@ function abrirLinkDeVersiculo() {
   history.replaceState(null, "", location.pathname + location.search);
   fecharOverlays(); estado.plano = null; ir("ler");
   abrirCapitulo(capDe(r[0]), r[0]);
+  if (/:/.test(ref) && r.length <= 30) for (const i of r.slice(1)) { // #v=João 3:16-18: destaca todos
+    const el = $("#v" + VS[i]); if (!el) continue;
+    el.classList.add("destaque"); setTimeout(() => el.classList.remove("destaque"), 2500);
+  }
   return true;
 }
 
@@ -1519,12 +1619,28 @@ function ligarEventos() {
   });
   $("#folhaComparar").addEventListener("click", () => { const i = folhaI; $("#folha").hidden = true; history.replaceState({ v: estado.view }, ""); compararVersoes(i); });
   document.documentElement.style.setProperty("--fs", S.fonte + "px");
-  const tocarVs = (e) => { const p = e.target.closest(".vs"); if (p && (e.type === "click" || e.key === "Enter")) abrirFolha(+p.dataset.i); };
+  const tocarVs = (e) => {
+    const p = e.target.closest(".vs"); if (!p || !(e.type === "click" || e.key === "Enter")) return;
+    if (mv.ativo) alternarSelecao(+p.dataset.i); else abrirFolha(+p.dataset.i);
+  };
   $("#capitulo").addEventListener("click", tocarVs);
   $("#capitulo").addEventListener("keydown", tocarVs);
   // folha
   $("#fundo").addEventListener("click", () => history.back());
   $("#folhaFechar").addEventListener("click", () => history.back());
+  $("#folhaVarios").addEventListener("click", () => {
+    const i = folhaI; $("#folha").hidden = $("#fundo").hidden = true;
+    history.replaceState({ v: estado.view, ov: "mv" }, ""); // o "voltar" do celular sai da seleção
+    entrarSelecao(i);
+  });
+  $("#mvComp").addEventListener("click", () => { if (mv.is.size) compartilharVerso([...mv.is]); });
+  $("#mvCopiar").addEventListener("click", async () => {
+    const is = [...mv.is]; if (!is.length) return;
+    const ok = await copiar(`${textoLimpo(is)} (${refDeLista(is)}, ${versaoAtual().sigla})`);
+    toast(ok ? (is.length > 1 ? "Versículos copiados" : "Versículo copiado") : "Não foi possível copiar");
+  });
+  $("#mvSair").addEventListener("click", fecharSelecao);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mv.ativo) fecharSelecao(); });
   $("#folhaSem").addEventListener("click", () => { const i = folhaI; $("#folha").hidden = $("#fundo").hidden = true; mostrarSemelhantes(i); });
   $("#folhaCopiar").addEventListener("click", async () => {
     const ok = await copiar(`${limpar(txtOu(folhaI))} (${refDe(folhaI)}, ${versaoAtual().sigla})`);
@@ -1632,7 +1748,7 @@ async function iniciar() {
   setTimeout(async () => { if (!window.__semIA) await carregarEmbeddings(); atualizarVdia(); }, 200);
   setTimeout(() => { autoAtualizarGuardado(); verificarNovaVersao(); }, 4000); // depois que tudo abriu
   setTimeout(oferecerApp, 1500);
-  window.__app = { cartaoDoVerso, textoParaCompartilhar, compartilharVerso, acharTema, textoFalado, planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
+  window.__app = { cartaoDoVerso, textoParaCompartilhar, compartilharVerso, refDeLista, linkDoVerso, mv, entrarSelecao, alternarSelecao, sairSelecao, acharTema, textoFalado, planejarVdia, atualizarVdia, vetorInteresse, dataLocal, get VDIA() { return VDIA; }, novaVersao, verificarNovaVersao, autoAtualizarGuardado, B, estado, buscar, semelhantes, refDe, diasDoPlano, PLANOS, CAPS, rotuloDia, minutos, voz, trocarVersao, VER, txtOu, S, get EMB() { return EMB; } }; // usado nos testes
   if (!INSTALADO && "serviceWorker" in navigator && self.isSecureContext) navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 

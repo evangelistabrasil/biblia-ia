@@ -65,6 +65,18 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px so
 .vs sup{font:700 11px var(--sans);color:var(--ouro);margin-right:5px;vertical-align:4px}
 .vs i{color:light-dark(#5b4b4d,#cbbdb9)}
 .vs.destaque{background:var(--realce)}
+.vs.sel{background:var(--realce);box-shadow:inset 3px 0 0 var(--ouro)}
+.vs.sel sup::before{content:"✓ ";color:var(--ouro)}
+#mvBarra{position:fixed;left:0;right:0;bottom:calc(60px + var(--sab));z-index:12;background:var(--capa2);color:#f7ecdf;display:flex;align-items:center;gap:8px;
+  padding:8px max(12px,var(--sar)) 8px max(12px,var(--sal));box-shadow:0 -2px 12px #0005}
+#mvBarra[hidden]{display:none}
+#mvBarra .mvInfo{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+#mvBarra .mvInfo strong{font-size:14px}#mvBarra #mvRef{font-size:12px;color:#e7c47a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mvBarra button{background:#f7ecdf;color:var(--capa);font-size:14px;padding:0 12px;min-width:44px}
+#mvBarra #mvComp{background:var(--ouro);color:#2a0c12;font-weight:700}
+body.selecionando{padding-bottom:calc(132px + var(--sab))}
+body.selecionando.tocando #mvBarra{bottom:calc(116px + var(--sab))}
+body.selecionando #toast{bottom:calc(140px + var(--sab))}
 /* ---------- versículo do dia ---------- */
 .vdia{background:linear-gradient(135deg,var(--capa),var(--capa2));color:#f4ece6;border-radius:16px;padding:12px 16px 12px;margin:18px 0 6px;box-shadow:0 6px 18px rgba(74,21,32,.18)}
 .vdia-top{display:flex;justify-content:space-between;align-items:center;font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ouro2)}
@@ -371,6 +383,7 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
   <div class="bts">
     <button id="folhaOuvir" type="button" class="btn">▶ Ouvir a partir daqui</button>
     <button id="folhaCompartilhar" type="button" class="btn sec">Compartilhar (imagem e link)</button>
+    <button id="folhaVarios" type="button" class="btn sec">Selecionar mais versículos</button>
     <button id="folhaSem" type="button" class="btn sec">Passagens semelhantes</button>
     <button id="folhaComparar" type="button" class="btn sec">Comparar versões</button>
     <button id="folhaCopiar" type="button" class="btn sec">Copiar versículo</button>
@@ -379,6 +392,10 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
 </div>
 
 <div id="folha2" class="folha" hidden role="dialog" aria-modal="true"></div>
+<div id="mvBarra" hidden role="toolbar" aria-label="Versículos selecionados">
+  <span class="mvInfo"><strong id="mvQtd"></strong><span id="mvRef"></span></span>
+  <button id="mvComp" type="button">Compartilhar</button><button id="mvCopiar" type="button">Copiar</button><button id="mvSair" type="button" aria-label="Cancelar seleção">✕</button>
+</div>
 <div id="toast" hidden role="status"></div>
 <div id="player" hidden><span id="playerTxt">Lendo…</span><button id="plPausa" type="button" aria-label="Pausar">❚❚</button><button id="plParar" type="button" aria-label="Parar">■</button></div>
 
