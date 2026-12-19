@@ -199,6 +199,35 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
 .estado-ok{color:var(--ok);font-weight:600}
 #toast{position:fixed;left:50%;bottom:calc(84px + var(--sab));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:60}
 @media (prefers-reduced-motion:no-preference){.folha{animation:sobe .2s ease-out}@keyframes sobe{from{transform:translateY(30px);opacity:.5}}}
+
+/* ---------- computador (tela larga + mouse): usa a tela inteira. Celular e tablet não mudam ---------- */
+.lateral{display:none}
+@media (min-width:1100px) and (hover:hover) and (pointer:fine){
+  .topo .linha1,form,.modos,.iabox{max-width:1576px}
+  .wrap{max-width:1640px;padding:0 32px}
+  #btnVersao{margin-left:auto}
+  #v-ler .wrap{display:grid;grid-template-columns:230px minmax(0,1fr) 320px;column-gap:48px;align-items:start}
+  #v-ler .lateral,#v-ler .vdia{position:sticky;top:78px;max-height:calc(100vh - 78px - 76px);overflow-y:auto}
+  #v-ler .lateral{display:block;grid-column:1;grid-row:1/span 3;padding:26px 6px 12px 0}
+  #v-ler #capitulo{grid-column:2;grid-row:1}
+  #v-ler .navcap{grid-column:2;grid-row:2}
+  #v-ler .credito{grid-column:2;grid-row:3}
+  #v-ler .vdia{grid-column:3;grid-row:1/span 3;margin-top:26px}
+  .vdia p{font-size:18px}
+  .vdia-pe{flex-direction:column;align-items:flex-start}
+  .vdia-bts{justify-content:flex-start}
+  #capitulo h2{font-size:36px}
+  .lateral h3{font:700 18px/1.2 var(--serif);color:var(--titulo);margin:0 0 10px}
+  .lateral .grade.caps{grid-template-columns:repeat(5,1fr);gap:6px}
+  .lateral .grade button{min-height:38px;font-size:13px}
+  .lateral .trocar{width:100%;margin-top:12px;background:var(--chip);font-size:14px}
+  .lateral button:hover,.grade button:hover,.navcap button:hover{filter:brightness(1.12)}
+  #lista{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+  #planosConteudo{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));column-gap:20px;align-items:start}
+  #planosConteudo>:not(.plano){grid-column:1/-1}
+  #v-mais .wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));column-gap:20px;align-items:start}
+  #v-mais .wrap>:not(.card){grid-column:1/-1}
+}
 </style>
 </head>
 <body>
@@ -218,6 +247,7 @@ body.tocando{padding-bottom:calc(128px + var(--sab))}
       <p id="vdiaTxt"></p>
       <div class="vdia-pe"><strong id="vdiaRef"></strong><span class="vdia-bts"><button type="button" id="vdiaCompartilhar" aria-label="Compartilhar o versículo do dia">Compartilhar</button><button type="button" id="vdiaLer">Ler o capítulo ›</button></span></div>
     </aside>
+    <nav id="lateral" class="lateral" aria-label="Capítulos do livro"></nav>
     <article id="capitulo"></article>
     <nav class="navcap"><button id="ant" type="button">‹ Anterior</button><button id="prox" type="button" class="prin">Próximo ›</button></nav>
     <p class="credito"></p>

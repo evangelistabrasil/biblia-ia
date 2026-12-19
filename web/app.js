@@ -389,6 +389,7 @@ function abrirCapitulo(id, destaque = null, salvarPos = true) {
   }
   h += `</div>`;
   $("#capitulo").innerHTML = h;
+  renderLateral(C.b);
   if (salvarPos && !estado.plano) { S.cap = id; salvar(); }
   if (salvarPos) registrarLeitura(id, destaque);
   atualizarNavCap();
@@ -396,6 +397,16 @@ function abrirCapitulo(id, destaque = null, salvarPos = true) {
     const el = $("#v" + VS[destaque]);
     requestAnimationFrame(() => { el.scrollIntoView({ block: "center" }); el.classList.add("destaque"); setTimeout(() => el.classList.remove("destaque"), 2500); });
   } else window.scrollTo(0, 0);
+}
+
+// Lista de capítulos ao lado do texto (só aparece no computador; no celular o CSS esconde)
+function renderLateral(b) {
+  const el = $("#lateral"); if (!el) return;
+  el.innerHTML = `<h3>${esc(B.livros[b].nome)}</h3><div class="grade caps">${B.livros[b].caps
+    .map((_, c) => `<button type="button" data-id="${capId[b][c]}" class="${capId[b][c] === estado.cap ? "atual" : ""}" aria-label="Capítulo ${c + 1}">${c + 1}</button>`).join("")}</div>` +
+    `<button type="button" class="trocar" data-livros="1">Trocar de livro</button>`;
+  const a = el.querySelector(".atual");
+  if (a && el.scrollHeight > el.clientHeight) el.scrollTop = a.offsetTop - el.clientHeight / 2;
 }
 
 function atualizarNavCap() {
@@ -1470,6 +1481,11 @@ function ligarEventos() {
       if (B.livros[b].caps.length === 1) { estado.plano = null; history.back(); abrirCapitulo(capId[b][0]); }
       else abrirSeletor(b);
     } else if (bt.dataset.id !== undefined) { estado.plano = null; history.back(); abrirCapitulo(+bt.dataset.id); }
+  });
+  $("#lateral").addEventListener("click", (e) => {
+    const bt = e.target.closest("button"); if (!bt) return;
+    if (bt.dataset.livros) return abrirSeletor();
+    if (bt.dataset.id !== undefined) { estado.plano = null; abrirCapitulo(+bt.dataset.id); }
   });
   $("#ant").addEventListener("click", () => navegar(-1));
   $("#prox").addEventListener("click", () => navegar(1));
